@@ -5,28 +5,68 @@
     "category": "Name the player",
     "question": "In January 2020, a Yankees great was elected to the Hall of Fame on 396 of 397 ballots, one vote short of a unanimous selection. Who was he?",
     "answer": "Derek Jeter",
-    "accept": ["derek jeter", "jeter", "the captain", "captain clutch", "mr november", "mister november"],
+    "accept": [
+      "derek jeter",
+      "jeter",
+      "the captain",
+      "captain clutch",
+      "mr november",
+      "mister november"
+    ],
     "hints": [
       "He was elected in his first year on the ballot, along with Larry Walker.",
       "He played 20 seasons, all with the Yankees, and wore No. 2."
     ],
-    "choices": ["Derek Jeter", "Jorge Posada", "Bernie Williams", "Mike Mussina"],
+    "choices": [
+      "Derek Jeter",
+      "Jorge Posada",
+      "Bernie Williams",
+      "Mike Mussina"
+    ],
     "story": [
       "The results came out on January 21, 2020. Jeter had retired in 2014 with five World Series rings and 3,465 hits, sixth on the all-time list.",
       "The pandemic pushed his induction back to September 8, 2021. In his speech in Cooperstown, he got a big laugh by thanking the baseball writers, “all but one” of them."
     ],
     "media": [
-      {"type": "youtube", "id": "4X7xmTTMiUM", "title": "Derek Jeter FULL Hall of Fame Speech | Yankees legend inducted into Baseball Hall of Fame"}
+      {
+        "type": "youtube",
+        "id": "4X7xmTTMiUM",
+        "title": "Derek Jeter FULL Hall of Fame Speech | Yankees legend inducted into Baseball Hall of Fame"
+      }
     ],
     "sources": [
-      {"url": "https://baseballhall.org/discover/jeter-walker-comprise-BBWAA-Hall-of-Fame-Class-of-2020", "supports": "396 of 397 votes (99.7%), first BBWAA ballot, results announced Tuesday Jan. 21 (2020), elected with Larry Walker; 20 seasons (1995–2014) all with the Yankees; titles in 1996, 1998, 1999, 2000, 2009"},
-      {"url": "https://bbwaa.com/20-hof/", "supports": "396 of 397 ballots in first year of eligibility, Jan. 21, 2020; Jeter and Walker (304 votes) the only players elected, so Posada, Williams and Mussina were not"},
-      {"url": "https://www.mlb.com/news/highest-vote-total-percentages-for-baseball-hall-of-fame", "supports": "Jeter 2020: 396 of 397, 99.7%"},
-      {"url": "https://bbwaa.com/19-hof/", "supports": "Mussina was elected in 2019 (326 votes), so he is not the 2020 answer"},
-      {"url": "https://www.baseball-reference.com/players/j/jeterde01.shtml", "supports": "No. 2 for 1995–2014 Yankees, one team; 3,465 career hits, ranked 6th all-time on the current page; 5 World Series"},
-      {"url": "https://www.espn.com/mlb/story/_/id/32173538/new-york-yankees-derek-jeter-enshrined-baseball-hall-fame", "supports": "Induction Wednesday Sept. 8, 2021, after the 2020 ceremony was canceled for COVID-19; 'Thanks to the writers... All but one of them'; 3,465 hits, sixth-highest total; five World Series titles"},
-      {"url": "https://www.si.com/mlb/2021/09/08/derek-jeter-baseball-hall-of-fame-speech-teases-writer", "supports": "Speech line 'Thank you to the baseball writers—all but one of you who voted for me'; Sept. 8, 2021"},
-      {"url": "https://www.fox5ny.com/news/derek-jeter-hall-of-fame-enshrinement", "supports": "Ceremony held Sept. 8, 2021, in Cooperstown"}
+      {
+        "url": "https://baseballhall.org/discover/jeter-walker-comprise-BBWAA-Hall-of-Fame-Class-of-2020",
+        "supports": "396 of 397 votes (99.7%), first BBWAA ballot, results announced Tuesday Jan. 21 (2020), elected with Larry Walker; 20 seasons (1995–2014) all with the Yankees; titles in 1996, 1998, 1999, 2000, 2009"
+      },
+      {
+        "url": "https://bbwaa.com/20-hof/",
+        "supports": "396 of 397 ballots in first year of eligibility, Jan. 21, 2020; Jeter and Walker (304 votes) the only players elected, so Posada, Williams and Mussina were not"
+      },
+      {
+        "url": "https://www.mlb.com/news/highest-vote-total-percentages-for-baseball-hall-of-fame",
+        "supports": "Jeter 2020: 396 of 397, 99.7%"
+      },
+      {
+        "url": "https://bbwaa.com/19-hof/",
+        "supports": "Mussina was elected in 2019 (326 votes), so he is not the 2020 answer"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/j/jeterde01.shtml",
+        "supports": "No. 2 for 1995–2014 Yankees, one team; 3,465 career hits, ranked 6th all-time on the current page; 5 World Series"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/32173538/new-york-yankees-derek-jeter-enshrined-baseball-hall-fame",
+        "supports": "Induction Wednesday Sept. 8, 2021, after the 2020 ceremony was canceled for COVID-19; 'Thanks to the writers... All but one of them'; 3,465 hits, sixth-highest total; five World Series titles"
+      },
+      {
+        "url": "https://www.si.com/mlb/2021/09/08/derek-jeter-baseball-hall-of-fame-speech-teases-writer",
+        "supports": "Speech line 'Thank you to the baseball writers—all but one of you who voted for me'; Sept. 8, 2021"
+      },
+      {
+        "url": "https://www.fox5ny.com/news/derek-jeter-hall-of-fame-enshrinement",
+        "supports": "Ceremony held Sept. 8, 2021, in Cooperstown"
+      }
     ],
     "notes": "ESPN and SI word the speech line slightly differently ('All but one of them' vs. 'all but one of you who voted for me'), so the story quotes only 'all but one.' I avoided any 'only player to miss by one vote' claim: Ichiro was also named on all but one ballot (393 of 394) in 2025. The story leaves out Rivera's 2019 unanimous election on purpose, because that's the answer on Jan 12. No start time on the video, because I couldn't confirm where the 'all but one' line falls in the speech."
   },
@@ -36,28 +76,70 @@
     "category": "Name the player",
     "question": "In January 2019, a Yankee became the first player ever elected to the Hall of Fame unanimously by the Baseball Writers’ Association of America, named on all 425 ballots. Who was he?",
     "answer": "Mariano Rivera",
-    "accept": ["mariano rivera", "rivera", "mariano", "mo", "mo rivera", "sandman", "the sandman"],
+    "accept": [
+      "mariano rivera",
+      "rivera",
+      "mariano",
+      "mo",
+      "mo rivera",
+      "sandman",
+      "the sandman"
+    ],
     "hints": [
       "He spent all 19 of his big-league seasons with the Yankees, retiring after 2013.",
       "He retired with a record 652 saves."
     ],
-    "choices": ["Mariano Rivera", "Mike Mussina", "Goose Gossage", "Andy Pettitte"],
+    "choices": [
+      "Mariano Rivera",
+      "Mike Mussina",
+      "Goose Gossage",
+      "Andy Pettitte"
+    ],
     "story": [
       "In 83 years of voting by the writers, nobody had been unanimous before. Ken Griffey Jr. had come closest, with 437 of 440 ballots in 2016. Rivera got in on his first try, along with Mike Mussina, Roy Halladay and Edgar Martinez.",
       "One more Mo distinction: he was the last big-leaguer to wear No. 42 as his own number. When MLB retired Jackie Robinson’s 42 in 1997, players already wearing it could keep it, and Rivera wore it until he retired after the 2013 season."
     ],
     "media": [
-      {"type": "youtube", "id": "aADbx2x9ceQ", "title": "Mariano Rivera reacts to Baseball Hall of Fame selection"},
-      {"type": "youtube", "id": "13G1bH2o9YA", "title": "Mariano Rivera is inducted into the Hall of Fame"}
+      {
+        "type": "youtube",
+        "id": "aADbx2x9ceQ",
+        "title": "Mariano Rivera reacts to Baseball Hall of Fame selection"
+      },
+      {
+        "type": "youtube",
+        "id": "13G1bH2o9YA",
+        "title": "Mariano Rivera is inducted into the Hall of Fame"
+      }
     ],
     "sources": [
-      {"url": "https://bbwaa.com/19-hof/", "supports": "Jan. 22, 2019; named on all 425 ballots; first unanimous election in 83 years of BBWAA voting; first year; elected with Halladay, Martinez and Mussina (326 votes, 76.7%); all 19 seasons with the Yankees; record 652 saves"},
-      {"url": "https://www.mlb.com/news/highest-vote-total-percentages-for-baseball-hall-of-fame", "supports": "Rivera 425 of 425 (first unanimous); Griffey 437 of 440 (99.3%) in 2016; Jeter 396 of 397"},
-      {"url": "https://bbwaa.com/20-hof/", "supports": "Rivera 100% in 2019 ahead of Jeter and Griffey (99.3%, 2016) in BBWAA history"},
-      {"url": "https://www.baseball-reference.com/players/r/riverma01.shtml", "supports": "652 saves; 1995–2013, Yankees only; No. 42; elected on all 425 ballots"},
-      {"url": "https://www.baseball-reference.com/awards/hof_2026.shtml", "supports": "2026 BBWAA vote (Beltrán 84.2%, Jones 78.4%) had no unanimous pick; Pettitte 48.5%, not elected"},
-      {"url": "https://baseballhall.org/discover-more/stories/inside-pitch/jackie-robinson-number-retired-throughout-baseball", "supports": "No. 42 retired Apr. 15, 1997; players already wearing it were grandfathered; Rivera, who retired after 2013, was the last active player to wear it"},
-      {"url": "https://www.mlb.com/news/mariano-rivera-is-last-player-to-wear-no-42-c303033550", "supports": "Active players wearing 42 could keep it until they retired; Rivera retired in 2013 as the last to wear it; first unanimous vote by the BBWAA; elected on his first ballot"}
+      {
+        "url": "https://bbwaa.com/19-hof/",
+        "supports": "Jan. 22, 2019; named on all 425 ballots; first unanimous election in 83 years of BBWAA voting; first year; elected with Halladay, Martinez and Mussina (326 votes, 76.7%); all 19 seasons with the Yankees; record 652 saves"
+      },
+      {
+        "url": "https://www.mlb.com/news/highest-vote-total-percentages-for-baseball-hall-of-fame",
+        "supports": "Rivera 425 of 425 (first unanimous); Griffey 437 of 440 (99.3%) in 2016; Jeter 396 of 397"
+      },
+      {
+        "url": "https://bbwaa.com/20-hof/",
+        "supports": "Rivera 100% in 2019 ahead of Jeter and Griffey (99.3%, 2016) in BBWAA history"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/r/riverma01.shtml",
+        "supports": "652 saves; 1995–2013, Yankees only; No. 42; elected on all 425 ballots"
+      },
+      {
+        "url": "https://www.baseball-reference.com/awards/hof_2026.shtml",
+        "supports": "2026 BBWAA vote (Beltrán 84.2%, Jones 78.4%) had no unanimous pick; Pettitte 48.5%, not elected"
+      },
+      {
+        "url": "https://baseballhall.org/discover-more/stories/inside-pitch/jackie-robinson-number-retired-throughout-baseball",
+        "supports": "No. 42 retired Apr. 15, 1997; players already wearing it were grandfathered; Rivera, who retired after 2013, was the last active player to wear it"
+      },
+      {
+        "url": "https://www.mlb.com/news/mariano-rivera-is-last-player-to-wear-no-42-c303033550",
+        "supports": "Active players wearing 42 could keep it until they retired; Rivera retired in 2013 as the last to wear it; first unanimous vote by the BBWAA; elected on his first ballot"
+      }
     ],
     "notes": "The question says 'by the Baseball Writers’ Association of America' on purpose. In December 2018, a month before Rivera, the Today’s Game Era Committee elected Lee Smith on all 16 of its ballots (baseballhall.org/news/smith-baines-elected-to-hall-of-fame-by-todays-game-era-committee), so 'first unanimous Hall of Famer' with no qualifier would be wrong. I checked the 2020–2026 BBWAA elections: no other unanimous pick; Jeter (2020) and Ichiro (2025) each missed by one vote. The CBS News video's title matches the moment he got the call, but I couldn't watch it; the MLB video is his July 2019 induction."
   },
@@ -67,26 +149,58 @@
     "category": "Name the player",
     "question": "In 1976, the Yankees named their first team captain since Lou Gehrig. Who was he?",
     "answer": "Thurman Munson",
-    "accept": ["thurman munson", "munson", "thurman", "tugboat"],
+    "accept": [
+      "thurman munson",
+      "munson",
+      "thurman",
+      "tugboat"
+    ],
     "hints": [
       "He had been the American League Rookie of the Year in 1970.",
       "He was the Yankees’ catcher and wore No. 15."
     ],
-    "choices": ["Thurman Munson", "Graig Nettles", "Roy White", "Chris Chambliss"],
+    "choices": [
+      "Thurman Munson",
+      "Graig Nettles",
+      "Roy White",
+      "Chris Chambliss"
+    ],
     "story": [
       "Munson was reluctant to take the title at first. Then he won the 1976 AL MVP, and the Yankees won their first pennant since 1964. They won the World Series in 1977 and 1978.",
       "After Munson died in a plane crash on August 2, 1979, his locker was never given to another player. It stayed empty until the old Stadium closed, and today it’s in the Yankees Museum."
     ],
     "media": [
-      {"type": "youtube", "id": "U0qWi_9aYHw", "title": "Remembering Thurman Munson | New York Yankees"}
+      {
+        "type": "youtube",
+        "id": "U0qWi_9aYHw",
+        "title": "Remembering Thurman Munson | New York Yankees"
+      }
     ],
     "sources": [
-      {"url": "https://sabr.org/bioproj/person/thurman-munson/", "supports": "Named captain at the start of 1976, the first Yankee captain since Gehrig; initially hesitant; Yankees hadn't been to the World Series since 1964; two titles and three pennants 1976–78; killed in a plane crash Aug. 2, 1979; locker never given out, moved to the new ballpark"},
-      {"url": "https://www.mlb.com/yankees/ballpark/tours/museum/permanent-exhibits", "supports": "Captain in 1976, a title last given to Gehrig in 1935; 1970 Rookie of the Year; 1976 AL MVP; titles in 1977 and 1978; died Aug. 2, 1979; locker never reassigned, unused for 29 years, moved to the Yankees Museum in Jan. 2009"},
-      {"url": "https://www.mlb.com/news/remembering-yankees-captain-thurman-munson", "supports": "First Yankees captain since Gehrig; fought Steinbrenner over the honor (reluctant); captain 1976–1979"},
-      {"url": "https://www.espn.com/mlb/story/_/id/35391647/former-new-york-yankees-captains-awaits-aaron-judge", "supports": "Captain 1976–79, 'the first player to take the mantle after Gehrig'; Nettles was captain later (1982–84)"},
-      {"url": "https://www.baseball-reference.com/players/m/munsoth01.shtml", "supports": "1970 AL Rookie of the Year; 1976 AL MVP; No. 15, 1969–1979, catcher"},
-      {"url": "https://www.baseball-reference.com/teams/NYY/", "supports": "Yankees lost the World Series in 1964, made no postseason 1965–75, lost the 1976 WS, won in 1977 and 1978"}
+      {
+        "url": "https://sabr.org/bioproj/person/thurman-munson/",
+        "supports": "Named captain at the start of 1976, the first Yankee captain since Gehrig; initially hesitant; Yankees hadn't been to the World Series since 1964; two titles and three pennants 1976–78; killed in a plane crash Aug. 2, 1979; locker never given out, moved to the new ballpark"
+      },
+      {
+        "url": "https://www.mlb.com/yankees/ballpark/tours/museum/permanent-exhibits",
+        "supports": "Captain in 1976, a title last given to Gehrig in 1935; 1970 Rookie of the Year; 1976 AL MVP; titles in 1977 and 1978; died Aug. 2, 1979; locker never reassigned, unused for 29 years, moved to the Yankees Museum in Jan. 2009"
+      },
+      {
+        "url": "https://www.mlb.com/news/remembering-yankees-captain-thurman-munson",
+        "supports": "First Yankees captain since Gehrig; fought Steinbrenner over the honor (reluctant); captain 1976–1979"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/35391647/former-new-york-yankees-captains-awaits-aaron-judge",
+        "supports": "Captain 1976–79, 'the first player to take the mantle after Gehrig'; Nettles was captain later (1982–84)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/m/munsoth01.shtml",
+        "supports": "1970 AL Rookie of the Year; 1976 AL MVP; No. 15, 1969–1979, catcher"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/",
+        "supports": "Yankees lost the World Series in 1964, made no postseason 1965–75, lost the 1976 WS, won in 1977 and 1978"
+      }
     ],
     "notes": "Sources disagree on who named him: SABR credits Billy Martin, the Yankees Museum credits Steinbrenner and Martin together, so the question doesn't say. Sources also disagree on the exact date (April 17, 1976 appears only on non-preferred sites), so the question says just 1976. I left out his 1976 stat line (.302, 105 RBIs) because I only had Baseball-Reference for it. The video is the Yankees’ 40th-anniversary tribute to him, not footage of the 1976 announcement; I found no freely licensed Munson photo that wasn't a team or newspaper photo."
   },
@@ -96,27 +210,67 @@
     "category": "Name the player",
     "question": "On January 14, 1954, a retired Yankees star married actress Marilyn Monroe at San Francisco City Hall. Who was he?",
     "answer": "Joe DiMaggio",
-    "accept": ["joe dimaggio", "dimaggio", "joltin joe", "joltin' joe", "joltin’ joe", "yankee clipper", "the yankee clipper", "joe d"],
+    "accept": [
+      "joe dimaggio",
+      "dimaggio",
+      "joltin joe",
+      "joltin' joe",
+      "joltin’ joe",
+      "yankee clipper",
+      "the yankee clipper"
+    ],
     "hints": [
       "Two of his brothers also played in the major leagues.",
       "In 1941 he hit safely in 56 straight games."
     ],
-    "choices": ["Joe DiMaggio", "Tommy Henrich", "Charlie Keller", "Joe Gordon"],
+    "choices": [
+      "Joe DiMaggio",
+      "Tommy Henrich",
+      "Charlie Keller",
+      "Joe Gordon"
+    ],
     "story": [
       "Reporters and fans mobbed City Hall. The marriage lasted only 274 days, but the two stayed close. When Monroe died in 1962, DiMaggio took charge of her funeral and had roses sent to her crypt every week.",
       "How they met: according to outfielder Gus Zernial, DiMaggio saw a publicity photo of Monroe posing with him and asked, “How come I never get to pose with beautiful girls like that?”"
     ],
     "media": [
-      {"type": "image", "src": "media/2027-01-14-dimaggio-monroe.jpg", "alt": "Joe DiMaggio and Marilyn Monroe at the Imperial Hotel in Tokyo on their honeymoon in 1954, with the hotel’s manager behind them", "credit": "Photo: Unknown author, public domain, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Joe_DiMaggio,_Marilyn_Monroe_and_Tstsuzo_Inumaru.jpg"}
+      {
+        "type": "image",
+        "src": "media/2027-01-14-dimaggio-monroe.jpg",
+        "alt": "Joe DiMaggio and Marilyn Monroe at the Imperial Hotel in Tokyo on their honeymoon in 1954, with the hotel’s manager behind them",
+        "credit": "Photo: Unknown author, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Joe_DiMaggio,_Marilyn_Monroe_and_Tstsuzo_Inumaru.jpg"
+      }
     ],
     "sources": [
-      {"url": "https://www.history.com/this-day-in-history/january-14/marilyn-monroe-marries-joe-dimaggio", "supports": "Married Jan. 14, 1954, at San Francisco City Hall; mobbed by reporters and fans; honeymoon in Japan; divorced Oct. 1954, 274 days after marrying; Monroe later married Arthur Miller"},
-      {"url": "https://www.mlb.com/cut4/joe-dimaggio-and-marilyn-monroe-married-on-this-day-in-1954/c-40952058", "supports": "Wed Jan. 14, 1954, at San Francisco City Hall; Zernial photo and the 'How come I never get to pose with beautiful girls like that?' line; lasted 274 days; arranged her funeral in 1962; sent roses every week"},
-      {"url": "https://www.pbs.org/wgbh/americanexperience/features/dimaggio-meeting-marilyn-and-wedding/", "supports": "Zernial publicity photo; Zernial said DiMaggio teased him with the same line; Jan. 14, 1954, at San Francisco City Hall; over 100 reporters, photographers and fans outside"},
-      {"url": "https://sabr.org/bioproj/person/joe-dimaggio/", "supports": "Married Monroe Jan. 1954, lasted nine months; when she died in 1962 he took charge of her funeral and ordered roses placed at her crypt twice a week; brothers Vince and Dom also played in the majors; 56-game streak in 1941; career 1936–51"},
-      {"url": "https://baseballhall.org/hall-of-famers/dimaggio-joe", "supports": "Brothers Vince and Dom were also major-league All-Stars; 56-game hitting streak in 1941"},
-      {"url": "https://www.baseball-reference.com/players/d/dimagjo01.shtml", "supports": "Brother of Dom and Vince DiMaggio; last game Sept. 30, 1951 (retired before 1954)"},
-      {"url": "https://www.mlb.com/yankees/history/timeline-1940s", "supports": "56-game hitting streak, May 15 to July 17, 1941"}
+      {
+        "url": "https://www.history.com/this-day-in-history/january-14/marilyn-monroe-marries-joe-dimaggio",
+        "supports": "Married Jan. 14, 1954, at San Francisco City Hall; mobbed by reporters and fans; honeymoon in Japan; divorced Oct. 1954, 274 days after marrying; Monroe later married Arthur Miller"
+      },
+      {
+        "url": "https://www.mlb.com/cut4/joe-dimaggio-and-marilyn-monroe-married-on-this-day-in-1954/c-40952058",
+        "supports": "Wed Jan. 14, 1954, at San Francisco City Hall; Zernial photo and the 'How come I never get to pose with beautiful girls like that?' line; lasted 274 days; arranged her funeral in 1962; sent roses every week"
+      },
+      {
+        "url": "https://www.pbs.org/wgbh/americanexperience/features/dimaggio-meeting-marilyn-and-wedding/",
+        "supports": "Zernial publicity photo; Zernial said DiMaggio teased him with the same line; Jan. 14, 1954, at San Francisco City Hall; over 100 reporters, photographers and fans outside"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/joe-dimaggio/",
+        "supports": "Married Monroe Jan. 1954, lasted nine months; when she died in 1962 he took charge of her funeral and ordered roses placed at her crypt twice a week; brothers Vince and Dom also played in the majors; 56-game streak in 1941; career 1936–51"
+      },
+      {
+        "url": "https://baseballhall.org/hall-of-famers/dimaggio-joe",
+        "supports": "Brothers Vince and Dom were also major-league All-Stars; 56-game hitting streak in 1941"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/d/dimagjo01.shtml",
+        "supports": "Brother of Dom and Vince DiMaggio; last game Sept. 30, 1951 (retired before 1954)"
+      },
+      {
+        "url": "https://www.mlb.com/yankees/history/timeline-1940s",
+        "supports": "56-game hitting streak, May 15 to July 17, 1941"
+      }
     ],
     "notes": "The Zernial line is a quote of a quote: both PBS and MLB.com attribute it to DiMaggio as Zernial told it, which is why the story says 'according to Gus Zernial.' PBS calls Zernial a Philadelphia Athletics outfielder and MLB.com calls him a White Sox outfielder (he was traded from Chicago to Philadelphia in 1951), so the story gives no team. The roses: SABR says twice a week, MLB.com says every week, and sources disagree on how many years, so the story says 'every week' and gives no length of time. I skipped the wedding-day photo on Commons because it came from a newspaper (Los Angeles Daily News); the honeymoon photo is tagged PD-Japan-oldphoto. It is 822 px wide, so I did not run sips -Z 1200, which would have enlarged it."
   },
@@ -126,28 +280,71 @@
     "category": "Name the player",
     "question": "In 1950, a Yankees shortstop won the American League MVP award after batting .324 with 200 hits. Who was he?",
     "answer": "Phil Rizzuto",
-    "accept": ["phil rizzuto", "rizzuto", "scooter", "the scooter", "scooter rizzuto"],
+    "accept": [
+      "phil rizzuto",
+      "rizzuto",
+      "scooter",
+      "the scooter",
+      "scooter rizzuto"
+    ],
     "hints": [
       "After his playing days, he spent four decades in the Yankees’ broadcast booth.",
       "His trademark call in the booth was “Holy cow!”"
     ],
-    "choices": ["Phil Rizzuto", "Gil McDougald", "Jerry Coleman", "Frank Crosetti"],
+    "choices": [
+      "Phil Rizzuto",
+      "Yogi Berra",
+      "Jerry Coleman",
+      "Billy Martin"
+    ],
     "story": [
       "Rizzuto also scored 125 runs in 1950, and the Yankees won the World Series. He spent his whole playing career with the Yankees and was elected to the Hall of Fame in 1994.",
       "That’s Rizzuto doing the play-by-play in Meat Loaf’s rock hit “Paradise by the Dashboard Light.” He recorded his part in 1976 and later claimed he hadn’t understood what the song was really about. Meat Loaf’s verdict: “Phil was no dummy.”"
     ],
     "media": [
-      {"type": "image", "src": "media/2027-01-15-rizzuto.jpg", "alt": "Phil Rizzuto in his Yankees pinstripes in the clubhouse, photographed by Stanley Kubrick for Look magazine in 1949", "credit": "Photo: Stanley Kubrick for LOOK Magazine, Library of Congress, public domain, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Phil_Rizzuto_03976v.jpg"}
+      {
+        "type": "image",
+        "src": "media/2027-01-15-rizzuto.jpg",
+        "alt": "Phil Rizzuto in his Yankees pinstripes in the clubhouse, photographed by Stanley Kubrick for Look magazine in 1949",
+        "credit": "Photo: Stanley Kubrick for LOOK Magazine, Library of Congress, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Phil_Rizzuto_03976v.jpg"
+      }
     ],
     "sources": [
-      {"url": "https://baseballhall.org/hall-of-famers/rizzuto-phil", "supports": "1950 AL MVP with 200 hits, .324, 125 runs; Yankees won the World Series; Yankees 1941–42 and 1946–56 only; four decades in the broadcast booth with his trademark 'Holy Cow'; elected in 1994"},
-      {"url": "https://www.baseball-reference.com/players/r/rizzuph01.shtml", "supports": "1950: 200 hits, 125 runs, .324, AL MVP; Yankees only"},
-      {"url": "https://sabr.org/bioproj/person/phil-rizzuto/", "supports": "Broadcast for forty years with his trademark call 'Holy Cow'; elected to the Hall of Fame Feb. 25, 1994; nickname Scooter"},
-      {"url": "https://www.baseball-reference.com/teams/NYY/", "supports": "1950 Yankees won the World Series 4–0"},
-      {"url": "https://www.mlb.com/news/phil-rizzuto-part-in-paradise-by-the-dashboard-light", "supports": "Rizzuto's play-by-play in 'Paradise by the Dashboard Light,' recorded in 1976 at the Hit Factory; he later claimed he didn't understand the metaphor; Meat Loaf: 'Phil was no dummy -- he knew exactly what was going on'"},
-      {"url": "http://www.espn.com/espn/page2/story?page=pearlman%2F070816", "supports": "Recorded in 1976; publicly Rizzuto said he had no idea what the song was about; Meat Loaf: 'Phil was no dummy -- he knew exactly what was going on'"}
+      {
+        "url": "https://baseballhall.org/hall-of-famers/rizzuto-phil",
+        "supports": "1950 AL MVP with 200 hits, .324, 125 runs; Yankees won the World Series; Yankees 1941–42 and 1946–56 only; four decades in the broadcast booth with his trademark 'Holy Cow'; elected in 1994"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/r/rizzuph01.shtml",
+        "supports": "1950: 200 hits, 125 runs, .324, AL MVP; Yankees only"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/phil-rizzuto/",
+        "supports": "Broadcast for forty years with his trademark call 'Holy Cow'; elected to the Hall of Fame Feb. 25, 1994; nickname Scooter"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/",
+        "supports": "1950 Yankees won the World Series 4–0"
+      },
+      {
+        "url": "https://www.mlb.com/news/phil-rizzuto-part-in-paradise-by-the-dashboard-light",
+        "supports": "Rizzuto's play-by-play in 'Paradise by the Dashboard Light,' recorded in 1976 at the Hit Factory; he later claimed he didn't understand the metaphor; Meat Loaf: 'Phil was no dummy -- he knew exactly what was going on'"
+      },
+      {
+        "url": "http://www.espn.com/espn/page2/story?page=pearlman%2F070816",
+        "supports": "Recorded in 1976; publicly Rizzuto said he had no idea what the song was about; Meat Loaf: 'Phil was no dummy -- he knew exactly what was going on'"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/b/berrayo01.shtml",
+        "supports": "Berra: 1950 Yankees catcher, 3rd in 1950 AL MVP; 1951 AL MVP (so not the 1950 winner)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/m/martibi02.shtml",
+        "supports": "Billy Martin debuted April 18, 1950, with the Yankees (infielder)"
+      }
     ],
-    "notes": "Hint 2 deliberately leaves out his nickname 'Scooter,' because it's on the accept list. Distractors: McDougald (Yankees 1951–60), Coleman (2B, 1949–57, later a broadcaster mostly with the Padres, so hint 1 rules him out), Crosetti (SS 1932–48). The story doesn't give the song's release year, because MLB.com calls it Meat Loaf's '78 hit while ESPN says it came out in 1977; both agree it was recorded in 1976. The Kubrick photo is from the LOOK collection at the Library of Congress ('no known restrictions'). It is 669×1024, so I did not run sips -Z 1200, which would have enlarged it."
+    "notes": "Hint 2 deliberately leaves out his nickname 'Scooter,' because it's on the accept list. Distractors are all 1950 Yankees: Berra (3rd in the 1950 MVP vote and the 1951 MVP), Coleman (2B; later a broadcaster, mostly for the Padres, so hint 1 rules him out) and Billy Martin (rookie, debuted April 18, 1950), all per Baseball-Reference. The story doesn't give the song's release year, because MLB.com calls it Meat Loaf's '78 hit while ESPN says it came out in 1977; both agree it was recorded in 1976. The Kubrick photo is from the LOOK collection at the Library of Congress ('no known restrictions'). It is 669×1024, so I did not run sips -Z 1200, which would have enlarged it."
   },
   {
     "date": "2027-01-16",
@@ -155,27 +352,76 @@
     "category": "Name the team",
     "question": "On December 11, 1959, the Yankees acquired Roger Maris in a seven-player trade. Which team did they get him from?",
     "answer": "Kansas City Athletics",
-    "accept": ["kansas city athletics", "kansas city a's", "kansas city a’s", "kansas city as", "kansas city", "kc athletics", "kc a's", "kc a’s", "kc", "athletics", "the athletics", "a's", "a’s", "the a's", "the a’s"],
+    "accept": [
+      "kansas city athletics",
+      "kansas city a's",
+      "kansas city a’s",
+      "kansas city as",
+      "kansas city",
+      "kc athletics",
+      "kc a's",
+      "kc a’s",
+      "kc",
+      "athletics",
+      "the athletics",
+      "a's",
+      "a’s",
+      "the a's",
+      "the a’s"
+    ],
     "hints": [
       "Maris had been traded there from Cleveland in June 1958.",
       "The franchise had moved from Philadelphia after the 1954 season, and it later moved to Oakland."
     ],
-    "choices": ["Kansas City Athletics", "Washington Senators", "Detroit Tigers", "Baltimore Orioles"],
+    "choices": [
+      "Kansas City Athletics",
+      "Washington Senators",
+      "Detroit Tigers",
+      "Baltimore Orioles"
+    ],
     "story": [
       "The Yankees sent Hank Bauer, Don Larsen, Norm Siebern and Marv Throneberry to Kansas City for Maris, Joe DeMaestri and Kent Hadley. Maris won the AL MVP in each of his first two Yankee seasons, with 39 homers in 1960 and 61 in 1961.",
       "The two clubs made so many deals in those years that many saw Kansas City as an unofficial Yankee farm club. And Bauer, one of the players sent away, became the A’s manager in June 1961, the summer Maris chased Ruth."
     ],
     "media": [
-      {"type": "youtube", "id": "mPKkRCR61ds", "title": "Roger Maris breaks Babe Ruth's Home Run record in 1961"},
-      {"type": "image", "src": "media/2027-01-16-maris-jfk.jpg", "alt": "Roger Maris signing a baseball for President John F. Kennedy in the Oval Office, April 1962", "credit": "Photo: Robert Knudsen, U.S. government work, public domain, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Maris_Kennedy.gif"}
+      {
+        "type": "youtube",
+        "id": "mPKkRCR61ds",
+        "title": "Roger Maris breaks Babe Ruth's Home Run record in 1961"
+      },
+      {
+        "type": "image",
+        "src": "media/2027-01-16-maris-jfk.jpg",
+        "alt": "Roger Maris signing a baseball for President John F. Kennedy in the Oval Office, April 1962",
+        "credit": "Photo: Robert Knudsen, U.S. government work, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Maris_Kennedy.gif"
+      }
     ],
     "sources": [
-      {"url": "https://www.baseball-reference.com/players/m/marisro01.shtml", "supports": "June 15, 1958: traded by Cleveland to Kansas City; Dec. 11, 1959: traded by Kansas City with DeMaestri and Hadley to the Yankees for Bauer, Larsen, Siebern and Throneberry; 39 HR in 1960, 61 in 1961; AL MVP 1960 and 1961"},
-      {"url": "https://sabr.org/bioproj/person/roger-maris/", "supports": "Traded June 1958 from Cleveland to Kansas City; Dec. 11, 1959, trade with the Kansas City Athletics, the same seven players; KC seen by many as the Yankees' 'unofficial minor league outpost'; MVP years"},
-      {"url": "https://sabr.org/journal/article/arnold-johnsons-railroad-to-new-york/", "supports": "Dec. 11, 1959, deal (Maris and two others for Bauer, Larsen, Throneberry, Siebern); Maris 39 HR in 1960 and 61 in 1961; Bauer preparing to become the A's manager; KC era began in 1955 after Johnson bought the Philadelphia Athletics; many Yankees–A's deals and suspicion of collusion"},
-      {"url": "https://www.baseball-reference.com/teams/OAK/", "supports": "Philadelphia Athletics 1901–1954, Kansas City Athletics 1955–1967, Oakland Athletics 1968–2024"},
-      {"url": "https://sabr.org/bioproj/person/hank-bauer/", "supports": "Bauer traded for Maris; 'The Athletics were a dumping ground for unwanted Yankees'; Finley made Bauer manager in June 1961; later managed the Oakland A's for Finley"},
-      {"url": "https://www.baseball-reference.com/managers/bauerha01.shtml", "supports": "Bauer managed the 1961 Kansas City Athletics (player/manager, 102 games) and the 1962 team"}
+      {
+        "url": "https://www.baseball-reference.com/players/m/marisro01.shtml",
+        "supports": "June 15, 1958: traded by Cleveland to Kansas City; Dec. 11, 1959: traded by Kansas City with DeMaestri and Hadley to the Yankees for Bauer, Larsen, Siebern and Throneberry; 39 HR in 1960, 61 in 1961; AL MVP 1960 and 1961"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/roger-maris/",
+        "supports": "Traded June 1958 from Cleveland to Kansas City; Dec. 11, 1959, trade with the Kansas City Athletics, the same seven players; KC seen by many as the Yankees' 'unofficial minor league outpost'; MVP years"
+      },
+      {
+        "url": "https://sabr.org/journal/article/arnold-johnsons-railroad-to-new-york/",
+        "supports": "Dec. 11, 1959, deal (Maris and two others for Bauer, Larsen, Throneberry, Siebern); Maris 39 HR in 1960 and 61 in 1961; Bauer preparing to become the A's manager; KC era began in 1955 after Johnson bought the Philadelphia Athletics; many Yankees–A's deals and suspicion of collusion"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/OAK/",
+        "supports": "Philadelphia Athletics 1901–1954, Kansas City Athletics 1955–1967, Oakland Athletics 1968–2024"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/hank-bauer/",
+        "supports": "Bauer traded for Maris; 'The Athletics were a dumping ground for unwanted Yankees'; Finley made Bauer manager in June 1961; later managed the Oakland A's for Finley"
+      },
+      {
+        "url": "https://www.baseball-reference.com/managers/bauerha01.shtml",
+        "supports": "Bauer managed the 1961 Kansas City Athletics (player/manager, 102 games) and the 1962 team"
+      }
     ],
     "notes": "For the accept list, I took the brief's guidance to accept 'kansas city', 'kansas city a's' and 'athletics'. None of the wrong choices could match those. I didn't use Cleveland as a wrong choice, because hint 1 already rules it out. 'Many saw Kansas City as an unofficial Yankee farm club' is worded as a perception, following SABR. Historians disagree on whether it really was one. The video shows Maris's 61st home run, which the story mentions; I found no video of the trade itself. The JFK photo is a 1962 White House photo (PD-USGov), 599×400, converted from GIF to JPEG; I didn't enlarge it with sips."
   },
@@ -185,28 +431,63 @@
     "category": "Name the player",
     "question": "On May 2, 1939, in Detroit, Lou Gehrig took himself out of the lineup, ending his streak of 2,130 consecutive games. Who started at first base for the Yankees in his place?",
     "answer": "Babe Dahlgren",
-    "accept": ["babe dahlgren", "dahlgren", "ellsworth dahlgren"],
+    "accept": [
+      "babe dahlgren",
+      "dahlgren",
+      "ellsworth dahlgren"
+    ],
     "hints": [
       "He doubled and homered that day as the Yankees won, 22–2.",
       "He went by the same nickname as the Sultan of Swat."
     ],
-    "choices": ["Babe Dahlgren", "Tommy Henrich", "George Selkirk", "Johnny Sturm"],
+    "choices": [
+      "Babe Dahlgren",
+      "Tommy Henrich",
+      "George Selkirk",
+      "Joe Gordon"
+    ],
     "story": [
       "Gehrig, the team captain, still brought the lineup card out to the umpires, and the Briggs Stadium crowd cheered him when the end of the streak was announced. He never played in another major-league game.",
       "Dahlgren had made his big-league debut with the Red Sox in 1935, against Gehrig and the Yankees."
     ],
     "media": [
-      {"type": "image", "src": "media/2027-01-17-dahlgren.jpg", "alt": "Babe Dahlgren in a Yankees cap on his 1940 Play Ball baseball card", "credit": "Card: Play Ball, published by Bowman Gum (1940), public domain, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Babe_Dahlgren_1940.jpg"}
+      {
+        "type": "image",
+        "src": "media/2027-01-17-dahlgren.jpg",
+        "alt": "Babe Dahlgren in a Yankees cap on his 1940 Play Ball baseball card",
+        "credit": "Card: Play Ball, published by Bowman Gum (1940), public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Babe_Dahlgren_1940.jpg"
+      }
     ],
     "sources": [
-      {"url": "https://www.baseball-reference.com/boxes/DET/DET193905020.shtml", "supports": "Box score: Dahlgren 1B batting 8th, 2-for-5 with a 2B and HR; Henrich CF, Selkirk RF; Yankees 22, Tigers 2 at Briggs Stadium"},
-      {"url": "https://www.mlb.com/yankees/history/timeline-1930s", "supports": "May 2, 1939: Gehrig's 2,130-game streak ends in a 22–2 win at Detroit; Dahlgren plays first base and contributes a double and a home run"},
-      {"url": "https://sabr.org/gamesproj/game/may-2-1939-lou-gehrigs-streak-ends-in-detroit/", "supports": "Dahlgren took Gehrig's place at first; the crowd's 'deafening cheer' after the announcement; Dahlgren homered in a 22–2 win; Dahlgren debuted with the Red Sox in 1935 against Gehrig and the Yankees; Gehrig's only later game was an exhibition"},
-      {"url": "https://sabr.org/bioproj/person/babe-dahlgren/", "supports": "Gehrig brought out the lineup card and got a healthy ovation from the Briggs Stadium crowd; Dahlgren 2-for-5 with a HR and 2 RBI"},
-      {"url": "https://www.foxsports.com/stories/mlb/on-this-day-in-1939-lou-gehrig-ended-his-streak-and-never-played-again", "supports": "As captain, Gehrig delivered the lineup card to the umpires; the announcer told the crowd the streak had ended; he never played again"},
-      {"url": "https://www.espn.com/classic/s/moment010502gehrig.html", "supports": "Dahlgren replaced Gehrig and hit a home run and a double; 22–2; Gehrig never played again"},
-      {"url": "https://www.baseball-reference.com/players/d/dahlgba01.shtml", "supports": "Debut April 16, 1935, vs. NYY (with Boston); first baseman; full name Ellsworth Tenney Dahlgren"},
-      {"url": "https://www.baseball-reference.com/players/s/sturmjo01.shtml", "supports": "Sturm's only major-league season was 1941, so he wasn't on the 1939 team"}
+      {
+        "url": "https://www.baseball-reference.com/boxes/DET/DET193905020.shtml",
+        "supports": "Box score: Dahlgren 1B batting 8th, 2-for-5 with a 2B and HR; Henrich CF, Selkirk RF, Gordon 2B (so all three wrong choices played elsewhere that day); Yankees 22, Tigers 2 at Briggs Stadium"
+      },
+      {
+        "url": "https://www.mlb.com/yankees/history/timeline-1930s",
+        "supports": "May 2, 1939: Gehrig's 2,130-game streak ends in a 22–2 win at Detroit; Dahlgren plays first base and contributes a double and a home run"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/may-2-1939-lou-gehrigs-streak-ends-in-detroit/",
+        "supports": "Dahlgren took Gehrig's place at first; the crowd's 'deafening cheer' after the announcement; Dahlgren homered in a 22–2 win; Dahlgren debuted with the Red Sox in 1935 against Gehrig and the Yankees; Gehrig's only later game was an exhibition"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/babe-dahlgren/",
+        "supports": "Gehrig brought out the lineup card and got a healthy ovation from the Briggs Stadium crowd; Dahlgren 2-for-5 with a HR and 2 RBI"
+      },
+      {
+        "url": "https://www.foxsports.com/stories/mlb/on-this-day-in-1939-lou-gehrig-ended-his-streak-and-never-played-again",
+        "supports": "As captain, Gehrig delivered the lineup card to the umpires; the announcer told the crowd the streak had ended; he never played again"
+      },
+      {
+        "url": "https://www.espn.com/classic/s/moment010502gehrig.html",
+        "supports": "Dahlgren replaced Gehrig and hit a home run and a double; 22–2; Gehrig never played again"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/d/dahlgba01.shtml",
+        "supports": "Debut April 16, 1935, vs. NYY (with Boston); first baseman; full name Ellsworth Tenney Dahlgren"
+      }
     ],
     "notes": "Hint 2 points to his nickname 'Babe' without writing it. It's the Stumper's big hint, so a checker should decide whether it gives away too much. 'Babe' alone is not on the accept list, since it would also fit Ruth. The SABR game story calls Dahlgren 27 and says he was the regular first baseman 'through 1941', but he was 26 (born June 15, 1912) and went to the Braves before the 1941 season, so I used neither claim. The SABR game story also says Wally Pipp was in Detroit that day, but sources disagree on whether he was at the game or only at the team hotel, so I left it out. The card image is small (271×318); I didn't enlarge it."
   },
@@ -216,27 +497,66 @@
     "category": "Name the number",
     "question": "In 1927, Babe Ruth set a new single-season home run record. How many home runs did he hit that year?",
     "answer": "60",
-    "accept": ["60", "sixty", "60 home runs", "sixty home runs", "60 homers", "sixty homers"],
+    "accept": [
+      "60",
+      "sixty",
+      "60 home runs",
+      "sixty home runs",
+      "60 homers",
+      "sixty homers"
+    ],
     "hints": [
       "His total was more than any other American League team hit that season.",
       "Roger Maris broke the record in 1961 by hitting one more."
     ],
-    "choices": ["60", "59", "54", "47"],
+    "choices": [
+      "60",
+      "59",
+      "54",
+      "47"
+    ],
     "story": [
       "No. 60 came on September 30, 1927, in the season’s next-to-last game. With the score tied 2–2 in the 8th, Ruth hit a two-run homer off Washington’s Tom Zachary, and the Yankees won 4–2. It was his 17th homer of September.",
       "He had broken his own record of 59, set in 1921. Lou Gehrig hit 47 that year, and the Yankees swept the Pirates in the World Series."
     ],
     "media": [
-      {"type": "image", "src": "media/2027-01-18-ruth-gehrig.jpg", "alt": "Babe Ruth and Lou Gehrig in Yankees uniforms at West Point in 1927", "credit": "Photo: U.S. Military Academy, public domain (U.S. National Archives), via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth_%26_Lou_Gehrig_at_West_Point_1927.jpg"}
+      {
+        "type": "image",
+        "src": "media/2027-01-18-ruth-gehrig.jpg",
+        "alt": "Babe Ruth and Lou Gehrig in Yankees uniforms at West Point in 1927",
+        "credit": "Photo: U.S. Military Academy, public domain (U.S. National Archives), via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth_%26_Lou_Gehrig_at_West_Point_1927.jpg"
+      }
     ],
     "sources": [
-      {"url": "https://baseballhall.org/discover/short-stops/babe-ruths-60th-home-run-ball", "supports": "60 HR in 1927, more than any other AL team; 60th on Sept. 30 in the season's penultimate game, off Tom Zachary of Washington, 8th inning, 2–2 tie, two-run shot, 4–2 win; broke his record of 59 from 1921; Gehrig hit 47; 17 HR in September; sweep of the Pirates"},
-      {"url": "https://sabr.org/gamesproj/game/september-30-1927-babe-ruth-hits-record-60th-home-run/", "supports": "60th HR off Zachary in the 8th with Koenig on third, giving a 4–2 lead; 17th HR of September; previous records 54 (1920) and 59 (1921)"},
-      {"url": "https://www.baseball-reference.com/leagues/AL/1927.shtml", "supports": "1927 AL team HR: Yankees 158; next highest Philadelphia 56; others 26–55"},
-      {"url": "https://www.baseball-reference.com/players/r/ruthba01.shtml", "supports": "Ruth HR: 54 (1920), 59 (1921), 60 (1927), 54 (1928)"},
-      {"url": "https://www.baseball-reference.com/players/g/gehrilo01.shtml", "supports": "Gehrig 47 HR in 1927"},
-      {"url": "https://www.baseball-reference.com/teams/NYY/1927-schedule-scores.shtml", "supports": "Sept. 30 was game 154, a 4–2 win over Washington; the season ended Oct. 1, so it was the next-to-last game; WS swept 4–0 vs. Pittsburgh"},
-      {"url": "https://www.baseball-reference.com/players/m/marisro01.shtml", "supports": "Maris hit 61 HR in 1961"}
+      {
+        "url": "https://baseballhall.org/discover/short-stops/babe-ruths-60th-home-run-ball",
+        "supports": "60 HR in 1927, more than any other AL team; 60th on Sept. 30 in the season's penultimate game, off Tom Zachary of Washington, 8th inning, 2–2 tie, two-run shot, 4–2 win; broke his record of 59 from 1921; Gehrig hit 47; 17 HR in September; sweep of the Pirates"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/september-30-1927-babe-ruth-hits-record-60th-home-run/",
+        "supports": "60th HR off Zachary in the 8th with Koenig on third, giving a 4–2 lead; 17th HR of September; previous records 54 (1920) and 59 (1921)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/leagues/AL/1927.shtml",
+        "supports": "1927 AL team HR: Yankees 158; next highest Philadelphia 56; others 26–55"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/r/ruthba01.shtml",
+        "supports": "Ruth HR: 54 (1920), 59 (1921), 60 (1927), 54 (1928)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/g/gehrilo01.shtml",
+        "supports": "Gehrig 47 HR in 1927"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1927-schedule-scores.shtml",
+        "supports": "Sept. 30 was game 154, a 4–2 win over Washington; the season ended Oct. 1, so it was the next-to-last game; WS swept 4–0 vs. Pittsburgh"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/m/marisro01.shtml",
+        "supports": "Maris hit 61 HR in 1961"
+      }
     ],
     "notes": "Wrong choices: 59 (Ruth in 1921), 54 (Ruth in 1920 and 1928) and 47 (Gehrig in 1927). I left out Ruth's clubhouse 'Sixty! Count 'em' line: the Hall of Fame says he 'reportedly' said it, and it's profane in the original. I also left out Zachary's later claim that the ball was foul, which is lore. The photo is a 1927 U.S. Army photo (PD-USGov), already 1200 px wide."
   },
@@ -246,27 +566,70 @@
     "category": "Name the player",
     "question": "Which Yankees first baseman won the 1985 American League MVP award, driving in 145 runs?",
     "answer": "Don Mattingly",
-    "accept": ["don mattingly", "mattingly", "donnie baseball", "donny baseball", "donnie", "the hit man", "hit man"],
+    "accept": [
+      "don mattingly",
+      "mattingly",
+      "donnie baseball",
+      "donny baseball",
+      "the hit man",
+      "hit man"
+    ],
     "hints": [
       "The year before, he won the AL batting title with a .343 average.",
       "He wore No. 23 and was named Yankees captain in 1991."
     ],
-    "choices": ["Don Mattingly", "Don Baylor", "Steve Balboni", "Ken Griffey Sr."],
+    "choices": [
+      "Don Mattingly",
+      "Rickey Henderson",
+      "Don Baylor",
+      "Ken Griffey Sr."
+    ],
     "story": [
       "Mattingly also hit .324 with 35 homers that year. To fans he was “Donnie Baseball,” and he played all 14 of his big-league seasons with the Yankees.",
       "In 1987 he set a single-season record with six grand slams. Oddly, they were the only grand slams of his career."
     ],
     "media": [
-      {"type": "youtube", "id": "AHnMKW2clSs", "title": "BOS@NYY: Mattingly hits record-setting grand slam"}
+      {
+        "type": "youtube",
+        "id": "AHnMKW2clSs",
+        "title": "BOS@NYY: Mattingly hits record-setting grand slam"
+      }
     ],
     "sources": [
-      {"url": "https://www.baseball-reference.com/players/m/mattido01.shtml", "supports": "1985: .324, 35 HR, 145 RBI, AL MVP; 1984: .343 batting title; nicknames Donnie Baseball and The Hit Man; uniform numbers 46 and 23; one team"},
-      {"url": "https://sabr.org/bioproj/person/don-mattingly/", "supports": "1985: .324, 35 HR, 145 RBI; won the 1984 batting race .343 to .340; named captain March 1, 1991; No. 23 retired; six grand slams in 1987, breaking Banks and Gentile's five; 'Donnie Baseball'"},
-      {"url": "https://www.mlb.com/news/most-grand-slams-in-a-single-mlb-season-c271486320", "supports": "1984 AL batting title at .343; '85 AL MVP with 145 RBIs; six grand slams in 1987 (record shared with Hafner, 2006); never hit a slam in any other season of his 14-year career"},
-      {"url": "https://sabr.org/gamesproj/game/september-29-1987-mattinglys-record-sixth-grand-slam-sinks-red-sox/", "supports": "First career grand slam May 14, 1987; record sixth on Sept. 29, 1987, off Bruce Hurst; never hit another grand slam in his 14-year career"},
-      {"url": "https://www.espn.com/mlb/story/_/id/35391647/former-new-york-yankees-captains-awaits-aaron-judge", "supports": "Captains table: Mattingly 1991–95"}
+      {
+        "url": "https://www.baseball-reference.com/players/m/mattido01.shtml",
+        "supports": "1985: .324, 35 HR, 145 RBI, AL MVP; 1984: .343 batting title; nicknames Donnie Baseball and The Hit Man; uniform numbers 46 and 23; one team"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/don-mattingly/",
+        "supports": "1985: .324, 35 HR, 145 RBI; won the 1984 batting race .343 to .340; named captain March 1, 1991; No. 23 retired; six grand slams in 1987, breaking Banks and Gentile's five; 'Donnie Baseball'"
+      },
+      {
+        "url": "https://www.mlb.com/news/most-grand-slams-in-a-single-mlb-season-c271486320",
+        "supports": "1984 AL batting title at .343; '85 AL MVP with 145 RBIs; six grand slams in 1987 (record shared with Hafner, 2006); never hit a slam in any other season of his 14-year career"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/september-29-1987-mattinglys-record-sixth-grand-slam-sinks-red-sox/",
+        "supports": "First career grand slam May 14, 1987; record sixth on Sept. 29, 1987, off Bruce Hurst; never hit another grand slam in his 14-year career"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/35391647/former-new-york-yankees-captains-awaits-aaron-judge",
+        "supports": "Captains table: Mattingly 1991–95"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/h/henderi01.shtml",
+        "supports": "Henderson: 1985 Yankees CF/LF, 3rd in 1985 AL MVP"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/b/baylodo01.shtml",
+        "supports": "Baylor: 1985 Yankees DH"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/g/griffke01.shtml",
+        "supports": "Griffey Sr.: 1985 Yankees OF who also played 1B"
+      }
     ],
-    "notes": "I moved 'Donnie Baseball' out of the question and into the story, because a question that names an accepted answer would hand him the home run. It's on the accept list but in neither hint. 'Donnie' alone is accepted; Don Baylor (a choice) was never called Donnie. The grand-slam record is phrased as 'set a record': Hafner tied it in 2006, and I didn't check the 2026 season for a seventh. Distractors were all Yankees in the 1980s: Baylor (1983–85), Balboni (1981–83, 1989–90) and Griffey Sr. (1982–86). I relied on memory for those years. They don't affect the answer, since Mattingly was the 1985 MVP."
+    "notes": "I moved 'Donnie Baseball' out of the question and into the story, because a question that names an accepted answer would hand him the home run. It's on the accept list but in neither hint. The grand-slam record is phrased as 'set a record': Hafner tied it in 2006, and I didn't check the 2026 season for a seventh. Distractors were all on the 1985 Yankees, per Baseball-Reference: Henderson (3rd in the 1985 MVP vote), Baylor (DH) and Griffey Sr. (OF/1B). 'Donnie' alone is not accepted, to keep it away from Don Baylor."
   },
   {
     "date": "2027-01-20",
@@ -274,26 +637,65 @@
     "category": "Name the manager",
     "question": "Which manager led the Yankees to five straight World Series championships, from 1949 through 1953?",
     "answer": "Casey Stengel",
-    "accept": ["casey stengel", "stengel", "casey", "charles stengel", "the old perfessor", "old perfessor", "ol perfessor", "the old professor", "old professor"],
+    "accept": [
+      "casey stengel",
+      "stengel",
+      "casey",
+      "charles stengel",
+      "the old perfessor",
+      "old perfessor",
+      "ol perfessor",
+      "the old professor",
+      "old professor"
+    ],
     "hints": [
       "Before the Yankees hired him, he had managed two National League clubs, in Brooklyn and Boston.",
       "He later managed the brand-new New York Mets, starting in 1962."
     ],
-    "choices": ["Casey Stengel", "Joe McCarthy", "Ralph Houk", "Bucky Harris"],
+    "choices": [
+      "Casey Stengel",
+      "Joe McCarthy",
+      "Ralph Houk",
+      "Bucky Harris"
+    ],
     "story": [
       "No team had ever won five World Series in a row. Stengel did it in his first five seasons as Yankees manager, and in 12 seasons he won 10 pennants and seven titles.",
       "Long before, as a young Brooklyn outfielder, he hit the first home run ever at Ebbets Field: an inside-the-parker in an April 1913 exhibition game against the Yankees."
     ],
     "media": [
-      {"type": "image", "src": "media/2027-01-20-stengel.png", "alt": "Casey Stengel (left) with Phillies manager Eddie Sawyer at the 1950 World Series, in a newsreel still", "credit": "Newsreel still: Warner Pathé News (1950), public domain, Prelinger Archives via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Casey_Stengel_and_Eddie_Sawyer_1950.png"}
+      {
+        "type": "image",
+        "src": "media/2027-01-20-stengel.png",
+        "alt": "Casey Stengel (left) with Phillies manager Eddie Sawyer at the 1950 World Series, in a newsreel still",
+        "credit": "Newsreel still: Warner Pathé News (1950), public domain, Prelinger Archives via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Casey_Stengel_and_Eddie_Sawyer_1950.png"
+      }
     ],
     "sources": [
-      {"url": "https://baseballhall.org/hall-of-famers/stengel-casey", "supports": "Named Yankees manager in 1949; first team to win five consecutive World Series, 1949–53; 10 pennants and seven titles in 12 seasons; managed Brooklyn (1934–36), Boston (1938–43) and the Mets (1962–65); first Brooklyn player to bat, and later homer, at Ebbets Field"},
-      {"url": "https://sabr.org/bioproj/person/casey-stengel/", "supports": "Ten pennants and seven championships in 12 years; in 1952 he equaled McCarthy's four straight titles, then won in 1953; first Brooklyn player to bat at Ebbets Field and hit its first home run in an April 5 (1913) exhibition against the Yankees; managed the early-'60s Mets"},
-      {"url": "https://www.baseball-reference.com/teams/NYY/", "supports": "Stengel managed 1949–60 and won the WS 1949–53; McCarthy won 1936–39 (four straight); Harris managed 1947–48; Houk took over in 1961"},
-      {"url": "https://www.baseball-reference.com/managers/stengca01.shtml", "supports": "Managed Brooklyn Dodgers 1934–36 and Boston Bees/Braves 1938–43"},
-      {"url": "https://sabr.org/gamesproj/game/april-5-1913-ebbets-field-opens-with-inaugural-exhibition-game/", "supports": "Apr. 5, 1913, the first game at Ebbets Field, an exhibition vs. the Yankees; Stengel's inside-the-park homer scored the game's first run"},
-      {"url": "https://www.mlb.com/cut4/102-years-ago-today-the-dodgers-played-their-first-ever-game-at-ebbets-field/c-116422846", "supports": "First-ever game at Ebbets Field against the Yankees; inside-the-park home run by Stengel"}
+      {
+        "url": "https://baseballhall.org/hall-of-famers/stengel-casey",
+        "supports": "Named Yankees manager in 1949; first team to win five consecutive World Series, 1949–53; 10 pennants and seven titles in 12 seasons; managed Brooklyn (1934–36), Boston (1938–43) and the Mets (1962–65); first Brooklyn player to bat, and later homer, at Ebbets Field"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/casey-stengel/",
+        "supports": "Ten pennants and seven championships in 12 years; in 1952 he equaled McCarthy's four straight titles, then won in 1953; first Brooklyn player to bat at Ebbets Field and hit its first home run in an April 5 (1913) exhibition against the Yankees; managed the early-'60s Mets"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/",
+        "supports": "Stengel managed 1949–60 and won the WS 1949–53; McCarthy won 1936–39 (four straight); Harris managed 1947–48; Houk took over in 1961"
+      },
+      {
+        "url": "https://www.baseball-reference.com/managers/stengca01.shtml",
+        "supports": "Managed Brooklyn Dodgers 1934–36 and Boston Bees/Braves 1938–43"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/april-5-1913-ebbets-field-opens-with-inaugural-exhibition-game/",
+        "supports": "Apr. 5, 1913, the first game at Ebbets Field, an exhibition vs. the Yankees; Stengel's inside-the-park homer scored the game's first run"
+      },
+      {
+        "url": "https://www.mlb.com/cut4/102-years-ago-today-the-dodgers-played-their-first-ever-game-at-ebbets-field/c-116422846",
+        "supports": "First-ever game at Ebbets Field against the Yankees; inside-the-park home run by Stengel"
+      }
     ],
     "notes": "Retrosheet lists Stengel's April 26, 1913, inside-the-park homer as the first regular-season home run at Ebbets Field. The story says 'the first home run ever' and specifies the exhibition, which SABR (two articles), MLB.com and the Hall all support. Hint 1 says 'Brooklyn and Boston' rather than team names, because Boston's NL club was the Bees in 1938–40 and the Braves after that. I didn't use the 'never make the mistake of being seventy again' quote because I couldn't find two preferred sources for it (only SABR). The image is a 1950 newsreel frame (Prelinger Archives, public domain), 1066×800; I didn't enlarge it."
   }
