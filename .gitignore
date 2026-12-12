@@ -1,0 +1,4 @@
+.DS_Store
+# Built from content/ by tools/build.mjs (locally for previews, on GitHub for the live site)
+site/questions.js
+prototype/

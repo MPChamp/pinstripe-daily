@@ -1,0 +1,171 @@
+[
+  {
+    "date": "2026-12-25",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "sources",
+        "problem": "Minor, and the player never sees it: the baseballhall.org page is listed as supporting 'three HRs on first pitches from three pitchers; Ruth precedent', but it says neither. Everything in the question, hints and story checks out against other sources.",
+        "evidence": "https://baseballhall.org/discover/inside-pitch/reggie-jackson-game-six-hr-lifts-yankees-to-ws-champ covers the Keith Jackson/Cosell call, free agency from Baltimore after 1976, and the WS MVP, but not Ruth or first pitches. The Ruth precedent (1926 and 1928) is in https://sabr.org/gamesproj/game/october-18-1977-reggie-becomes-mr-october-with-3-home-runs-in-world-series/ and https://www.history.com/this-day-in-history/october-18/mr-october-hits-three-homers-in-three-swings.",
+        "suggested_fix": "Re-point that source line to SABR and History.com for the Ruth precedent, and to https://www.retrosheet.org/boxesetc/1977/B10180NYA1977.htm for the walk in the 2nd and the HRs off Hooton (4th), Sosa (5th) and Hough (8th) in the 8–4 win. Notes item resolved: SABR says all three homers came on first pitches, and one source questions only the Hooton pitch. Reggie took a four-pitch walk and swung at nothing else, so 'three straight swings' is true either way."
+      }
+    ],
+    "checked_claims": 25
+  },
+  {
+    "date": "2026-12-26",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "'His initials are M.T.' hands over an obvious piece of the answer, which SPEC forbids.",
+        "evidence": "SPEC: 'Neither hint may contain the answer or an obvious piece of it.' Replacement facts: Torrez was born in Topeka, Kansas and threw right-handed (https://www.baseball-reference.com/players/t/torremi01.shtml; https://sabr.org/bioproj/person/mike-torrez/). He started for Boston that day (https://www.retrosheet.org/boxesetc/1978/B10020BOS1978.htm).",
+        "suggested_fix": "“He signed with Boston as a free agent after the 1977 season, and he was the Red Sox’ starting pitcher that day.” Alternative: “He was a right-hander from Topeka, Kansas, and he started for Boston that day.”"
+      },
+      {
+        "field": "sources",
+        "problem": "Wikipedia is listed as a source, and the 'from memory' game details had no sources. All of those details are correct and are now confirmed by two reliable sources each.",
+        "evidence": "Retrosheet box and play-by-play: https://www.retrosheet.org/boxesetc/1978/B10020BOS1978.htm. Boston led 2–0; in the 7th Nettles flied out, Chambliss and White singled, Spencer flied out, then Dent homered off Torrez with 2 on and 2 out. Final 5–4, Yastrzemski 'popped to third' for the last out, Guidry W(25-3), Gossage the save. SABR Games Project, https://sabr.org/gamesproj/game/october-2-1978-bucky-dents-home-run-spurs-yankees-to-division-title-in-al-east-tiebreaker/, confirms the same sequence, 'Yastrzemski popped out to Yankees third baseman Graig Nettles in foul ground', Guidry 24-3 going in, and the WS win over the Dodgers. The SABR bio of Torrez confirms the two 1977 WS wins including Game 6 and his signing with Boston.",
+        "suggested_fix": "Replace the Wikipedia line with the Retrosheet box score, the SABR Games Project story and the SABR Torrez bio. No story changes needed."
+      }
+    ],
+    "checked_claims": 26
+  },
+  {
+    "date": "2026-12-27",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "question",
+        "problem": "The question is 46 words; SPEC allows 45.",
+        "evidence": "Word count of the draft question = 46. SPEC: 'Keep it to 45 words or fewer.'",
+        "suggested_fix": "Change 'Willie McCovey hit a screaming line drive.' to 'Willie McCovey hit a screaming liner.' (45 words)."
+      },
+      {
+        "field": "hints",
+        "problem": "Hint 1 ('He was the Yankees’ second baseman') gives it away to a lifelong fan just as fully as hint 2 does, so hint 1 doesn't 'help a little', and the Stumper loses its stumper.",
+        "evidence": "Richardson was born in Sumter, South Carolina (https://www.baseball-reference.com/players/r/richabo01.shtml; https://sabr.org/bioproj/person/bobby-richardson/). He was 1960 WS MVP on the losing team (https://www.baseball-reference.com/postseason/1960_WS.shtml shows 'MVP: Bobby Richardson' and the title 'Pittsburgh Pirates over New York Yankees (4-3)'; the SABR bio says he was 'the only player from the losing team to win the Sport Magazine World Series MVP award').",
+        "suggested_fix": "Hint 1: “He was from Sumter, South Carolina.” Hint 2: “He played second base, and two years earlier he was named World Series MVP even though the Yankees lost that Series.”"
+      },
+      {
+        "field": "story",
+        "problem": "Low priority, style. The story never describes the play itself, while SPEC asks to 'say what happened'. Every fact in it is correct: Terry's 1–0 shutout, his 1962 WS MVP, the 1960 Mazeroski HR, the 20th title, and none again until 1977.",
+        "evidence": "Retrosheet: 'M. Alou batted for O'Dell; On a bunt M. Alou singled to second; F. Alou struck out; Hiller struck out; Mays doubled to right [M. Alou to third]; McCovey lined to second' (https://www.retrosheet.org/boxesetc/1962/B10160SFN1962.htm). Hall of Fame: 'Willie Mays doubled to right field – with only a brilliant throw by Roger Maris holding the speedy Matty Alou at third base' (https://baseballhall.org/discover/inside-pitch/yankees-win-game-7-1962-world-series). The 20th title: the HOF says 'their 20th Fall Classic title', and B-R lists 27 titles, 7 of them after 1962.",
+        "suggested_fix": "Optionally open with: “Matty Alou bunted his way on to start the 9th. With two outs, Willie Mays doubled to right, but Roger Maris cut the ball off fast and held Alou at third. Then McCovey smoked one right at Richardson.”"
+      }
+    ],
+    "checked_claims": 21
+  },
+  {
+    "date": "2026-12-28",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "question",
+        "problem": "'The first Yankee to reach 3,000 hits' is loose. Paul Waner already had 3,000 hits (1942, Braves) when he played for the 1944–45 Yankees, and Wade Boggs, a former Yankee, got his in 1999. The sources say Jeter was the first to get No. 3,000 while a Yankee.",
+        "evidence": "Waner: https://www.baseball-reference.com/players/w/wanerpa01.shtml shows 'September 1, 1944: Signed as a Free Agent with the New York Yankees' and NYY 1944–45. SABR: Jeter was 'the first player to reach the 3,000-hit milestone while wearing a New York Yankees uniform' (https://sabr.org/gamesproj/game/july-9-2011-derek-jeter-homers-at-yankee-stadium-for-3000th-career-hit/). HOF: 'the first ever to record his 3,000 hits entirely in a Yankee uniform' (https://baseballhall.org/discover/inside-pitch/jeter-gets-3000th-hit-in-dramatic-fashion).",
+        "suggested_fix": "“On July 9, 2011, Derek Jeter became the first player to get his 3,000th hit as a Yankee. What kind of hit was No. 3,000: a single, double, triple or home run?”"
+      },
+      {
+        "field": "hints[1]",
+        "problem": "'A fan ... ended up with the ball' all but says the ball went into the stands, which gives the answer away. It also repeats the story.",
+        "evidence": "Replacement fact: Jeter was 'the second player to homer for his 3,000th career hit', after Wade Boggs in 1999 (SABR note 6, URL above). HOF: 'just the second player to record his 3,000th hit on a homer, following ... Wade Boggs, who accomplished the feat in 1999'.",
+        "suggested_fix": "Hint 2: “Only one player had ever reached 3,000 this way before him: Wade Boggs, in 1999.” Keep Christian Lopez in the story."
+      },
+      {
+        "field": "question/choices",
+        "problem": "Design note, not a fact error. The question already lists the four options, so the four choices repeat them, and a blind guess has a 1-in-4 shot at a home run.",
+        "evidence": "Draft question text and choices array.",
+        "suggested_fix": "Optional: end the question at 'What kind of hit was No. 3,000?' and let the choices stage offer the four options."
+      }
+    ],
+    "checked_claims": 21
+  },
+  {
+    "date": "2026-12-29",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "Hint 2 says 'nicknamed “Boomer”', and 'boomer' is on the accept list, so the hint hands him an accepted answer.",
+        "evidence": "accept list: ['david wells','wells','boomer','boomer wells']. SPEC: hints may not contain the answer. Replacement fact: Wells was 1998 ALCS MVP (https://www.baseball-reference.com/postseason/1998_ALCS.shtml shows 'ALCS MVP: David Wells'; the SABR bio at https://sabr.org/bioproj/person/david-wells/ says 'he was chosen MVP in the ALCS'). He threw left-handed (B-R).",
+        "suggested_fix": "Hint 2: “He was a burly left-hander who was named ALCS MVP that October.” Keep 'boomer' in the accept list."
+      },
+      {
+        "field": "story[1]",
+        "problem": "The hangover story is told as fact ('Wells admitted...'), but Wells backed off the book's account within days. Sources disagree, so SPEC rules 2 and 6 apply.",
+        "evidence": "Jay Jaffe in SI quotes the 2003 book Perfect I’m Not: 'half-drunk, with bloodshot eyes, monster breath, and a raging, skull-rattling hangover' (https://www.si.com/mlb/2013/05/17/david-wells-perfect-game-anniversary-yankees). ESPN, Mar. 1, 2003: Wells said 'I went out the night before and now it says I'm drunk that day... I wasn't. I took some aspirin and had a headache', and blamed his co-writer (https://www.espn.com/mlb/news/2003/0301/1516806.html). The SABR bio adds: 'Wells later said he was misquoted.'",
+        "suggested_fix": "“Years later, his 2003 autobiography claimed he pitched it half-drunk and badly hung over. Wells quickly backed off, saying he’d only had a headache.”"
+      },
+      {
+        "field": "choices",
+        "problem": "Low priority, answering the notes question. Orlando Hernández is definitely wrong and was a 1998 Yankee, but he didn't debut until June 3, 1998, after this game. A sharp fan can rule him out at once. Cone and Pettitte are fine.",
+        "evidence": "https://www.baseball-reference.com/players/h/hernaor01.shtml shows 'Debut: June 3, 1998'. Irabu, Cone and Pettitte are on the 1998 NYY roster (https://www.baseball-reference.com/teams/NYY/1998.shtml).",
+        "suggested_fix": "Optional: swap Orlando Hernández for Hideki Irabu, who was in the rotation in May 1998."
+      },
+      {
+        "field": "sources",
+        "problem": "Wikipedia is listed. The facts it was cited for are confirmed elsewhere.",
+        "evidence": "Attendance 49,820 and 4–0: Retrosheet (https://www.retrosheet.org/boxesetc/1998/B05170NYA1998.htm) and MLB.com (https://www.mlb.com/news/1998-yankees-recall-david-wells-perfect-game-c277200168). Larsen 1956 as the only earlier Yankees perfect game: B-R no-hitter list (https://www.baseball-reference.com/friv/no-hitters-and-perfect-games.shtml), where the NYY perfect games are Larsen 1956, Wells 1998, Cone 1999 and Germán 2023. 'Graduated' from Point Loma: Baltimore Sun gives 'Larsen, Class of ’47, Wells, Class of ’82', and SABR calls them fellow Point Loma alumni.",
+        "suggested_fix": "Replace the Wikipedia line with Retrosheet, the B-R perfect-game list, MLB.com and the ESPN 2003 story."
+      }
+    ],
+    "checked_claims": 20
+  },
+  {
+    "date": "2026-12-30",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "accept",
+        "problem": "The bare 'reggie' is accepted. The prototype's match() accepts any guess that contains an accept entry of 5+ letters as a whole word, so 'Reggie Jackson pennants' (a wrong choice), or 'Reggie posters', would score as correct.",
+        "evidence": "prototype/index.html match(): `return a.length>=5&&(\" \"+g+\" \").includes(\" \"+a+\" \")`. choices include 'Reggie Jackson pennants'. SPEC: 'Never accept something that would also fit a wrong answer.'",
+        "suggested_fix": "Remove 'reggie' from accept. Keep 'reggie bar(s)', 'reggie candy bar(s)', 'candy bar(s)', 'candy', 'chocolate bar(s)' and 'chocolate'."
+      },
+      {
+        "field": "story[1]",
+        "problem": "The Bob Lemon quote ('People starving all over the world and 30 billion calories are laying on the field') isn't confirmed by two reliable sources. The only versions found differ in wording and are non-preferred sites, and SABR attributes a different quote to Lemon from that game.",
+        "evidence": "Harvey Frommer (baseballguru.com) has '...30 billion calories are laying there', not 'on the field'. SABR Games Project, citing Newsday, Apr. 14, 1978, has Lemon saying: 'Must be some great candy bar if they throw it instead of eating it. They ought to advertise it as the candy bar built for throwing.' (https://sabr.org/gamesproj/game/april-13-1978-how-sweet-it-is-reggie-jacksons-candy-bar-makes-debut/). No NYT, MLB.com or other preferred source carrying the 'calories' quote was found.",
+        "suggested_fix": "Paraphrase without quotes: “White Sox manager Bob Lemon grumbled about all that candy on his field. That July, Lemon took over as the Yankees’ manager, and he won the World Series.” The Lemon job facts are verified: SABR bio says he was hired July 25, 1978, and B-R shows 1978 CHW then NYY, WS champs."
+      },
+      {
+        "field": "question",
+        "problem": "'Every fan' and 'thousands of them came flying onto the field' go beyond what the sources agree on. SABR says all 44,667 fans got a bar but that 'more than 500 fans threw the candy'. History.com says 'thousands'.",
+        "evidence": "SABR (URL above): 'a crowd of 44,667 (all of whom were handed a Reggie Bar upon entering)' and 'more than 500 fans threw the candy onto the field'. History.com says 'give away thousands of Reggie! bars to fans... the shower of thousands of candy bars' (https://www.history.com/this-day-in-history/april-13/reggie-jackson-candy-bars-yankee-stadium). Retrosheet confirms the 1st-inning 3-run HR off Wood, 4–2, Guidry W and attendance 44,667 (https://www.retrosheet.org/boxesetc/1978/B04130NYA1978.htm).",
+        "suggested_fix": "“At the Yankees’ 1978 home opener, fans got a free giveaway at the gate. When Reggie Jackson homered in the 1st inning, they came raining down onto the field. What was the giveaway?”"
+      },
+      {
+        "field": "hints",
+        "problem": "Low priority. For a Reggie fan, hint 1 (his famous 'they’d name a candy bar after me' line) is probably the bigger giveaway, not the smaller one. Both quotes are fairly attributed: Reggie's line by SABR, Baseball Almanac and History.com; Catfish's by Baseball Almanac and Harvey Frommer. The 1979 Washington Post 'The Bronx Zoo' reportedly has the Catfish line too, but it returned 403 and I couldn't read it. Neither quote has a preferred-list source quoting it directly.",
+        "evidence": "https://www.baseball-almanac.com/quotes/quojackr.shtml has 'If I was playing in New York ... they’d name a candy bar after me' and, from Catfish Hunter, 'When you unwrap a Reggie bar, it tells you how good it is.' SABR (URL above) has the prediction. Frommer has 'Open it and it tells you how good it is' from Hunter.",
+        "suggested_fix": "Optional: Hint 1: “It was a brand-new product that spring, with Reggie’s name on it.” This also fits the pennant distractor, so it helps only a little. Hint 2: “Reggie had once predicted that if he ever played in New York, they’d name one after him.” The Catfish line could move to the story."
+      }
+    ],
+    "checked_claims": 20
+  },
+  {
+    "date": "2026-12-31",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "story[1]",
+        "problem": "'Reggie said later he thought Willie Randolph had it' isn't confirmed by any reliable source. The only source found is a Substack post quoting an unnamed Reggie memoir.",
+        "evidence": "The Boston Globe, 1977 (https://www.bostonglobe.com/sports/1977/06/19/yankees-strife-boils-over-fenway-dugout/D99BG9OHh2fWPVWToqPq2M/story.html), says only that the ball 'blooped about 100 feet between second baseman Willie Randolph and Jackson'; it has no explanation from Jackson. ESPN Classic (https://www.espn.com/classic/s/000807billymartinadd.html) and the SABR Reggie bio don't mention it either.",
+        "suggested_fix": "Replace with verified detail: “Reggie already had two hits that day, and Boston won 10–4. Four months later, Reggie and Billy were celebrating a World Series title together.” Sources: Retrosheet (https://www.retrosheet.org/boxesetc/1977/B06180BOS1977.htm) shows Jackson 3 AB, 2 H and BOS 10, NY 4. ESPN Classic says 'a nationally televised 10-4 loss' and that he 'already had two hits'."
+      },
+      {
+        "field": "story[0]",
+        "problem": "'With Yogi Berra and Elston Howard holding Martin back': sources disagree on who held whom. A third coach, Dick Howser, is also named.",
+        "evidence": "Retrosheet: 'had to be separated by coaches Yogi Berra and Elston Howard'. Globe: 'coaches Elston Howard and Yogi Berra were called upon to restrain both men'. ESPN Classic: Howard stepped between them, while Howser and Berra restrained Martin. SABR Games Project (https://sabr.org/gamesproj/game/june-24-1977-reggie-jacksons-single-in-the-11th-inning-leads-yankees-over-red-sox/): 'restrained by three Yankee coaches, Elston Howard, Dick Howser, and Yogi Berra'.",
+        "suggested_fix": "“...caught the dugout blowup, with coaches Yogi Berra and Elston Howard stepping in to separate them.”"
+      },
+      {
+        "field": "story[0]",
+        "problem": "Low priority wording. Rice's hit was a half-swing bloop, not really a 'fly ball'. And 'NBC’s Game of the Week' is backed only by blogs, while NBC cameras on national TV are confirmed.",
+        "evidence": "Globe: 'a seemingly innocent half-swing double by Jim Rice', and 'the NBC camera that shot directly into the dugout'. SABR June 24 game: 'Jim Rice hit a bloop single-turned-double to right field'. ESPN Classic: 'checked-swing hit', 'The NBC cameras caught the episode.'",
+        "suggested_fix": "“Jim Rice’s half-swing bloop dropped in front of Reggie in right, and Rice coasted into second with a double. Martin sent Blair out mid-inning, and NBC’s cameras caught the dugout blowup...”"
+      }
+    ],
+    "checked_claims": 22
+  }
+]

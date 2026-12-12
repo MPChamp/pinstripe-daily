@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pinstripe Daily</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c2340">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pinstripe">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Libre+Franklin:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top">
+  <h1>Pinstripe Daily</h1>
+  <p class="lede">One Yankees question a day. Get it with no hints and it’s a home run. Every hint costs you a base.</p>
+</header>
+<main class="wrap">
+  <article class="card" id="card"><p>Loading today’s question…</p></article>
+</main>
+<section class="wrap season" aria-labelledby="season-h">
+  <h2 id="season-h">Your season</h2>
+  <div id="stats"></div>
+  <div id="cal"></div>
+</section>
+<footer class="wrap foot">
+  <details>
+    <summary>How scoring works</summary>
+    <ul>
+      <li>Type your answer. Get it with no hints and it’s a home run.</li>
+      <li>A wrong guess or a tap on “hint” shows the next clue, and costs one base: triple, then double.</li>
+      <li>The last clue is four choices. Pick the right one for a single. A wrong pick is a strikeout.</li>
+      <li>Missed a day? Tap it on the calendar to play it later.</li>
+      <li>Your hitting streak counts days in a row with a hit.</li>
+    </ul>
+  </details>
+  <p id="mode"></p>
+</footer>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
