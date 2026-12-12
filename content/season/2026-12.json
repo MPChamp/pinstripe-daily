@@ -1,0 +1,411 @@
+[
+  {
+    "date": "2026-12-25",
+    "level": "Easy",
+    "category": "Name the player",
+    "intro": "Merry Christmas! Here’s the first question of your season. A new one shows up every day, all year long.",
+    "question": "Game 6 of the 1977 World Series, Yankees vs. Dodgers at Yankee Stadium. One Yankee hit three home runs that night to clinch the championship. Who was he?",
+    "answer": "Reggie Jackson",
+    "accept": [
+      "reggie jackson",
+      "jackson",
+      "reggie",
+      "mr october",
+      "mister october"
+    ],
+    "hints": [
+      "He had joined the Yankees as a free agent the winter before, after one season with the Baltimore Orioles.",
+      "He wore No. 44 and was named World Series MVP."
+    ],
+    "choices": [
+      "Reggie Jackson",
+      "Thurman Munson",
+      "Chris Chambliss",
+      "Graig Nettles"
+    ],
+    "story": [
+      "Reggie walked on four pitches his first time up. Then he homered off Burt Hooton in the 4th, Elías Sosa in the 5th and Charlie Hough in the 8th, on three straight swings. The Yankees won 8–4 for their first title since 1962.",
+      "Until that night, only Babe Ruth had hit three homers in a World Series game, and he did it twice (1926 and 1928). Reggie finished the Series hitting .450 with five home runs."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "CDbP2c_WHOg",
+        "title": "Must C Classic: Reggie Jackson hits three straight homers in Game 6 to become Mr. October"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sabr.org/gamesproj/game/october-18-1977-reggie-becomes-mr-october-with-3-home-runs-in-world-series/",
+        "supports": "walk on four pitches; HRs off Hooton, Sosa, Hough on first pitches; 8–4; Ruth precedent"
+      },
+      {
+        "url": "https://www.history.com/this-day-in-history/october-18/mr-october-hits-three-homers-in-three-swings",
+        "supports": "three homers on three swings, clinching the title"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1977_WS.shtml",
+        "supports": "Series result; Jackson .450, 5 HR, MVP"
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "date": "2026-12-26",
+    "level": "Hard",
+    "category": "Name the pitcher",
+    "question": "October 2, 1978: a one-game playoff at Fenway Park for the AL East title. In the 7th inning, Bucky Dent hit a three-run homer over the Green Monster to put the Yankees ahead. Which Red Sox pitcher gave it up?",
+    "answer": "Mike Torrez",
+    "accept": [
+      "mike torrez",
+      "torrez"
+    ],
+    "hints": [
+      "He had pitched for the Yankees the year before and won two games in the 1977 World Series, including the Game 6 clincher.",
+      "He signed with Boston as a free agent after the 1977 season, and he started this game for the Red Sox."
+    ],
+    "choices": [
+      "Mike Torrez",
+      "Luis Tiant",
+      "Dennis Eckersley",
+      "Bill Lee"
+    ],
+    "story": [
+      "Boston led 2–0 when Dent came up with two on and two out. His fly ball cleared the Wall, and the Yankees held on to win 5–4 when Goose Gossage got Carl Yastrzemski to pop out to Graig Nettles.",
+      "Ron Guidry got the win, his 25th of the season. Later that month the Yankees beat the Dodgers in the World Series again."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "0tl7xW4Oxo0",
+        "title": "Bucky Dent's HR in the AL East Playoff Game"
+      },
+      {
+        "type": "youtube",
+        "id": "zQADZPDHsGY",
+        "title": "Bucky Dent and Mike Torrez reminisce about 1978's one-game playoff"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1978/B10020BOS1978.htm",
+        "supports": "box score and play-by-play: Torrez starter, Dent 3-run HR in 7th, 5–4, Guidry W"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/october-2-1978-bucky-dents-home-run-spurs-yankees-to-division-title-in-al-east-tiebreaker/",
+        "supports": "2–0 Boston lead, two on and two out, Yaz pop-up to Nettles"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/mike-torrez/",
+        "supports": "1977 Yankees, two WS wins, signed with Boston as a free agent"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1977_WS.shtml",
+        "supports": "Torrez won Games 3 and 6 of the 1977 WS"
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "date": "2026-12-27",
+    "level": "Stumper",
+    "category": "Name the player",
+    "question": "Game 7 of the 1962 World Series at Candlestick Park. The Yankees led the Giants 1–0 with two outs in the bottom of the 9th and runners on second and third. Willie McCovey hit a screaming liner. Which Yankee caught it to end the Series?",
+    "answer": "Bobby Richardson",
+    "accept": [
+      "bobby richardson",
+      "richardson"
+    ],
+    "hints": [
+      "He was from Sumter, South Carolina.",
+      "He played second base, and two years earlier he was named World Series MVP even though the Yankees lost that Series."
+    ],
+    "choices": [
+      "Bobby Richardson",
+      "Tony Kubek",
+      "Clete Boyer",
+      "Tom Tresh"
+    ],
+    "story": [
+      "Matty Alou reached on a bunt single, and with two outs Willie Mays doubled. Roger Maris’s quick throw held Alou at third, so up came McCovey, and his liner went right to Richardson.",
+      "Ralph Terry finished a 1–0 shutout and was named Series MVP, two years after giving up Bill Mazeroski’s Series-ending home run in 1960.",
+      "It was the Yankees’ 20th championship, and their last until Reggie’s big night in 1977."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "IdxgIoroxVs",
+        "title": "1962 World Series, Game 7-Final Out (Lost TV Call)"
+      },
+      {
+        "type": "image",
+        "src": "media/2026-12-27-bobby-richardson.jpg",
+        "alt": "Bobby Richardson in his Yankees pinstripes, posing with a bat in the mid-1960s",
+        "credit": "Photo: Requena Pan American Photos, public domain (published without copyright notice), via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Bobby_Richardson_-_New_York_Yankees.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1962/B10160SFN1962.htm",
+        "supports": "Game 7 play-by-play: Alou bunt single, Mays double, McCovey liner to Richardson, 1–0"
+      },
+      {
+        "url": "https://baseballhall.org/discover/inside-pitch/yankees-win-game-7-1962-world-series",
+        "supports": "Richardson catch, Terry shutout and MVP, 20th title"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/bobby-richardson/",
+        "supports": "from Sumter, SC; second baseman; 1960 WS MVP on losing team"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1960_WS.shtml",
+        "supports": "1960 WS: Richardson MVP, Mazeroski HR off Terry"
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "date": "2026-12-28",
+    "level": "Easy",
+    "category": "The moment",
+    "question": "On July 9, 2011, Derek Jeter became the first player to get his 3,000th hit as a Yankee. What kind of hit was No. 3,000?",
+    "answer": "A home run",
+    "accept": [
+      "home run",
+      "homer",
+      "homerun",
+      "hr",
+      "dinger",
+      "homered",
+      "home run off david price"
+    ],
+    "hints": [
+      "It came in the 3rd inning at Yankee Stadium, off Tampa Bay’s David Price.",
+      "Before Jeter, only one player had reached 3,000 hits this way: Wade Boggs, in 1999."
+    ],
+    "choices": [
+      "Home run",
+      "Single",
+      "Double",
+      "Triple"
+    ],
+    "story": [
+      "Jeter didn’t stop there. He went 5-for-5, and his single in the 8th drove in the go-ahead run in a 5–4 win over the Rays.",
+      "He was the 28th player in history with 3,000 hits. Christian Lopez handed the ball back, and the Yankees thanked him with luxury-box tickets and memorabilia."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "a5MJDtsBHwA",
+        "title": "Iconic: Jeter homers for his 3,000th hit in 2011"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sabr.org/gamesproj/game/july-9-2011-derek-jeter-homers-at-yankee-stadium-for-3000th-career-hit/",
+        "supports": "HR off Price for No. 3,000; 5-for-5; go-ahead single; 5–4; Boggs precedent"
+      },
+      {
+        "url": "https://baseballhall.org/discover/inside-pitch/jeter-gets-3000th-hit-in-dramatic-fashion",
+        "supports": "28th player; first to reach 3,000 as a Yankee; Lopez returned the ball"
+      }
+    ],
+    "notes": "Not \"first Yankee to 3,000 hits\": Paul Waner already had 3,000 when he played for the 1944–45 Yankees."
+  },
+  {
+    "date": "2026-12-29",
+    "level": "Easy",
+    "category": "Name the pitcher",
+    "question": "On May 17, 1998, a Yankee pitched a perfect game against the Minnesota Twins at Yankee Stadium: 27 up, 27 down. Who was he?",
+    "answer": "David Wells",
+    "accept": [
+      "david wells",
+      "wells",
+      "boomer",
+      "boomer wells"
+    ],
+    "hints": [
+      "He went to the same San Diego high school as Don Larsen.",
+      "He was a burly left-hander who was named ALCS MVP that October."
+    ],
+    "choices": [
+      "David Wells",
+      "David Cone",
+      "Andy Pettitte",
+      "Hideki Irabu"
+    ],
+    "story": [
+      "Wells beat the Twins 4–0 in front of 49,820 fans. It was the first regular-season perfect game in Yankees history. Don Larsen’s 1956 World Series gem had been the only one before it, and both men graduated from Point Loma High School.",
+      "His 2003 autobiography said he pitched it nursing a brutal hangover, but within days of the book coming out, Wells walked that back and said he hadn’t been drunk."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "pRxsEbQUID4",
+        "title": "The last out of David Wells' perfect game"
+      },
+      {
+        "type": "youtube",
+        "id": "U2H36_hoa_E",
+        "title": "Watch all 27 outs of David Wells' perfect game"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1998/B05170NYA1998.htm",
+        "supports": "box score: 4–0 over Minnesota, attendance"
+      },
+      {
+        "url": "https://www.mlb.com/news/1998-yankees-recall-david-wells-perfect-game-c277200168",
+        "supports": "perfect game recap"
+      },
+      {
+        "url": "https://www.baseball-reference.com/friv/no-hitters-and-perfect-games.shtml",
+        "supports": "first regular-season Yankees perfect game; Larsen 1956 the only one before"
+      },
+      {
+        "url": "https://www.baltimoresun.com/1998/05/18/wells-perfect-day-left-hander-baffles-twins-joins-larsen-in-yankees-lore/",
+        "supports": "Point Loma High School: Larsen class of 1947, Wells class of 1982"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1998_ALCS.shtml",
+        "supports": "Wells 1998 ALCS MVP"
+      },
+      {
+        "url": "https://www.espn.com/mlb/news/2003/0301/1516806.html",
+        "supports": "hangover claim in the book, and Wells backing off it"
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "date": "2026-12-30",
+    "level": "Medium",
+    "category": "Name the giveaway",
+    "question": "At the Yankees’ 1978 home opener, fans got a free giveaway at the gate. When Reggie Jackson homered in the 1st inning, they came raining down onto the field. What was the giveaway?",
+    "answer": "Reggie! candy bars",
+    "accept": [
+      "reggie bar",
+      "reggie bars",
+      "reggie candy bar",
+      "reggie candy bars",
+      "candy bar",
+      "candy bars",
+      "candy",
+      "chocolate bar",
+      "chocolate bars",
+      "chocolate"
+    ],
+    "hints": [
+      "Catfish Hunter joked that when you unwrap one, it tells you how good it is.",
+      "Reggie had once predicted that if he ever played in New York, they’d name one after him."
+    ],
+    "choices": [
+      "Reggie! candy bars",
+      "Yankees seat cushions",
+      "Reggie Jackson pennants",
+      "Souvenir baseballs"
+    ],
+    "story": [
+      "Reggie homered off White Sox knuckleballer Wilbur Wood, and the grounds crew needed about five minutes to clear the candy. The Yankees won 4–2, with Ron Guidry getting the win.",
+      "The White Sox manager that day was Bob Lemon. That July he took over as the Yankees’ manager, and he won the World Series."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "6JCo02BjpZ4",
+        "title": "Reggie Jackson remembers the Reggie! Bar"
+      },
+      {
+        "type": "image",
+        "src": "media/2026-12-30-reggie-jackson.jpg",
+        "alt": "Reggie Jackson, wearing No. 44, swings at Yankee Stadium in 1979",
+        "credit": "Photo: Jim Accordino, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Reggie_Jackson_bats_at_Yankee_Stadium.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sabr.org/gamesproj/game/april-13-1978-how-sweet-it-is-reggie-jacksons-candy-bar-makes-debut/",
+        "supports": "giveaway, HR off Wood, candy thrown, delay, 4–2, Lemon managing Chicago"
+      },
+      {
+        "url": "https://www.history.com/this-day-in-history/april-13/reggie-jackson-candy-bars-yankee-stadium",
+        "supports": "April 13, 1978, candy bars on the field"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1978/B04130NYA1978.htm",
+        "supports": "box score: 4–2, Guidry W, Jackson HR off Wood in the 1st"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/quotes/quojackr.shtml",
+        "supports": "Reggie candy bar prediction; Catfish Hunter unwrap joke"
+      }
+    ],
+    "notes": "Lemon quote dropped: wording differs between sources."
+  },
+  {
+    "date": "2026-12-31",
+    "level": "Medium",
+    "category": "Name the player",
+    "question": "June 18, 1977, at Fenway Park on national TV: Billy Martin pulled Reggie Jackson out of right field in the middle of an inning, and the two nearly came to blows in the dugout. Which Yankee did Martin send out to replace Reggie?",
+    "answer": "Paul Blair",
+    "accept": [
+      "paul blair",
+      "blair"
+    ],
+    "hints": [
+      "Martin was angry that Reggie hadn’t hustled after a Jim Rice hit that fell in front of him.",
+      "He was a slick-fielding veteran outfielder who had won eight Gold Gloves with the Baltimore Orioles."
+    ],
+    "choices": [
+      "Paul Blair",
+      "Lou Piniella",
+      "Roy White",
+      "Mickey Rivers"
+    ],
+    "story": [
+      "Jim Rice’s half-swing bloop dropped in front of Reggie in right, and Rice wound up on second with a double. Martin sent Blair out mid-inning, and NBC’s cameras caught the dugout blowup, with coaches Yogi Berra and Elston Howard stepping in to separate them.",
+      "Reggie already had two hits that day, and Boston won 10–4. Four months later, Reggie and Billy were celebrating a World Series title together."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "cw8ySODBnhU",
+        "title": "June 18, 1977-Billy vs  Reggie (WPIX Clips)"
+      },
+      {
+        "type": "youtube",
+        "id": "0waDmNxikPU",
+        "title": "Reggie Jackson and Billy Martin have heated exchange at Fenway Park"
+      },
+      {
+        "type": "image",
+        "src": "media/2026-12-31-paul-blair.jpg",
+        "alt": "Paul Blair signing baseballs for sailors aboard the submarine USS Norfolk in 2007",
+        "credit": "Photo: U.S. Navy, Mass Communication Specialist 2nd Class Roadell Hickman, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:US_Navy_070907-N-7441H-004_Sports_celebrity_Paul_Blair_autographs_baseballs_for_Sailors_aboard_attack_submarine_USS_Norfolk_(SSN_714).jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1977/B06180BOS1977.htm",
+        "supports": "box score: Boston 10–4; Jackson 2 hits; Blair replaced him in right"
+      },
+      {
+        "url": "https://www.bostonglobe.com/sports/1977/06/19/yankees-strife-boils-over-fenway-dugout/D99BG9OHh2fWPVWToqPq2M/story.html",
+        "supports": "Fenway dugout confrontation on national TV, Rice hit"
+      },
+      {
+        "url": "https://www.espn.com/classic/s/000807billymartinadd.html",
+        "supports": "Martin pulls Jackson for not hustling; coaches separate them"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/b/blairpa01.shtml",
+        "supports": "Blair: eight Gold Gloves with Baltimore"
+      }
+    ],
+    "notes": "The \"Reggie thought Randolph had it\" line was dropped: no reliable source."
+  }
+]
