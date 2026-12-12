@@ -1,0 +1,302 @@
+[
+  {
+    "date": "2027-01-01",
+    "level": "Medium",
+    "category": "Name the company",
+    "question": "On January 3, 1973, a group led by George Steinbrenner bought the Yankees for about $10 million. Which company sold the team to them?",
+    "answer": "CBS",
+    "accept": ["cbs", "cbs inc", "columbia broadcasting system", "the columbia broadcasting system", "cbs television", "cbs tv"],
+    "hints": [
+      "It had owned the Yankees since 1964, and two years later the team finished in last place.",
+      "It was a television network, home of Walter Cronkite’s evening news."
+    ],
+    "choices": ["CBS", "NBC", "ABC", "Gulf+Western"],
+    "story": [
+      "Steinbrenner, who ran the American Ship Building Company, was introduced at a news conference that day. Mike Burke, the CBS executive who had been running the Yankees, was part of the new group, but he was gone within about four months.",
+      "On the day of the sale, Steinbrenner said, “We plan absentee ownership,” and added, “I’ll stick to building ships.” It didn’t quite work out that way."
+    ],
+    "media": [
+      {"type": "image", "src": "media/2027-01-01-steinbrenner.jpg", "alt": "George Steinbrenner smiling, in a dark suit and striped tie, in January 1980", "credit": "Photo: Bernard Gotfryd, public domain, via Library of Congress and Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:George_Steinbrenner_1980_(cropped).jpg"}
+    ],
+    "sources": [
+      {"url": "https://sabr.org/bioproj/person/george-steinbrenner/", "supports": "Jan 3, 1973 news conference announcing the sale; $10 million; CBS bought the team in 1964; Burke, the CBS VP running the Yankees, was part of the deal and out by April 1973; American Ship Building; quotes “We plan absentee ownership” and “I’ll stick to building ships”"},
+      {"url": "https://www.history.com/this-day-in-history/january-3/yankees-george-steinbrenner-mlb-owners", "supports": "Jan 3, 1973: 12-member group headed by Steinbrenner buys Yankees from CBS for $10 million; CBS owned the team since 1964; Burke part of the group, resigned about four months later"},
+      {"url": "https://archive.seattletimes.com/archive/19980426/2747287/george-steinbrenner-imperious-bombastic-yankee-boss-for-25-years", "supports": "$10 million purchase from CBS Inc., Jan 3, 1973; full quote “We plan absentee ownership as far as running the Yankees is concerned … I’ll stick to building ships”; American Ship Building Co."},
+      {"url": "https://www.espn.com/classic/biography/s/Steinbrenner_George.html", "supports": "Jan 3, 1973 purchase from CBS for $10 million; Steinbrenner and Burke general partners; Burke resigned after only four months"},
+      {"url": "https://www.baseball-reference.com/teams/NYY/1966.shtml", "supports": "1966 Yankees 70–89–1, 10th (last) in the AL"},
+      {"url": "https://sabr.org/journal/article/the-best-last-place-team-ever-1966-yankees-didnt-know-how-to-finish-last/", "supports": "1966 Yankees finished last (tenth), 70–89"},
+      {"url": "https://interviews.televisionacademy.com/shows/cbs-evening-news-with-walter-cronkite", "supports": "Cronkite anchored the CBS Evening News from April 1962 to March 1981"},
+      {"url": "https://www.history.com/this-day-in-history/march-6/walter-cronkite-retires-from-cbs-evening-news", "supports": "Cronkite was the CBS Evening News anchor from 1962 to 1981"}
+    ],
+    "notes": "Price is widely reported as $10 million; some accounts give a net $8.8 million after CBS bought back two parking garages, so the question says 'about $10 million.' Sources disagree on what CBS paid in 1964 ($11.2M for 80% vs. $13.2M), so that's left out. Steinbrenner's quote is double-sourced (SABR and Seattle Times); the story uses only the words both sources share. 'It didn’t quite work out that way' is editorial framing, not a factual claim. Gulf+Western (owner of Madison Square Garden's teams from 1977) never owned the Yankees."
+  },
+  {
+    "date": "2027-01-02",
+    "level": "Hard",
+    "category": "Name the owner",
+    "question": "On January 5, 1920, the Yankees announced they had bought Babe Ruth from the Boston Red Sox. Who was the Red Sox owner who sold him?",
+    "answer": "Harry Frazee",
+    "accept": ["harry frazee", "frazee", "harry h. frazee", "harry h frazee"],
+    "hints": [
+      "He bought the Red Sox in 1916 and sold them in 1923.",
+      "He was a Broadway theater producer. Legend says, wrongly, that he sold Ruth to pay for the musical “No, No, Nanette.”"
+    ],
+    "choices": ["Harry Frazee", "Joseph Lannin", "Bob Quinn", "Tom Yawkey"],
+    "story": [
+      "The deal was struck in late December 1919. The price was $100,000, paid in four yearly installments of $25,000. Ruth had just set a single-season record with 29 home runs for Boston. In his first year as a Yankee, he hit 54.",
+      "The story that Frazee sold Ruth to bankroll “No, No, Nanette” doesn’t add up: that show didn’t open on Broadway until 1925, more than five years after the sale."
+    ],
+    "media": [
+      {"type": "image", "src": "media/2027-01-02-frazee.jpg", "alt": "Portrait of Red Sox owner Harry Frazee, about 1916", "credit": "Photo: Bain News Service, public domain, via Library of Congress and Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Harry_Frazee,_Boston_AL_team_owner_(baseball)_LCCN2014703110.tif"}
+    ],
+    "sources": [
+      {"url": "https://baseballhall.org/discover/sale-of-ruth-to-yankees-shook-baseball-world", "supports": "sale announced Jan 5, 1920, completed about a week earlier; $100,000 in four annual $25,000 installments; Ruth’s 29 HR in 1919 set a new single-season record"},
+      {"url": "https://sabr.org/journal/article/sale-of-the-century-the-yankees-bought-babe-ruth-for-nothing/", "supports": "Jan 5, 1920 announcement; $100,000 payable in four $25,000 installments; Frazee a theatrical agent and producer"},
+      {"url": "https://baseballhall.org/discover-more/stories/short-stops/the-deal-that-changed-the-game", "supports": "sale released to the press Jan 5, 1920, 11 days after it was struck; $100,000; 29-HR record in 1919"},
+      {"url": "https://sabr.org/bioproj/person/harry-frazee/", "supports": "Frazee bought the Red Sox from Lannin in late 1916 and sold to the Quinn group in 1923; Broadway producer; sold Ruth Dec 26, 1919; 'No, No, Nanette' reached Broadway Sept 16, 1925; rejects the Nanette myth"},
+      {"url": "https://glennstout.com/the-selling-of-the-babe-nothing-but-the-truth/", "supports": "Frazee a leading Broadway producer; 'No, No, Nanette' debuted in 1925; the claim that the Ruth sale financed it is inaccurate"},
+      {"url": "https://sabr.org/bioproj/topic/boston-red-sox-team-ownership-history/", "supports": "owners: Lannin to Nov 1916, Frazee Nov 1916–July 1923, Quinn 1923–33, Yawkey 1933–76 (distractors wrong)"},
+      {"url": "https://www.mlb.com/redsox/history/owners", "supports": "Red Sox owners: Lannin 1913–16, Frazee 1917–23, Quinn 1923–33, Yawkey 1933–76"},
+      {"url": "https://sabr.org/bioproj/person/babe-ruth/", "supports": "record 29 HR in 1919; 54 HR in 1920"},
+      {"url": "https://www.baseball-reference.com/players/r/ruthba01.shtml", "supports": "29 HR for Boston in 1919; 54 HR for the Yankees in 1920"}
+    ],
+    "notes": "One secondary site (Bronx Pinstripes) dates the announcement Jan 3, 1920; the Hall of Fame and SABR both say Jan 5. MLB.com lists Frazee as owner '1917–23' (by season); SABR says he took over in November 1916, so hint 1 says he bought the team in 1916. The often-repeated $300,000 Fenway Park loan is left out: SABR says it came in May 1920 and wasn't part of the Ruth deal. The NYT's contemporary $125,000 figure is also left out (single strong source). Jacob Ruppert is deliberately not named, since he is the Jan 24 answer."
+  },
+  {
+    "date": "2027-01-03",
+    "level": "Stumper",
+    "category": "Name the pitcher",
+    "question": "On September 30, 1927, at Yankee Stadium, Babe Ruth hit his record 60th home run of the season. Which Washington pitcher gave it up?",
+    "answer": "Tom Zachary",
+    "accept": ["tom zachary", "zachary"],
+    "hints": [
+      "He was a veteran left-hander who had pitched for Washington’s 1924 World Series champions.",
+      "Two years later, pitching for the Yankees, he went 12–0. His initials are T.Z."
+    ],
+    "choices": ["Tom Zachary", "Garland Braxton", "Firpo Marberry", "Bump Hadley"],
+    "story": [
+      "The game was tied 2–2 in the 8th, with one out and Mark Koenig on third after a triple. Ruth hit Zachary’s 1–1 pitch down the right-field line and into the seats, breaking the record of 59 he had set in 1921. The Yankees won 4–2.",
+      "In the 9th, Washington sent up a pinch-hitter for Zachary: 39-year-old Walter Johnson, in the last game of his career. He flied out to Ruth in right field to end it."
+    ],
+    "media": [
+      {"type": "image", "src": "media/2027-01-03-zachary.jpg", "alt": "Tom Zachary in a Washington uniform, following through on a pitch, 1924", "credit": "Photo: National Photo Company, public domain, via Library of Congress and Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Tom_Zachary,_Washington_Nationals_baseball_player,_full-length_portrait,_throwing_baseball_LCCN96509749.jpg"}
+    ],
+    "sources": [
+      {"url": "https://sabr.org/gamesproj/game/september-30-1927-babe-ruth-hits-record-60th-home-run/", "supports": "left-hander Zachary gave up No. 60; 2–2 game; Koenig triple in the 8th; HR into right-field stands; broke Ruth’s 1921 record of 59; 4–2 final; Walter Johnson pinch-hit for Zachary in the 9th and flied out to Ruth, his last appearance as a player"},
+      {"url": "https://baseballhall.org/discover/short-stops/babe-ruths-60th-home-run-ball", "supports": "veteran southpaw Zachary; bottom of the 8th, tied 2–2, one out, Koenig on third after a triple; 1–1 pitch down the right-field line; 4–2"},
+      {"url": "https://www.baseball-reference.com/boxes/NYA/NYA192709300.shtml", "supports": "box score: HR off Zachary, 8th inning, 1 on, 1 out, 1–1 count; Zachary the only Washington pitcher; Johnson pinch-hit for Zachary in the 9th, fly ball to RF for the final out"},
+      {"url": "https://sabr.org/bioproj/person/tom-zachary/", "supports": "left-hander; with Washington 1919–24 and again from July 1927; pitched in the 1924 World Series; claimed by the Yankees Aug 1928; 12–0 in 1929"},
+      {"url": "https://www.baseball-reference.com/players/z/zachato01.shtml", "supports": "throws left; Washington 1924; Browns and Washington 1927; Yankees 1929, 12–0"},
+      {"url": "https://www.baseball-reference.com/postseason/1924_WS.shtml", "supports": "Washington beat the New York Giants in the 1924 World Series"},
+      {"url": "https://www.baseball-reference.com/players/j/johnswa01.shtml", "supports": "Walter Johnson’s last game: Sept 30, 1927, age 39, 1 AB"},
+      {"url": "https://www.baseball-reference.com/teams/WSH/1927.shtml", "supports": "Braxton (left-hander), Marberry and Hadley all pitched for 1927 Washington"}
+    ],
+    "notes": "Zachary began 1927 with the St. Louis Browns and rejoined Washington in July. Baseball-Reference calls the 1927 club the Washington Nationals while 'Senators' was the common name, so the question just says 'Washington.' A story that Zachary insisted the ball was foul shows up in some accounts, but I couldn't confirm it in two reliable sources, so it's left out. SABR's bio summary was unclear on Zachary's 1924 WS record (wins vs. losses), so the hint says only that he pitched for the champions. The photo's 1924 date comes from the Library of Congress catalog."
+  },
+  {
+    "date": "2027-01-04",
+    "level": "Easy",
+    "category": "Name the player",
+    "question": "In 1956, one Yankee won the American League Triple Crown, leading the league in batting average, home runs and RBIs. Who was he?",
+    "answer": "Mickey Mantle",
+    "accept": ["mickey mantle", "mantle", "the mick", "mick", "mickey"],
+    "hints": [
+      "He was a switch-hitter from Oklahoma.",
+      "He wore No. 7."
+    ],
+    "choices": ["Mickey Mantle", "Yogi Berra", "Hank Bauer", "Moose Skowron"],
+    "story": [
+      "Mantle hit .353 with 52 home runs and 130 RBIs, and he didn’t just lead the American League. He led the majors in all three. He was also named the AL’s Most Valuable Player.",
+      "The batting title was the closest race: Ted Williams of the Red Sox finished second at .345. The video shows Mantle’s May 30 homer off Washington’s Pedro Ramos, which reportedly came within about 18 inches of leaving Yankee Stadium."
+    ],
+    "media": [
+      {"type": "youtube", "id": "v1BIDagu0Mc", "title": "Mickey Mantle's Home Run That Almost Left Yankee Stadium | New York Yankees"}
+    ],
+    "sources": [
+      {"url": "https://sabr.org/bioproj/person/mickey-mantle/", "supports": "1956 Triple Crown, leading the major leagues in BA (.353), HR (52) and RBI (130); AL MVP; born Spavinaw, raised in Commerce, Oklahoma; switch-hitter; No. 7"},
+      {"url": "https://baseballhall.org/hall-of-famers/mantle-mickey", "supports": "1956 AL Triple Crown, .353, 52 HR, 130 RBI; 1956 AL MVP"},
+      {"url": "https://www.mlb.com/yankees/history/retired-numbers", "supports": "Mantle No. 7; born Spavinaw, OK; switch-hit; 1956: 52 HR, 130 RBI, .353, Triple Crown"},
+      {"url": "https://www.baseball-reference.com/leagues/AL/1956-batting-leaders.shtml", "supports": "AL leaders: Mantle .353 (Ted Williams 2nd, .345), 52 HR, 130 RBI"},
+      {"url": "https://www.baseball-reference.com/leagues/NL/1956-batting-leaders.shtml", "supports": "NL leaders all below Mantle: Snider 43 HR, Musial 109 RBI"},
+      {"url": "https://www.espn.com/mlb/history/season/_/year/1956", "supports": "1956 MLB batting leaders: Mantle .353, Williams .345 (Aaron .328 4th)"},
+      {"url": "https://sabr.org/bioproj/person/pedro-ramos/", "supports": "May 30, 1956, Mantle homer off Ramos came within about 18 inches of leaving Yankee Stadium"},
+      {"url": "https://www.youtube.com/watch?v=v1BIDagu0Mc", "supports": "official Yankees video description: May 30, 1956 HR 'reportedly came within 18 inches of leaving the stadium'"},
+      {"url": "https://www.baseball-reference.com/boxes/NYA/NYA195605301.shtml", "supports": "May 30, 1956 (game 1): Mantle HR off Pedro Ramos"}
+    ],
+    "notes": "The question text is the SPEC.md example. Mantle got all 24 first-place MVP votes per Baseball-Reference, but I couldn't confirm 'unanimous' in a second non-B-Ref source, so the story just says he won MVP. Video is the official Yankees channel (oEmbed 200, 56 seconds); it shows a 1956 moment, not the Triple Crown itself, and the story says so. Distances for the facade homer vary by source, so only the '18 inches' figure (SABR + Yankees) is used, with 'reportedly.'"
+  },
+  {
+    "date": "2027-01-05",
+    "level": "Easy",
+    "category": "Name the player",
+    "question": "On July 4, 1939, between games of a doubleheader at Yankee Stadium, a Yankee told the crowd he considered himself “the luckiest man on the face of the earth.” Who was he?",
+    "answer": "Lou Gehrig",
+    "accept": ["lou gehrig", "gehrig", "the iron horse", "iron horse", "henry louis gehrig", "lou"],
+    "hints": [
+      "That May, he had taken himself out of the lineup, ending his streak of 2,130 consecutive games.",
+      "He was the Yankees’ first baseman, and he wore No. 4."
+    ],
+    "choices": ["Lou Gehrig", "Joe DiMaggio", "Bill Dickey", "Red Rolfe"],
+    "story": [
+      "Gehrig had recently been diagnosed with ALS. On Lou Gehrig Appreciation Day, 61,808 fans heard him say, “Today I consider myself the luckiest man on the face of the earth.”",
+      "Babe Ruth was there too, and he spoke to the crowd. The Yankees retired Gehrig’s No. 4 in 1939, the first number they ever retired. He died on June 2, 1941, at 37."
+    ],
+    "media": [
+      {"type": "youtube", "id": "nNLKPaThYkE", "title": "Gehrig delivers his famous speech at Yankee Stadium"}
+    ],
+    "sources": [
+      {"url": "https://baseballhall.org/discover-more/stories/baseball-history/lou-gehrig-luckiest-man", "supports": "July 4, 1939, Lou Gehrig Appreciation Day; 61,808 fans; between games of a doubleheader vs. the Senators; quote with 'face of the earth'; diagnosed with ALS; 2,130 straight games; died June 2, 1941, at 37; 1927 Yankees including Ruth honored him"},
+      {"url": "https://sabr.org/journal/article/lou-gehrigs-farewell-speech-july-4-1939/", "supports": "61,808 fans; diagnosed with ALS; quote 'luckiest man on the face of the earth'; no complete recording or transcript exists"},
+      {"url": "https://sabr.org/gamesproj/game/july-4-1939-lou-gehrig-appreciation-day-ruth-and-gehrig-end-feud/", "supports": "61,808; doubleheader vs. Senators; ceremony between games; Ruth spoke; Gehrig died June 2, 1941"},
+      {"url": "https://www.espn.com/mlb/story/_/id/11159148/mlb-remembering-lou-gehrig-farewell-speech", "supports": "between games of a doubleheader with the Senators; quote 'luckiest man on the face of the earth'; Ruth gave a speech that day"},
+      {"url": "https://baseballhall.org/hall-of-famers/gehrig-lou", "supports": "2,130 consecutive games; streak ended May 2, 1939, when he removed himself from the lineup; first baseman; wore No. 4"},
+      {"url": "https://sabr.org/bioproj/person/lou-gehrig/", "supports": "on May 2, 1939, Gehrig told McCarthy to take him out of the lineup; 2,130 games; ALS diagnosis"},
+      {"url": "https://www.mlb.com/yankees/history/retired-numbers", "supports": "Gehrig No. 4, number retired in 1939, the first Yankees retired number; first baseman; 2,130 consecutive games"},
+      {"url": "https://baseballhall.org/discover/retired-numbers-date-back-to-lou-gehrig-day", "supports": "Gehrig’s No. 4 was the first number retired, on July 4, 1939"}
+    ],
+    "notes": "Exact wording of the line varies: SABR's Games Project has 'face of this earth'; the Hall of Fame, SABR Journal and ESPN have 'face of the earth' (used here). No complete recording exists. The Hall of Fame says No. 4 was the first number retired by any big-league team, but I couldn't get a second source for the MLB-wide claim, so the story says it was the first the Yankees retired. I left out the famous Ruth–Gehrig hug: both sources for it are SABR pages with near-identical wording, and ESPN only says Ruth was there. Hint 2 was changed so it no longer contains 'Iron Horse,' which is on the accept list."
+  },
+  {
+    "date": "2027-01-06",
+    "level": "Medium",
+    "category": "Name the team",
+    "question": "On July 17, 1941, in front of 67,468 fans at a night game, Joe DiMaggio went hitless and his 56-game hitting streak ended. Which team’s pitchers stopped him?",
+    "answer": "Cleveland Indians",
+    "accept": ["cleveland", "cleveland indians", "indians", "the indians", "the cleveland indians", "tribe", "the tribe", "cleveland guardians", "guardians"],
+    "hints": [
+      "Their starting pitcher that night was left-hander Al Smith.",
+      "Their third baseman, Ken Keltner, robbed DiMaggio twice with backhanded stops."
+    ],
+    "choices": ["Cleveland Indians", "Detroit Tigers", "Chicago White Sox", "St. Louis Browns"],
+    "story": [
+      "Keltner backhanded hard shots down the third-base line in the 1st and 7th innings, and Smith walked DiMaggio in the 4th. In the 8th, reliever Jim Bagby Jr. got him to ground into a double play. The Yankees still won, 4–3.",
+      "The crowd set a record for a night game. The streak had begun on May 15, and DiMaggio started a new one right away, hitting safely in his next 16 games."
+    ],
+    "media": [
+      {"type": "youtube", "id": "hwhmcaCHuIc", "title": "On this day in NY sports history, Yankees slugger Joe DiMaggio’s 56 game hitting streak ends | SNY"},
+      {"type": "image", "src": "media/2027-01-06-dimaggio.jpg", "alt": "Joe DiMaggio’s 1941 Play Ball baseball card, showing him finishing a swing", "credit": "Image: Gum, Inc. (1941 Play Ball card), public domain, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:1941_Play_Ball_-_Joe_DiMaggio.jpg"}
+    ],
+    "sources": [
+      {"url": "https://sabr.org/gamesproj/game/july-17-1941-dimaggios-streak-stopped-at-56-by-clevelands-stellar-defense/", "supports": "night game at Cleveland Stadium; 67,468, a record for a night game; Indians lefty Al Smith started; Keltner backhanded stops in the 1st and 7th; walk in the 4th; Bagby in relief, DP grounder in the 8th; Yankees won 4–3; DiMaggio then hit in his next 16 games"},
+      {"url": "https://www.espn.com/classic/s/moment010717_dimaggio_streak_ends.html", "supports": "67,468 in Cleveland, a major-league record for a night game; Keltner’s two plays; left-hander Al Smith walked him in the 4th; Bagby in the 8th, double play; 4–3 Yankees win; streak began May 15; new 16-game streak afterward"},
+      {"url": "https://www.mlb.com/news/dimaggio-hit-streak-ended-75-years-ago-sunday-c190032828", "supports": "streak began May 15; ended at Cleveland’s Municipal Stadium; Keltner threw him out twice; 6-4-3 double play vs. reliever Jim Bagby Jr. in the 8th; 4–3 win over the Indians; crowd of 67,468"}
+    ],
+    "notes": "Answer field says 'Cleveland Indians' (the 1941 name); topics.md lists it as 'Cleveland.' Naps (pre-1915) isn't accepted since it doesn't fit 1941. I included 'cleveland guardians' and 'guardians' as harmless forms of the same franchise; drop them if you'd rather be strict. The SNY clip passed oEmbed (200, 95 seconds) and its description matches, but I couldn't watch it to check the footage. The Play Ball card image is a backup."
+  },
+  {
+    "date": "2027-01-07",
+    "level": "Medium",
+    "category": "Name the number",
+    "question": "Yogi Berra set a record for World Series titles won as a player. How many did he win as a player?",
+    "answer": "10",
+    "accept": ["10", "ten", "10 titles", "ten titles", "10 rings", "ten rings"],
+    "hints": [
+      "He played in 14 World Series in all.",
+      "It’s a double-digit number: enough for a ring on every finger."
+    ],
+    "choices": ["10", "8", "9", "12"],
+    "story": [
+      "Yogi’s titles came in 1947, 1949–53, 1956, 1958, 1961 and 1962. His teams lost the Series only four times, and he set a record by playing in 75 World Series games.",
+      "He added three more rings as a coach, with the 1969 Mets and the 1977 and 1978 Yankees, for 13 in all."
+    ],
+    "media": [
+      {"type": "image", "src": "media/2027-01-07-berra.jpg", "alt": "Yogi Berra’s 1953 Bowman baseball card: Berra smiling in pinstripes with his catcher’s mitt", "credit": "Image: Bowman Gum, 1953, public domain, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:1953_Bowman_Yogi_Berra_(cropped).jpg"}
+    ],
+    "sources": [
+      {"url": "https://baseballhall.org/hall-of-famers/berra-yogi", "supports": "13-time World Series champion: 10 as a player, 3 as a coach"},
+      {"url": "https://www.mlb.com/news/hall-of-famer-yogi-berra-passes-away-at-90/c-151137752", "supports": "his teams played in the World Series 14 times and won 10; no other player has a comparable record; 13 rings; WS record for most games; Mets coach in 1969"},
+      {"url": "https://www.espn.com/new-york/mlb/story/_/id/13721488/yogi-berra-new-york-yankees-legend-hall-famer-dies-age-90", "supports": "record 10 World Series championships with the Yankees"},
+      {"url": "https://sabr.org/bioproj/person/yogi-berra/", "supports": "appeared in 14 World Series; most WS games played (75); 13 rings in all, including as a coach with the 1969 Mets and the 1977 and 1978 Yankees"},
+      {"url": "https://www.baseball-reference.com/players/b/berrayo01.shtml", "supports": "postseason table: World Series in 1947, 1949–53, 1955–58, 1960–63; 14 Series, 75 games"}
+    ],
+    "notes": "Title years come from Berra's Baseball-Reference postseason table cross-checked with the Yankees’ World Series wins (lost 1955, 1957, 1960, 1963), plus MLB.com's '14 times, won 10.' In 1962 he played in only 2 WS games, but he was on the roster and is credited with the title by the Hall of Fame and MLB.com. Hint 2 avoids the string 'ten' so it doesn't leak an accept-list item."
+  },
+  {
+    "date": "2027-01-08",
+    "level": "Medium",
+    "category": "Name the pitcher",
+    "question": "Which pitcher won 236 games for the Yankees between 1950 and 1967, setting the franchise record?",
+    "answer": "Whitey Ford",
+    "accept": ["whitey ford", "ford", "whitey", "edward ford", "ed ford", "eddie ford", "edward charles ford", "the chairman of the board", "chairman of the board", "the chairman", "slick"],
+    "hints": [
+      "He was born in New York City, and he missed the 1951 and 1952 seasons while serving in the Army.",
+      "He was a left-hander who wore No. 16 and won the 1961 Cy Young Award."
+    ],
+    "choices": ["Whitey Ford", "Red Ruffing", "Lefty Gomez", "Andy Pettitte"],
+    "story": [
+      "Ford went 236–106, a .690 winning percentage, and his best year was 1961, when he went 25–4. He was known as “the Chairman of the Board.”",
+      "He was even better in October. He won a record 10 World Series games, and in the 1961 Series he broke Babe Ruth’s record for consecutive scoreless World Series innings. His streak reached 33⅔."
+    ],
+    "media": [
+      {"type": "image", "src": "media/2027-01-08-ford.jpg", "alt": "Whitey Ford’s 1953 Bowman baseball card: Ford in a Yankees cap holding up a baseball", "credit": "Image: Bowman Gum, 1953, public domain, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Whitey_Ford_1953_Bowman.jpg"}
+    ],
+    "sources": [
+      {"url": "https://sabr.org/bioproj/person/whitey-ford/", "supports": "236–106, .690; winningest pitcher in Yankees history; 1961: 25–4 and Cy Young; 10 WS wins, a record; 33⅔ scoreless WS innings, passing Ruth’s 29⅔; born in New York City; missed 1951–52 in the Army; No. 16"},
+      {"url": "https://baseballhall.org/hall-of-famers/ford-whitey", "supports": "236–106, .690; record 10 World Series wins; 25–4 and Cy Young in 1961; born in New York City; two seasons in the Army; plaque calls him 'The Chairman of the Board'"},
+      {"url": "https://www.mlb.com/news/whitey-ford-dies", "supports": "Yankees’ all-time wins leader; 236–106; nicknamed 'The Chairman of the Board'; left-hander; 1961 Cy Young"},
+      {"url": "https://www.mlb.com/yankees/history/retired-numbers", "supports": "Whitey Ford No. 16; 'The Chairman of the Board'; 236–106; born New York, NY; threw left-handed"},
+      {"url": "https://www.baseball-reference.com/teams/NYY/leaders_pitch.shtml", "supports": "Yankees career wins: Ford 236, Ruffing 231, Pettitte 219, Gomez 189 (current through 2026)"},
+      {"url": "https://baseballhall.org/discover-more/stories/inside-pitch/ford-breaks-ruth-record", "supports": "Ford broke Ruth’s 29⅔-inning WS scoreless record on Oct 8, 1961; streak ended at 33⅔ in the 1962 Series; record 10 WS wins"}
+    ],
+    "notes": "Franchise record checked against Baseball-Reference's current Yankees leaders page (Ford 236; next active Yankee nowhere close). Hint 2 was changed so it no longer contains 'Chairman of the Board,' which is on the accept list. 'Slick' (Stengel's nickname) is only on the accept list, not in the story, because I had just one strong source for it. Elston Howard gave Ford the 'Chairman' nickname per SABR and MLB.com, but I left Howard's name out because he's the Jan 21 answer."
+  },
+  {
+    "date": "2027-01-09",
+    "level": "Hard",
+    "category": "Name the year",
+    "question": "Reggie Jackson left the Yankees as a free agent and signed with the California Angels. What was his last season in pinstripes?",
+    "answer": "1981",
+    "accept": ["1981", "81", "’81", "'81", "nineteen eighty-one", "nineteen eighty one"],
+    "hints": [
+      "He spent five seasons with the Yankees.",
+      "His last game as a Yankee was a World Series loss to the Dodgers, in a season split in two by a players’ strike."
+    ],
+    "choices": ["1981", "1980", "1979", "1982"],
+    "story": [
+      "Reggie had batted .300 with 41 home runs in 1980. After the 1981 World Series, he signed with the California Angels.",
+      "On April 27, 1982, in his first game back at Yankee Stadium, Reggie homered off Ron Guidry in the 7th inning of a rain-shortened 3–1 Angels win. He finished that season with 39 home runs."
+    ],
+    "media": [
+      {"type": "youtube", "id": "F1M9tniZ7mc", "title": "CAL@NYY: Reggie homers in Yankee Stadium return"}
+    ],
+    "sources": [
+      {"url": "https://sabr.org/bioproj/person/reggie-jackson/", "supports": "five-year Yankees contract from 1977; .300 with 41 HR in 1980; strike-shortened 1981; Dodgers beat the Yankees in six in the 1981 WS; signed with the Angels for 1982; 39 HR in 1982"},
+      {"url": "https://www.baseball-reference.com/players/j/jacksre01.shtml", "supports": "Yankees 1977–81 (five seasons); 1980: .300, 41 HR; 1982 Angels: 39 HR"},
+      {"url": "https://www.baseball-reference.com/postseason/1981_WS.shtml", "supports": "1981 World Series: Dodgers over Yankees, 4–2"},
+      {"url": "https://www.pinstripealley.com/2020/4/27/21237238/yankees-history-babe-ruth-day-reggie-jackson-returns", "supports": "left as a free agent after the 1981 season, which ended with a WS loss to the Dodgers; HR off Guidry in the 7th, 3–1 rain-shortened Angels win"},
+      {"url": "https://www.mlb.com/news/reggie-jackson-top-moments", "supports": "April 27, 1982: signed with the Angels in the offseason; weather shortened the game to seven innings; homered in the 7th off Ron Guidry to clinch a 3–1 win"},
+      {"url": "https://www.baseball-reference.com/boxes/NYA/NYA198204270.shtml", "supports": "box score: Jackson HR off Guidry, 7th inning; Angels win"}
+    ],
+    "notes": "The famous crowd chant against Steinbrenner after the homer is left out: I found it only in Wikipedia, a Substack post and an SB Nation blog, not two reliable sources. Same for 'Steinbrenner later called letting Reggie go his biggest mistake.' Attendance (35,458 per B-Ref vs. 50,314 elsewhere) is left out. Video is the official MLB channel (oEmbed 200, 53 seconds). Ron Guidry is the Jan 28 answer; his name appears here only as the pitcher who gave up the homer."
+  },
+  {
+    "date": "2027-01-10",
+    "level": "Stumper",
+    "category": "Name the manager",
+    "question": "In 1923, their first season at Yankee Stadium, the Yankees won their first World Series title by beating the New York Giants. Who managed them?",
+    "answer": "Miller Huggins",
+    "accept": ["miller huggins", "huggins", "james miller huggins", "mighty mite", "the mighty mite"],
+    "hints": [
+      "He was a former second baseman who had studied law at the University of Cincinnati.",
+      "He managed the Yankees from 1918 until he died during the 1929 season. His initials are M.H."
+    ],
+    "choices": ["Miller Huggins", "Joe McCarthy", "Bob Shawkey", "Bill Donovan"],
+    "story": [
+      "The Yankees beat the Giants four games to two, after losing to them in the 1921 and 1922 World Series. Huggins went on to win six pennants and three World Series with the Yankees.",
+      "Huggins died on September 25, 1929. In 1932, the Yankees unveiled a monument to him in center field, starting the tradition that became Monument Park."
+    ],
+    "media": [
+      {"type": "image", "src": "media/2027-01-10-huggins.jpg", "alt": "Miller Huggins smiling in a Yankees uniform in front of the dugout, around 1922", "credit": "Photo: Bain News Service, public domain, via Library of Congress and Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Miller_Huggins,_manager,_New_York_AL_(baseball)_LCCN2014713281.jpg"}
+    ],
+    "sources": [
+      {"url": "https://sabr.org/bioproj/person/miller-huggins/", "supports": "Yankees manager from 1918; first six AL pennants and three titles; beat McGraw’s Giants in 1923; second baseman; law degree from the University of Cincinnati; nickname 'Mighty Mite'; died Sept 25, 1929; monument unveiled May 30, 1932, starting a tradition"},
+      {"url": "https://baseballhall.org/hall-of-famers/huggins-miller", "supports": "took over the Yankees in 1918; six pennants and three World Series; second baseman; studied law at the University of Cincinnati; 'Mighty Mite'; died Sept 25, 1929; monument began the tradition now known as Monument Park"},
+      {"url": "https://www.baseball-reference.com/postseason/1923_WS.shtml", "supports": "1923 World Series: Yankees over Giants, 4–2"},
+      {"url": "https://www.baseball-reference.com/postseason/1921_WS.shtml", "supports": "1921 World Series: Giants over Yankees"},
+      {"url": "https://www.baseball-reference.com/postseason/1922_WS.shtml", "supports": "1922 World Series: Giants over Yankees"},
+      {"url": "https://sabr.org/gamesproj/game/april-18-1923-yankee-stadium-grand-opening-hints-at-franchises-dynastic-future/", "supports": "Yankee Stadium opened April 18, 1923; Giants had beaten the Yankees in the 1921 and 1922 World Series"},
+      {"url": "https://www.baseball-reference.com/teams/NYY/managers.shtml", "supports": "Yankees managers: Donovan 1915–17, Huggins 1918–29, Fletcher finished 1929, Shawkey 1930, McCarthy from 1931 (distractors wrong)"}
+    ],
+    "notes": "Hint 2 was changed so it no longer contains 'Mighty Mite,' which is on the accept list. I dropped 'hug' from the accept list because I couldn't confirm it as a well-known nickname. Huggins's height is left out: databases list 5-foot-6, but SABR says he was really about 5-foot-1 or 5-foot-2. SABR says he earned his law degree in 1902; the Hall of Fame says only that he 'studied law,' so the hint uses that wording. 'First monument' is phrased as 'starting the tradition' to match both sources."
+  }
+]

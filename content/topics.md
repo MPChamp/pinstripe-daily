@@ -120,3 +120,75 @@ This file is the master list of topics: one answer per day, December 25, 2026 to
 | 2027-02-26 | Fri | Medium | Lou Piniella | Acquired from Kansas City, Dec 1973 |
 | 2027-02-27 | Sat | Hard | Sparky Lyle | Won the 1977 Cy Young, then the Yankees signed Gossage ("Cy Young to sayonara") |
 | 2027-02-28 | Sun | Stumper | Fred McGriff | Traded to Toronto as a prospect, Dec 1982; 493 career homers |
+
+## Mar 2027: by the numbers (uniform numbers, retired numbers, famous stats)
+Number answers repeat across the year (for example "5"); that's fine as long as the question is different.
+
+| Date | Day | Level | Answer | Angle |
+|---|---|---|---|---|
+| 2027-03-01 | Mon | Easy | 3 | Babe Ruth's uniform number |
+| 2027-03-02 | Tue | Easy | 4 | Gehrig's number, the first retired in MLB (1939) |
+| 2027-03-03 | Wed | Medium | 2,130 | Gehrig's consecutive-games streak |
+| 2027-03-04 | Thu | Medium | 56 | DiMaggio's hitting streak, 1941 |
+| 2027-03-05 | Fri | Medium | 54 | Mantle's home runs in 1961 while Maris hit 61 |
+| 2027-03-06 | Sat | Hard | 536 | Mantle's career home runs |
+| 2027-03-07 | Sun | Stumper | 659 | Ruth's home runs as a Yankee (verify) |
+| 2027-03-08 | Mon | Easy | 42 | Rivera's number, the last everyday No. 42 |
+| 2027-03-09 | Tue | Easy | 2 | Jeter's number, the last single digit retired |
+| 2027-03-10 | Wed | Medium | 652 | Rivera's career saves (verify) |
+| 2027-03-11 | Thu | Medium | 27 | Yankees World Series titles (verify, including the 2025 and 2026 seasons) |
+| 2027-03-12 | Fri | Medium | 1 | Billy Martin's retired number |
+| 2027-03-13 | Sat | Hard | 23 | Mattingly's number |
+| 2027-03-14 | Sun | Stumper | Earle Combs | Wore No. 1 in 1929, when numbers followed the batting order |
+| 2027-03-15 | Mon | Easy | 44 | Reggie's number, retired in 1993 |
+| 2027-03-16 | Tue | Easy | 7 | Mantle's number |
+| 2027-03-17 | Wed | Medium | 9 | Maris's number |
+| 2027-03-18 | Thu | Medium | 51 | Bernie Williams's number |
+| 2027-03-19 | Fri | Medium | 49 | Guidry's number |
+| 2027-03-20 | Sat | Hard | 32 | Elston Howard's number |
+| 2027-03-21 | Sun | Stumper | 37 | Casey Stengel's number |
+| 2027-03-22 | Mon | Easy | 99 | Judge's number |
+| 2027-03-23 | Tue | Easy | 5 | DiMaggio's number |
+| 2027-03-24 | Wed | Medium | 20 | Posada's number |
+| 2027-03-25 | Thu | Medium | 15 | Munson's number |
+| 2027-03-26 | Fri | Medium | 16 | Whitey Ford's number |
+| 2027-03-27 | Sat | Hard | 46 | Pettitte's number |
+| 2027-03-28 | Sun | Stumper | 110 | Wins by the 1927 Yankees (verify) |
+| 2027-03-29 | Mon | Easy | 1998 | The year they won 114 regular-season games |
+| 2027-03-30 | Tue | Easy | 62 | Judge's 2022 home runs, an AL record |
+| 2027-03-31 | Wed | Medium | 563 | Reggie's career home runs (verify) |
+
+## Apr 2027: Opening Day and the ballparks
+
+| Date | Day | Level | Answer | Angle |
+|---|---|---|---|---|
+| 2027-04-01 | Thu | Medium | Polo Grounds | Home before Yankee Stadium (shared with the Giants) |
+| 2027-04-02 | Fri | Medium | Boston Red Sox | Opponent on Yankee Stadium's Opening Day, Apr 18, 1923 |
+| 2027-04-03 | Sat | Hard | Hilltop Park | The Highlanders' home, 1903–1912 |
+| 2027-04-04 | Sun | Stumper | Yogi Berra | Threw the ceremonial first pitch at the new Stadium's opener, 2009 (verify) |
+| 2027-04-05 | Mon | Easy | 2009 | The year the new Yankee Stadium opened |
+| 2027-04-06 | Tue | Easy | Monument Park | The outfield area honoring Yankee greats |
+| 2027-04-07 | Wed | Medium | Shea Stadium | Home in 1974–75 during the renovation |
+| 2027-04-08 | Thu | Medium | John Sterling | Radio voice behind "Thuuuh Yankees win!" |
+| 2027-04-09 | Fri | Medium | Roll call | What the Bleacher Creatures do at the start of every home game |
+| 2027-04-10 | Sat | Hard | 1976 | The year the renovated Stadium reopened |
+| 2027-04-11 | Sun | Stumper | 1913 | The year "Yankees" became the official name (verify) |
+| 2027-04-12 | Mon | Easy | Babe Ruth | First home run at Yankee Stadium, Opening Day 1923 |
+| 2027-04-13 | Tue | Easy | New York, New York | The Sinatra song played after games |
+| 2027-04-14 | Wed | Medium | 161st Street | The subway stop and street at Yankee Stadium |
+| 2027-04-15 | Thu | Medium | Death Valley | The deep left-center field at the old Stadium |
+| 2027-04-16 | Fri | Medium | Mickey Mantle | Made his Yankees debut on Opening Day 1951 (verify) |
+| 2027-04-17 | Sat | Hard | Eddie Layton | Longtime Yankee Stadium organist |
+| 2027-04-18 | Sun | Stumper | Bob Sheppard | PA announcer starting in 1951, "the Voice of God" (verify who coined it) |
+| 2027-04-19 | Mon | Easy | The Bronx | The borough Yankee Stadium is in |
+| 2027-04-20 | Tue | Easy | The House That Ruth Built | The original Stadium's nickname |
+| 2027-04-21 | Wed | Medium | Baltimore Orioles | Opponent in the final game at the old Stadium, Sept 21, 2008 (verify) |
+| 2027-04-22 | Thu | Medium | José Molina | Hit the last home run at the old Stadium (verify) |
+| 2027-04-23 | Fri | Medium | Ronan Tynan | Tenor who sang "God Bless America" at the Stadium after 9/11 (verify) |
+| 2027-04-24 | Sat | Hard | Miller Huggins | Got the first monument at the Stadium, 1932 (verify) |
+| 2027-04-25 | Sun | Stumper | Freddy Schuman | "Freddy Sez," the fan with the frying pan |
+| 2027-04-26 | Mon | Easy | Joe DiMaggio | His "thank the Good Lord for making me a Yankee" quote hangs by the dugout (verify) |
+| 2027-04-27 | Tue | Easy | The facade | The white scalloped trim on the Stadium's roof |
+| 2027-04-28 | Wed | Medium | Pope Benedict XVI | Celebrated Mass at Yankee Stadium, Apr 2008 (verify) |
+| 2027-04-29 | Thu | Medium | Muhammad Ali | Fought Ken Norton at Yankee Stadium, Sept 1976 |
+| 2027-04-30 | Fri | Medium | New York Giants | The NFL team that played at Yankee Stadium, 1956–73 (verify) |
