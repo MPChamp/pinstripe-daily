@@ -23,7 +23,7 @@
     "story": [
       "The Yankees trained in Jacksonville in 1919 and 1920, then moved to Shreveport, Louisiana, in 1921 and New Orleans in 1922. They came back to Florida a few years later, in St. Petersburg.",
       "Ruth’s first camp had some drama. During an exhibition against Brooklyn, he climbed into the stands after a heckler, and the fan pulled a knife. Pitcher Ernie Shore stepped in as peacemaker, and nobody was hurt.",
-      "Then Ruth hit 54 home runs in 1920, shattering the record of 29 he had set with Boston in 1919."
+      "That season Ruth shattered the home run record of 29 he had set with Boston in 1919."
     ],
     "media": [
       {
@@ -66,9 +66,13 @@
       {
         "url": "https://www.jaguars.com/",
         "supports": "the NFL’s Jacksonville Jaguars (hint 2)"
+      },
+      {
+        "url": "https://www.nfl.com/teams/jacksonville-jaguars/",
+        "supports": "NFL team page for the Jacksonville Jaguars (hint 2)"
       }
     ],
-    "notes": "Brief flagged this as uncertain. Jacksonville 1920 is backed by two SABR pieces, Charlton’s Chronology, Baseball Almanac and Spring Training Online, so I kept it. Left out on purpose: the heckler game’s date (only Charlton gives March 23); who else stepped in (Ruth’s autobiography credits co-owner Til Huston, SABR thinks both Shore and Huston did, so the story names only Shore, whom both sources credit); the palm-tree collision (SABR journal puts it in Jacksonville, SABR’s Ruth bio in Miami); the exact year St. Petersburg started (1924 vs. 1925 in sources, so the story says ‘a few years later’). The Ruth photo is a 1920 Bain News Service image, probably at the Polo Grounds, not Jacksonville; the alt text doesn’t claim a location."
+    "notes": "Brief flagged this as uncertain. Jacksonville 1920 is backed by two SABR pieces, Charlton’s Chronology, Baseball Almanac and Spring Training Online, so I kept it. Left out on purpose: the heckler game’s date (only Charlton gives March 23); who else stepped in (Ruth’s autobiography credits co-owner Til Huston, SABR thinks both Shore and Huston did, so the story names only Shore, whom both sources credit); the palm-tree collision (SABR journal puts it in Jacksonville, SABR’s Ruth bio in Miami); the exact year St. Petersburg started (1924 vs. 1925 in sources, so the story says ‘a few years later’). The Ruth photo is a 1920 Bain News Service image, probably at the Polo Grounds, not Jacksonville; the alt text doesn’t claim a location. Ruth’s 1920 total (54) is left out because 54 is the Mar 5 answer."
   },
   {
     "date": "2027-02-22",
@@ -91,7 +95,7 @@
       "Don Mattingly"
     ],
     "story": [
-      "His first Yankees team, in 1996, lost the first two games of the World Series to Atlanta, then won four straight for the club’s first title since 1978. Three more followed in a row, 1998–2000, starting with the 114-win 1998 team.",
+      "His first Yankees team, in 1996, lost the first two games of the World Series to Atlanta, then won four straight for the club’s first title since 1978. Three more followed in a row, from 1998 to 2000.",
       "During that 1996 Series, his older brother Frank got a heart transplant, the day before the Yankees clinched in Game 6. Frank had played for the Milwaukee Braves team that beat the Yankees in the 1957 World Series.",
       "Torre’s Yankees went 1,173–767 in the regular season, and he entered the Hall of Fame as a manager in 2014."
     ],
@@ -156,7 +160,7 @@
         "supports": "World Series titles in 1978 and then 1996 (first since 1978)"
       }
     ],
-    "notes": "One CBS piece says Frank got the heart ‘hours after the Game 5 win’ and a Spokesman-Review piece says Oct. 26; UPI’s same-day report (Friday, Oct. 25) and the AP obit (‘the day before’ the clincher) agree, so I went with the day before Game 6."
+    "notes": "One CBS piece says Frank got the heart ‘hours after the Game 5 win’ and a Spokesman-Review piece says Oct. 26; UPI’s same-day report (Friday, Oct. 25) and the AP obit (‘the day before’ the clincher) agree, so I went with the day before Game 6. Left out ‘114 wins’ because Mar 29’s answer is 1998, the 114-win year. Jan 31’s story already says No. 6 was retired for Torre in 2014, so hint 2 points straight at him; that seems fine for hint 2 of an Easy day."
   },
   {
     "date": "2027-02-23",
@@ -231,7 +235,7 @@
         "supports": "Millar, Nixon and Mueller were 2005 Red Sox teammates (none signed with the Yankees)"
       }
     ],
-    "notes": "Signing date varies (Dec. 20 per Wikipedia, finalized Dec. 23 per AP), so the question says only December 2005."
+    "notes": "Signing date varies (Dec. 20 per Wikipedia, finalized Dec. 23 per AP), so the question says only December 2005. The story says ‘2009 World Series’; Apr 5’s answer is 2009 (new Stadium’s opening year), but the story doesn’t connect the two. Alex Rodriguez (Feb 1 and June 8 answer) is named as the man who drove Damon in; no give-away of the 500th-homer question."
   },
   {
     "date": "2027-02-24",
@@ -252,19 +256,21 @@
     "choices": [
       "Dave Righetti",
       "Ron Guidry",
-      "Tommy John",
-      "Rudy May"
+      "Rudy May",
+      "Dave LaRoche"
     ],
     "story": [
-      "Righetti went 8–4 with a 2.05 ERA in 15 starts in 1981.",
-      "His Fourth of July gem came in 94-degree heat. He threw 132 pitches, won 4–0 and finished it by striking out Wade Boggs. It was the first Yankees no-hitter since Don Larsen’s perfect game in the 1956 World Series.",
-      "When Goose Gossage left for San Diego after that season, the Yankees made Righetti their closer. In 1986 he saved 46 games, breaking the major league record of 45 shared by Dan Quisenberry and Bruce Sutter."
+      "Righetti went 8–4 with a 2.05 ERA in 1981.",
+      "His Fourth of July gem came in 94-degree heat. He threw 132 pitches, won 4–0 and ended it with a strikeout. It was the first Yankees no-hitter since 1956.",
+      "After the 1983 season, the Yankees moved him to the bullpen as their closer. In 1986 he saved 46 games, breaking the major league record of 45 shared by Dan Quisenberry and Bruce Sutter."
     ],
     "media": [
       {
-        "type": "youtube",
-        "id": "W2Xn2ftOneY",
-        "title": "Righetti no-hits the Red Sox"
+        "type": "image",
+        "src": "media/2027-02-24-dave-righetti.jpg",
+        "alt": "Dave Righetti, wearing No. 46 as the San Francisco Giants’ pitching coach, on the mound with Matt Cain in 2006",
+        "credit": "Photo: David from Washington, DC, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Dave_Righetti_and_Matt_Cain_July_27,_2006_(199913374).jpg"
       }
     ],
     "sources": [
@@ -290,7 +296,7 @@
       },
       {
         "url": "https://www.retrosheet.org/boxesetc/1983/B07040NYA1983.htm",
-        "supports": "box score: Yankees 4, Red Sox 0; 0 hits, 4 BB, 9 SO; Boggs struck out to end it"
+        "supports": "box score: Yankees 4, Red Sox 0; 0 hits, 4 BB, 9 SO; game ended on a strikeout"
       },
       {
         "url": "https://www.baseball-reference.com/leaders/SV_season.shtml",
@@ -298,16 +304,24 @@
       },
       {
         "url": "https://www.baseball-reference.com/teams/NYY/1981.shtml",
-        "supports": "Guidry, Tommy John and Rudy May were all left-handed starters on the 1981 Yankees (none was a rookie)"
+        "supports": "Guidry, Rudy May and Dave LaRoche were all left-handers on the 1981 Yankees (none was a rookie)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/g/gossari01.shtml",
+        "supports": "Gossage was with the Yankees in 1983 and San Diego in 1984 (why Righetti became the closer)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/friv/no-hitters-and-perfect-games.shtml",
+        "supports": "Yankee no-hitters: Larsen’s 1956 World Series perfect game, then none until Righetti in 1983"
       }
     ],
-    "notes": "Sources differ on the count to Boggs (1–2 per SABR Games Project, 2–2 elsewhere), so the story leaves the count out. ‘First Yankees no-hitter since Larsen’ is from SABR’s bio; B-Ref’s no-hitter list shows no Yankee no-hitter between Larsen (1956) and Righetti. No free image of Righetti found that wasn’t a team or card photo."
+    "notes": "Cross-day: May 8’s answer is Wade Boggs (the last out of this no-hitter), May 3’s is Don Larsen and May 10’s is Goose Gossage, so the story names none of them (‘ended it with a strikeout’, ‘first Yankees no-hitter since 1956’, ‘moved him to the bullpen’). For the same reason I left out MLB’s no-hitter clip (W2Xn2ftOneY, ‘Righetti no-hits the Red Sox’, oEmbed 200), since it shows Boggs striking out; it would suit May 8 instead. The only free photo is from behind, as Giants pitching coach in 2006 (No. 46 and part of RIGHETTI on his back). Tommy John (May 21’s answer) swapped out of the choices for Dave LaRoche. Sources differ on the count to Boggs, so it isn’t given. ‘First Yankees no-hitter since 1956’ rests on SABR’s bio, MLB.com (Guidry’s line that nobody had thrown one since Larsen) and B-Ref’s list."
   },
   {
     "date": "2027-02-25",
     "level": "Medium",
     "category": "Name the player",
-    "question": "On December 11, 1975, the Yankees traded Bobby Bonds to the California Angels for pitcher Ed Figueroa and a speedy center fielder. Who was the center fielder?",
+    "question": "On December 11, 1975, the Yankees traded Bobby Bonds to the California Angels for a pitcher and a speedy center fielder. Who was the center fielder?",
     "answer": "Mickey Rivers",
     "accept": [
       "mickey rivers",
@@ -326,7 +340,7 @@
       "Paul Blair"
     ],
     "story": [
-      "Figueroa won 19 games in 1976, and the Yankees won their first pennant since 1964. Rivers hit .326 the next year and played center field for the 1977 and 1978 champions.",
+      "In Rivers’ first season, the Yankees won their first pennant since 1964. He hit .326 the next year and played center field for the 1977 and 1978 champions.",
       "It was a busy day for GM Gabe Paul. The same day, he also sent pitcher Doc Medich to Pittsburgh for second baseman Willie Randolph and pitchers Dock Ellis and Ken Brett.",
       "In the deciding Game 5 of the 1977 ALCS at Kansas City, Rivers singled home the tying run in the 9th, and the Yankees went on to win 5–3 and reach the World Series."
     ],
@@ -398,7 +412,7 @@
         "supports": "Gamble came from Cleveland for Pat Dobson after the 1975 season (not from the Angels)"
       }
     ],
-    "notes": "The video is a Rivers highlight from the 1978 ALCS (MLB’s description: 10/7/78, running catch on Freddie Patek’s drive), not a moment in the story; no clip of his 1977 ALCS hit was found on official channels. Paul Blair was an Oriole in Dec. 1975, which makes him a plausible center-field guess but clearly wrong. Feb 20’s answer is Oscar Gamble, so he appears here as a wrong choice five days later."
+    "notes": "The video is a Rivers highlight from the 1978 ALCS (MLB’s description: 10/7/78, running catch on Freddie Patek’s drive), not a moment in the story; no clip of his 1977 ALCS hit was found on official channels. Paul Blair was an Oriole in Dec. 1975, which makes him a plausible center-field guess but clearly wrong. Feb 20’s answer is Oscar Gamble, so he appears here as a wrong choice five days later. Feb 20’s story already mentions the 1979 Gamble-for-Rivers trade; it names Rivers but doesn’t give this answer away. The pitcher in the deal, Ed Figueroa, is May 22’s answer, so he isn’t named anywhere in this day’s text."
   },
   {
     "date": "2027-02-26",
@@ -417,7 +431,7 @@
     ],
     "choices": [
       "Lou Piniella",
-      "Bobby Murcer",
+      "Matty Alou",
       "Roy White",
       "Elliott Maddox"
     ],
@@ -477,16 +491,20 @@
       },
       {
         "url": "https://www.baseball-reference.com/teams/NYY/managers.shtml",
-        "supports": "wrong choices: Murcer, White and Maddox never managed the Yankees; Piniella 1986–88"
+        "supports": "wrong choices: Alou, White and Maddox never managed the Yankees; Piniella 1986–88"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1973.shtml",
+        "supports": "wrong choices: Roy White (LF) and Matty Alou (RF) were 1973 Yankees outfielders"
       }
     ],
-    "notes": "Boston Globe’s game story mentions the sun only on Piniella’s 6th-inning catch; the sun on Remy’s ball comes from SABR’s bio (Piniella: he lost it in the sun) and MLB’s video description (‘fights the elements’). Game 4 date (Oct. 14, 1978) is from MLB’s video description and SABR; twelve days after Oct. 2."
+    "notes": "Boston Globe’s game story mentions the sun only on Piniella’s 6th-inning catch; the sun on Remy’s ball comes from SABR’s bio (Piniella: he lost it in the sun) and MLB’s video description (‘fights the elements’). Game 4 date (Oct. 14, 1978) is from MLB’s video description and SABR; twelve days after Oct. 2. Bobby Murcer (June 10’s answer) kept out of the choices."
   },
   {
     "date": "2027-02-27",
     "level": "Hard",
     "category": "Name the pitcher",
-    "question": "Less than a month after this Yankees reliever won the 1977 AL Cy Young Award, the team signed Goose Gossage. Graig Nettles quipped that he had gone “from Cy Young to Sayonara.” Who was he?",
+    "question": "Less than a month after this Yankees reliever won the 1977 AL Cy Young Award, the team signed another star reliever. Graig Nettles quipped that he had gone “from Cy Young to Sayonara.” Who was he?",
     "answer": "Sparky Lyle",
     "accept": [
       "sparky lyle",
@@ -506,7 +524,7 @@
     ],
     "story": [
       "Lyle went 13–5 with a 2.17 ERA and 26 saves in 72 games, and he was the first American League reliever to win the Cy Young. That October he won Games 4 and 5 of the ALCS at Kansas City and Game 1 of the World Series, a 12-inning win over the Dodgers.",
-      "Gossage took over as closer in 1978, and Lyle went 9–3 with nine saves as the Yankees won it all again. That November they traded him to Texas in a 10-player deal that brought a young Dave Righetti to New York."
+      "In 1978 Lyle went 9–3 with nine saves as the Yankees won it all again. That November they traded him to Texas in a 10-player deal that brought a young Dave Righetti to New York."
     ],
     "media": [
       {
@@ -566,9 +584,13 @@
       {
         "url": "https://www.baseball-reference.com/teams/NYY/1977.shtml",
         "supports": "wrong choices: Hunter, Tidrow and Guidry were 1977 Yankees pitchers; only Lyle won the 1977 Cy Young"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/g/gossari01.shtml",
+        "supports": "Gossage with Pittsburgh in 1977, Yankees in 1978"
       }
     ],
-    "notes": "Nettles quote checked as the brief asked: Sports Illustrated (1979, via the Wayback Machine copy of the SI Vault page) and the Hall of Fame’s Card Corner both attribute it to Nettles with the same words (only the capital S on Sayonara differs; the question follows SI). Gossage’s contract is given as $2.75 million (SI) vs. $2.7 million (Hall), so it’s left out. Catfish Hunter (1974 Cy Young with Oakland) and Ron Guidry (1978 Cy Young) are deliberate traps; Guidry hadn’t won his yet when the quip was made. Lyle appears alive as of Dec 2026 (a Somerset Patriots release that month plans a 50th-anniversary night for him); the story makes no claim either way."
+    "notes": "Nettles quote checked as the brief asked: Sports Illustrated (1979, via the Wayback Machine copy of the SI Vault page) and the Hall of Fame’s Card Corner both attribute it to Nettles with the same words (only the capital S on Sayonara differs; the question follows SI). Goose Gossage is May 10’s answer, so the question says ‘another star reliever’ and the story doesn’t name him. Gossage’s contract is given as $2.75 million (SI) vs. $2.7 million (Hall), so it’s left out. Catfish Hunter (1974 Cy Young with Oakland) and Ron Guidry (1978 Cy Young) are deliberate traps; Guidry hadn’t won his yet when the quip was made. Lyle appears alive as of Dec 2026 (a Somerset Patriots release that month plans a 50th-anniversary night for him); the story makes no claim either way. Lyle was a wrong choice on Jan 28 and Feb 13; that names him but doesn’t answer this question."
   },
   {
     "date": "2027-02-28",
@@ -594,7 +616,7 @@
     ],
     "story": [
       "McGriff debuted with Toronto in 1986 and led the AL with 36 home runs in 1989. Three years later he led the NL with 35 for San Diego.",
-      "His 493 career homers tied Lou Gehrig. In December 2022 a Hall of Fame committee elected him on all 16 ballots. Don Mattingly was on the same ballot and got eight votes."
+      "His 493 career homers tied Lou Gehrig. In December 2022 a Hall of Fame committee elected him unanimously. Don Mattingly was on the same ballot and fell short with half the votes."
     ],
     "media": [
       {
@@ -656,6 +678,6 @@
         "supports": "wrong choice: Nixon was traded by the Yankees to Cleveland in Feb. 1984"
       }
     ],
-    "notes": "Trade details checked as the brief asked: Dec. 9, 1982, McGriff + Collins + Morgan + cash for Murray + Dodd (Baseball Almanac, SABR, Hall of Fame agree; only Baseball Almanac gives the exact day, so the question says December 1982). 493 HR confirmed by B-Ref and the Hall. Left out the ‘first since the dead-ball era to lead both leagues’ line: the Hall says ‘since the dead-ball era’ and SABR says ‘since the 19th century’, and Sam Crawford led both leagues in 1901 and 1908, so SABR’s wording looks wrong. Hint 2 alludes to the nickname without using it (the build check looks for ‘crime dog’ as a phrase)."
+    "notes": "Trade details checked as the brief asked: Dec. 9, 1982, McGriff + Collins + Morgan + cash for Murray + Dodd (Baseball Almanac, SABR, Hall of Fame agree; only Baseball Almanac gives the exact day, so the question says December 1982). 493 HR confirmed by B-Ref and the Hall. Left out the ‘first since the dead-ball era to lead both leagues’ line: the Hall says ‘since the dead-ball era’ and SABR says ‘since the 19th century’, and Sam Crawford led both leagues in 1901 and 1908, so SABR’s wording looks wrong. Hint 2 alludes to the nickname without using it (the build check looks for ‘crime dog’ as a phrase). Said ‘unanimously’ and ‘half the votes’ rather than 16 and 8, since 16 is a March answer (Whitey Ford’s number). ‘Dale Murray’ prints the word Dale (June 20’s answer is Dale Berra) and ‘Lou Gehrig’ is June 29’s answer; neither gives those questions away."
   }
 ]

@@ -228,7 +228,7 @@
       "Dee Gordon"
     ],
     "story": [
-      "His 59 homers and 132 RBIs were Marlins records. With Aaron Judge, who hit 52 as a rookie, the Yankees now had both of 2017’s 50-homer men.",
+      "He had led the majors with 59 homers and 132 RBIs. With Aaron Judge, who hit 52 as a rookie, the Yankees now had both of 2017’s 50-homer men.",
       "In his first game as a Yankee, on Opening Day 2018 in Toronto, he homered twice in a 6–1 win. The deal echoed another Yankees blockbuster: in 2004 they had traded for reigning MVP Alex Rodriguez."
     ],
     "media": [
@@ -370,7 +370,7 @@
     ],
     "story": [
       "The Boss lived in Tampa, and Legends Field opened there in March 1996. In 2008, after the Tampa City Council and the Hillsborough County Commission backed the change, it became George M. Steinbrenner Field.",
-      "In 2025 it hosted big-league games all summer. Hurricane Milton had shredded the roof of Tropicana Field, so the Tampa Bay Rays played their 2025 home games at the Yankees’ spring ballpark."
+      "In 2025 it became a big-league home park. Hurricane Milton had shredded the roof of Tropicana Field, so the Tampa Bay Rays played their 2025 home games at the Yankees’ spring ballpark."
     ],
     "media": [
       {
@@ -569,5 +569,135 @@
       }
     ],
     "notes": "Wrong choices are Clemens's Toronto rotation-mates (Guzmán was traded to Baltimore in July 1998). Skipped a uniform-number detail: Baseball-Reference shows him in No. 12 and then No. 22 in 1999, and I couldn't confirm the reason with a second source. No image: the Commons API was rate-limiting me at the time; the MLB Vault video covers the 300th-win night."
+  },
+  {
+    "date": "2027-02-09",
+    "level": "Easy",
+    "category": "Name the pitcher",
+    "question": "In December 2008, the Yankees signed a big left-hander to a seven-year, $161 million contract, then a record for a pitcher. The next October, he was named MVP of the ALCS against the Angels. Who was he?",
+    "answer": "CC Sabathia",
+    "accept": [
+      "cc sabathia",
+      "sabathia",
+      "cc",
+      "c c"
+    ],
+    "hints": [
+      "He had won the 2007 AL Cy Young Award with Cleveland.",
+      "He goes by his initials, which stand for Carsten Charles."
+    ],
+    "choices": [
+      "CC Sabathia",
+      "A.J. Burnett",
+      "Andy Pettitte",
+      "Joba Chamberlain"
+    ],
+    "story": [
+      "In the 2009 ALCS, Sabathia went 2–0 with a 1.13 ERA in two starts as the Yankees beat the Angels in six games. Then they beat the Phillies in the World Series.",
+      "In April 2019, his final season, he became the third left-hander to reach 3,000 strikeouts. He was elected to the Hall of Fame in 2025."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "c4TuyUWQKOE",
+        "title": "CC Sabathia's 2009 season highlights (Ace leads Yankees to World Series title!)"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.espn.com/mlb/news/story?id=3759182",
+        "supports": "seven years, $161M ($23M a year), the largest contract ever for a pitcher, passing Santana's six-year, $137.5M; 2007 AL Cy Young with Cleveland; 28-year-old left-hander"
+      },
+      {
+        "url": "https://www.foxnews.com/story/cc-sabathia-yankees-reportedly-agree-on-record-161m-deal",
+        "supports": "AP: $161M, seven years, 'the richest for a pitcher in baseball history', surpassing Santana's $137.5M"
+      },
+      {
+        "url": "https://www.mlb.com/news/cc-sabathia-deal-key-at-yankees-2008-meetings-c263069510",
+        "supports": "agreed Dec 10, 2008 for $161M; Burnett signed the same week; both introduced Dec 18, 2008"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/2009_ALCS.shtml",
+        "supports": "Yankees over Angels 4–2; ALCS MVP CC Sabathia; Sabathia 2 GS, 2–0, 1.13 ERA, 16 IP"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/2009_WS.shtml",
+        "supports": "Yankees over Phillies 4–2"
+      },
+      {
+        "url": "https://baseballhall.org/hall-of-famers/sabathia-cc",
+        "supports": "Carsten Charles Sabathia; 2007 AL Cy Young; 2009 ALCS MVP; retired after 2019; third left-hander to 3,000 strikeouts; Class of 2025"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/s/sabatc.01.shtml",
+        "supports": "full name Carsten Charles Sabathia; last game Sept 2019; inducted 2025 by the BBWAA; 2009 ALCS MVP"
+      },
+      {
+        "url": "https://baseballhall.org/discover/sabathia-3000th-strikeout-cements-hall-of-fame-legacy",
+        "supports": "No. 3,000 on April 30, 2019 vs. Arizona; third lefty to 3,000"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/26586208/cc-3k-stories-sabathia-most-significant-strikeouts",
+        "supports": "April 30, 2019 in Phoenix; only the third lefty to reach 3,000"
+      }
+    ],
+    "notes": "The HOF bio says he 'signed a nine-year deal with the Yankees', which conflicts with every contemporary report (seven years, $161M; he later added years in 2011), so it isn't cited for the contract. 'Then a record for a pitcher' is worded historically. Wrong choices are 2009 Yankees starters and Chamberlain; Burnett also signed that December. Accept includes 'c c' so 'C.C.' works. No image: the Commons search returned nothing at the time; the MLB Vault video covers his 2009 season."
+  },
+  {
+    "date": "2027-02-10",
+    "level": "Medium",
+    "category": "Name the player",
+    "question": "In 1957, a Yankees rookie from Milwaukee hit .297 while playing shortstop, third base and the outfield, and was named American League Rookie of the Year. Who was he?",
+    "answer": "Tony Kubek",
+    "accept": [
+      "tony kubek",
+      "kubek"
+    ],
+    "hints": [
+      "That October, he homered twice in a World Series game in his hometown, at County Stadium.",
+      "After his playing days, he became a longtime analyst on NBC’s Game of the Week, calling 11 World Series."
+    ],
+    "choices": [
+      "Tony Kubek",
+      "Bobby Richardson",
+      "Gil McDougald",
+      "Jerry Lumpe"
+    ],
+    "story": [
+      "His two homers came in Game 3 against the Braves, a 12–3 Yankees win, with family and friends in the crowd. He had hit only three home runs all season.",
+      "He later called games for the Blue Jays from 1977 to 1989 and for the Yankees from 1990 to 1994. In 2009 he received the Hall of Fame’s Ford C. Frick Award for broadcasting."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-02-10-tony-kubek.png",
+        "alt": "Tony Kubek in a Yankees cap, from the cover of Baseball Digest, April 1961",
+        "credit": "Photo: Baseball Digest cover, April 1961, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Tony_Kubek_1961.png"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/players/k/kubekto01.shtml",
+        "supports": "born Oct 12, 1935 in Milwaukee; 1957 AL Rookie of the Year; 1957: .297, 3 HR, played SS, 3B, LF, CF (and 2B)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/awards/roy.shtml",
+        "supports": "1957 AL ROY Tony Kubek (.297); McDougald was the 1951 AL ROY"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/tony-kubek/",
+        "supports": "1957 starts in LF, CF, SS and 3B; .297; Rookie of the Year; two homers in Game 3 of the 1957 WS in his hometown with family and friends there, 12–3 win, after hitting only three all season; NBC Game of the Week analyst, 11 World Series; Blue Jays 1977–89, Yankees 1990–94; 2009 Frick Award"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1957/B10050MLN1957.htm",
+        "supports": "Oct 5, 1957 at County Stadium: Yankees 12, Braves 3; Kubek 3-for-5, HRs in the 1st (off Buhl) and 7th (off Trowbridge)"
+      },
+      {
+        "url": "https://baseballhall.org/discover-more/awards/frick/tony-kubek",
+        "supports": "2009 Frick Award; NBC Game of the Week analyst; 11 World Series for NBC; Blue Jays telecasts 1977–89; Yankees/MSG 1990–94"
+      }
+    ],
+    "notes": "Hint 2 avoids a year count for his NBC run: SABR says 24 years, the Hall says he joined in 1965 and worked through 1989. Wrong choices are 1957 Yankees infielders; McDougald won the award in 1951, and Lumpe played third base in that same World Series game. No video found of the 1957 game or of his Frick speech on YouTube."
   }
 ]

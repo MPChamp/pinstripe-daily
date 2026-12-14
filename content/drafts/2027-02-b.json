@@ -17,7 +17,7 @@
     ],
     "choices": [
       "Tino Martinez",
-      "Cecil Fielder",
+      "Mark Grace",
       "Will Clark",
       "John Olerud"
     ],
@@ -74,25 +74,25 @@
         "supports": "2001 WS Game 4: with two outs in the 9th, Martinez homered off Kim scoring O’Neill to tie 3–3"
       },
       {
-        "url": "https://www.baseball-reference.com/players/f/fieldce01.shtml",
-        "supports": "wrong choice: Cecil Fielder was with Detroit in 1995 (joined the Yankees by a July 1996 trade)"
+        "url": "https://www.baseball-reference.com/players/g/gracema01.shtml",
+        "supports": "wrong choice: Mark Grace played first base for the Cubs in 1995"
       },
       {
         "url": "https://www.baseball-reference.com/players/c/clarkwi02.shtml",
         "supports": "wrong choice: Will Clark played first base for Texas in 1995"
       },
       {
-        "url": "https://www.baseball-reference.com/players/o/oleruj01.shtml",
+        "url": "https://www.baseball-reference.com/players/o/olerujo01.shtml",
         "supports": "wrong choice: John Olerud played first base for Toronto in 1995"
       }
     ],
-    "notes": "Trade date: Baseball Almanac and MLB.com say Dec. 7, 1995, but the Spokesman-Review says the deal was completed late Wednesday (Dec. 6), so the question says only “December 1995.” Mattingly sat out 1996 and formally retired in 1997, so the question says “take over from,” not “replace the retired.” Dollar figure of Tino’s contract left out of the story (only one solid source)."
+    "notes": "Trade date: Baseball Almanac and MLB.com say Dec. 7, 1995, but the Spokesman-Review says the deal was completed late Wednesday (Dec. 6), so the question says only “December 1995.” Mattingly sat out 1996 and formally retired in 1997, so the question says “take over from,” not “replace the retired.” Dollar figure of Tino’s contract left out of the story (only one solid source). Cecil Fielder dropped as a wrong choice because he is the Jun 25 answer."
   },
   {
     "date": "2027-02-12",
     "level": "Medium",
     "category": "Name the player",
-    "question": "On November 27, 1972, the Yankees sent four young players, including outfield prospect Charlie Spikes, to Cleveland for catcher Jerry Moses and a third baseman who would play 11 seasons in the Bronx. Who was he?",
+    "question": "On November 27, 1972, the Yankees sent four young players, including outfield prospect Charlie Spikes, to Cleveland for catcher Jerry Moses and a third baseman who would play 11 seasons for the Yankees. Who was he?",
     "answer": "Graig Nettles",
     "accept": [
       "graig nettles",
@@ -110,7 +110,7 @@
       "Bill Melton"
     ],
     "story": [
-      "Cleveland got John Ellis, Jerry Kenney, Charlie Spikes and Rusty Torres. Nettles manned third base in the Bronx from 1973 through 1983 and won World Series rings in 1977 and 1978.",
+      "Cleveland got John Ellis, Jerry Kenney, Charlie Spikes and Rusty Torres. Nettles played third base for the Yankees from 1973 through 1983 and won World Series rings in 1977 and 1978.",
       "In March 1984 the Yankees traded him to the Padres in his hometown, San Diego. That October he was back in the World Series, against Detroit, with Padres teammate Steve Garvey, one of the Dodgers he’d robbed in 1978."
     ],
     "media": [
@@ -154,19 +154,19 @@
         "supports": "Nettles and Garvey played for San Diego against Detroit in the 1984 World Series"
       },
       {
-        "url": "https://www.baseball-reference.com/teams/OAK/1972.shtml",
-        "supports": "wrong choice: Sal Bando was Oakland’s third baseman in 1972"
+        "url": "https://www.baseball-reference.com/players/b/bandosa01.shtml",
+        "supports": "wrong choice: Sal Bando played third base for Oakland in 1972"
       },
       {
-        "url": "https://www.baseball-reference.com/teams/DET/1972.shtml",
-        "supports": "wrong choice: Aurelio Rodríguez was Detroit’s third baseman in 1972"
+        "url": "https://www.baseball-reference.com/players/r/rodriau01.shtml",
+        "supports": "wrong choice: Aurelio Rodríguez played third base for Detroit in 1972"
       },
       {
-        "url": "https://www.baseball-reference.com/teams/CHW/1972.shtml",
-        "supports": "wrong choice: Bill Melton was a White Sox third baseman in 1972"
+        "url": "https://www.baseball-reference.com/players/m/meltobi01.shtml",
+        "supports": "wrong choice: Bill Melton played third base for the White Sox in 1972"
       }
     ],
-    "notes": "Left out of the story: why the trade to San Diego happened (his book “Balls”). SABR says the book was released before spring training 1984; MLB Trade Rumors says Steinbrenner got a sneak preview, so the timing is murky. Also left out the 1982 captaincy (only one source checked)."
+    "notes": "Left out of the story: why the trade to San Diego happened (his book “Balls”). SABR says the book was released before spring training 1984; MLB Trade Rumors says Steinbrenner got a sneak preview, so the timing is murky. Also left out the 1982 captaincy (only one source checked). Avoided the phrase “the Bronx” (Apr 19 answer)."
   },
   {
     "date": "2027-02-13",
@@ -181,20 +181,26 @@
       "fred peterson"
     ],
     "hints": [
-      "Like Kekich, he was a left-hander, and he won 20 games for the Yankees in 1970.",
-      "He started the Yankees’ last game before Yankee Stadium closed for its 1974–75 renovation, on September 30, 1973."
+      "He won 20 games for the Yankees in 1970 and made the All-Star team that year.",
+      "He started the Yankees’ final game at Yankee Stadium before it closed for renovation, on September 30, 1973."
     ],
     "choices": [
       "Fritz Peterson",
-      "Mel Stottlemyre",
       "Steve Kline",
-      "Sparky Lyle"
+      "Doc Medich",
+      "Lindy McDaniel"
     ],
     "story": [
-      "The two pitchers were close friends, and the swap had begun in 1972. It went two different ways: Kekich and Marilyn Peterson soon split up, but Fritz and Susanne Kekich married in 1974 and stayed together for the rest of his life.",
-      "The Yankees traded Kekich to Cleveland that June. In April 1974, Peterson went to Cleveland too, in a seven-player deal that brought Chris Chambliss to the Bronx."
+      "The two left-handers were close friends, and the swap had begun in 1972. It went two different ways: Kekich and Marilyn Peterson soon split up, but Fritz and Susanne Kekich married in 1974 and stayed together for the rest of his life.",
+      "The Yankees traded Kekich to Cleveland that June. In April 1974, Peterson was traded to Cleveland too, in a seven-player deal."
     ],
-    "media": [],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "38COj0r_CGc",
+        "title": "In 1973, Yankees pitchers Fritz Peterson & Mike Kekich trade wives"
+      }
+    ],
     "sources": [
       {
         "url": "https://sabr.org/bioproj/person/fritz-peterson/",
@@ -222,7 +228,7 @@
       },
       {
         "url": "https://www.baseball-reference.com/players/p/peterfr01.shtml",
-        "supports": "throws left; April 26, 1974: traded with Beene, Buskey and Kline to Cleveland for Chambliss, Tidrow and Upshaw"
+        "supports": "throws left; April 26, 1974: traded with Beene, Buskey and Kline to Cleveland for Chambliss, Tidrow and Upshaw (seven players)"
       },
       {
         "url": "https://www.baseball-reference.com/players/k/kekicmi01.shtml",
@@ -234,14 +240,18 @@
       },
       {
         "url": "https://www.baseball-reference.com/teams/NYY/1974.shtml",
-        "supports": "Yankees played 1974 home games at Shea Stadium during the renovation"
+        "supports": "Yankees’ 1974 home park was Shea Stadium (renovation)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1975.shtml",
+        "supports": "Yankees’ 1975 home park was also Shea Stadium"
       },
       {
         "url": "https://www.baseball-reference.com/teams/NYY/1973.shtml",
-        "supports": "wrong choices: Stottlemyre, Kline and Lyle were all 1973 Yankees pitchers"
+        "supports": "wrong choices: Steve Kline, Doc Medich and Lindy McDaniel all pitched for the 1973 Yankees (all right-handers, so the hints don’t mention throwing hand)"
       }
     ],
-    "notes": "Announcement date verified only to the month. ESPN and the Daily Beast say March 4, 1973; The Hardball Times and others say March 5; Murray Chass’s NYT story ran March 6. Sources disagree, so the question says only “March 1973.” Kept tasteful: no quotes, no details about the couples beyond who married whom. Peterson died Oct. 19, 2023 (announced April 2024), so the story says “for the rest of his life” rather than giving a year. When the swap started is disputed (summer vs. October 1972), so the story says only “in 1972.”"
+    "notes": "Announcement date verified only to the month. ESPN and the Daily Beast say March 4, 1973; The Hardball Times and others say March 5; Murray Chass’s NYT story ran March 6. Sources disagree, so the question says only “March 1973.” Kept tasteful: no quotes, no details about the couples beyond who married whom. Peterson died Oct. 19, 2023 (announced April 2024), so the story says “for the rest of his life” rather than giving a year. When the swap started is disputed (summer vs. October 1972), so the story says only “in 1972.” Media: the only embeddable official-channel video is YES Network’s, whose title says “trade wives”; a neutral alternative is ve4BO34XOf8 “Fritz Peterson Warming Up 1968” (fan upload). The Commons photo “Fritz Peterson 1970.jpg” was rejected because its credit is the New York Yankees (team photo). Later-day check: Sparky Lyle (Feb 27) and Mel Stottlemyre (May 14) removed as wrong choices; Chris Chambliss (Jun 17) not named in the story; renovation years not printed because 1976 is the Apr 10 answer and Shea Stadium the Apr 7 answer."
   },
   {
     "date": "2027-02-14",
@@ -310,5 +320,486 @@
       }
     ],
     "notes": "Seinfeld line paraphrased, not quoted: transcripts disagree on Frank’s numbers (30 vs. 35 home runs). The Steinbrenner character was voiced by Larry David; not mentioned. Wrong choice Steve Balboni: he was a 1988 Mariner and came back to the Yankees from Seattle in a separate 1989 trade, so he is definitely wrong for this deal but could look tempting. The minor leaguer’s name is spelled Rick (B-R) or Rich (Baseball Almanac) Balabon, so the story doesn’t name him."
+  },
+  {
+    "date": "2027-02-15",
+    "level": "Easy",
+    "category": "Name the player",
+    "question": "Derek Jeter, Mariano Rivera and Andy Pettitte made up three-quarters of the Yankees’ “Core Four.” Which catcher was the fourth?",
+    "answer": "Jorge Posada",
+    "accept": [
+      "jorge posada",
+      "posada",
+      "jorge"
+    ],
+    "hints": [
+      "He was a switch-hitter from Puerto Rico.",
+      "He played all 17 of his big league seasons with the Yankees, from 1995 to 2011."
+    ],
+    "choices": [
+      "Jorge Posada",
+      "Joe Girardi",
+      "Mike Stanley",
+      "John Flaherty"
+    ],
+    "story": [
+      "Posada wasn’t always a catcher. The Yankees drafted him as a second baseman in the 24th round in 1990 and moved him behind the plate after the 1991 season. He went on to make five All-Star teams and win five Silver Slugger awards.",
+      "The Yankees had first drafted him in the 43rd round in 1989, but he stayed in school. His father, Jorge Sr., had left Cuba for Puerto Rico and spent about four decades as a big league scout."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-02-15-jorge-posada.jpg",
+        "alt": "Jorge Posada in a Yankees warmup jacket before a game in Baltimore",
+        "credit": "Photo: Keith Allison, CC BY-SA 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Jorge_Posada_2009.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sabr.org/bioproj/person/jorge-posada/",
+        "supports": "Jeter, Pettitte, Rivera and Posada at the heart of those teams; born in Santurce, San Juan; drafted in the 43rd round in 1989 (didn’t sign) and the 24th round in 1990; groomed as a catcher in 1992; five All-Star teams; five Silver Sluggers; Yankees 1995–2011; Cuban-born father fled to Puerto Rico and was a major league scout for 40 years"
+      },
+      {
+        "url": "https://www.mlb.com/news/how-yankees-found-core-players-for-1990s-dynasty",
+        "supports": "father Jorge Sr. spent more than four decades in pro scouting; switch-hitting second baseman; 43rd round in 1989, declined and stayed in school; 24th round in 1990; moved from second base to catcher after the 1991 season"
+      },
+      {
+        "url": "https://www.thescore.com/mlb/news/1292691/remembering-the-core-fours-impact-on-the-yankees-dynasty",
+        "supports": "“Core Four” = Jeter, Rivera, Pettitte, Posada"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/p/posadjo01.shtml",
+        "supports": "bats both; born in Santurce, Puerto Rico; played only for the Yankees, 1995–2011; All-Star and Silver Slugger counts"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/g/girarjo01.shtml",
+        "supports": "wrong choice: Joe Girardi caught for the Yankees 1996–99"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/s/stanlmi02.shtml",
+        "supports": "wrong choice: Mike Stanley caught for the Yankees 1992–95 and 1997"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/13488932/jorge-posada-number-retired-new-york-yankees/",
+        "supports": "17 seasons, all in pinstripes; five-time All-Star"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/f/flahejo01.shtml",
+        "supports": "wrong choice: John Flaherty caught for the Yankees 2003–05"
+      }
+    ],
+    "notes": "Later-day check: Posada’s No. 20 is the Mar 24 answer, so the number is left out of the hints and story, and the photo was picked so the number isn’t prominent (only a tiny “20” on his mitt). The new-Stadium first homer was dropped because 2009 is the Apr 5 answer; Jim Leyritz (Jun 18) and José Molina (Apr 22) avoided as wrong choices. Heads-up: the approved Jan 30 story already lists “Derek Jeter, Mariano Rivera, Jorge Posada and Andy Pettitte” together. This is an Easy question most fans know anyway, but the checker may want a different angle. Unused image site/media/2027-02-15-posada-rivera-jeter.jpg (already committed) can be deleted; it shows No. 20."
+  },
+  {
+    "date": "2027-02-16",
+    "level": "Easy",
+    "category": "Name the player",
+    "question": "In December 2002, the Yankees signed a slugging outfielder from Japan’s Yomiuri Giants who was nicknamed “Godzilla.” Who was he?",
+    "answer": "Hideki Matsui",
+    "accept": [
+      "hideki matsui",
+      "matsui",
+      "godzilla",
+      "hideki"
+    ],
+    "hints": [
+      "In his first game at Yankee Stadium, on April 8, 2003, he hit a grand slam.",
+      "He was named World Series MVP when the Yankees beat the Phillies for the title."
+    ],
+    "choices": [
+      "Hideki Matsui",
+      "Ichiro Suzuki",
+      "Tsuyoshi Shinjo",
+      "So Taguchi"
+    ],
+    "story": [
+      "Matsui signed a three-year, $21 million deal. His Yankee Stadium debut slam came right after Minnesota intentionally walked Bernie Williams to load the bases, and it was his first major league home run. The bat went to the Hall of Fame.",
+      "In the Series clincher, he homered off Pedro Martínez and drove in six runs, matching Bobby Richardson’s 1960 mark for RBIs in a World Series game. He was the first Japanese-born player to win the World Series MVP award."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "DHBPBxXTenE",
+        "title": "Hideki Matsui hits a grand slam in 2003 home opener"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://baseballhall.org/discover/shortstops/matsui-makes-history-at-yankee-stadium",
+        "supports": "signed Dec. 19, 2002; April 8, 2003 home opener vs. Minnesota, grand slam in the 5th; bat donated to the Hall; 2009 WS MVP"
+      },
+      {
+        "url": "http://www.espn.com/mlb/news/2003/0408/1535902.html",
+        "supports": "first major league home run was a grand slam off Joe Mays after Bernie Williams was intentionally walked; nickname Godzilla"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2003/B04080NYA2003.htm",
+        "supports": "April 8, 2003: Williams intentionally walked, Matsui grand slam off Mays in the 5th; Yankees 7, Twins 3"
+      },
+      {
+        "url": "https://www.espn.com/blog/new-york/yankees/post/_/id/47987/hit-deki-matsuis-bat-to-the-hall",
+        "supports": "the bat from the debut grand slam went to the Hall of Fame"
+      },
+      {
+        "url": "http://www.espn.com/mlb/news/2002/1219/1479584.html",
+        "supports": "Yankees and Matsui agree to three-year, $21 million deal (Dec. 2002)"
+      },
+      {
+        "url": "https://www.mlb.com/cut4/on-this-day-in-2002-hideki-matsui-became-a-yankee-c263515976",
+        "supports": "Dec. 19, 2002, three-year, $21 million contract; came from the Yomiuri Giants"
+      },
+      {
+        "url": "https://www.espn.com/mlb/playoffs/2009/news/story?id=4624575",
+        "supports": "Game 6: two-run HR off Pedro Martinez, six RBIs matching Bobby Richardson’s 1960 mark; .615, 3 HR, 8 RBI; first Japanese-born World Series MVP"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2009/B11040NYA2009.htm",
+        "supports": "Nov. 4, 2009 Game 6: Matsui HR off Martinez in the 2nd, two-run single, two-run double; Yankees 7, Phillies 3"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/2009_WS.shtml",
+        "supports": "2009 WS MVP: Hideki Matsui"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/s/suzukic01.shtml",
+        "supports": "wrong choice: Ichiro came from Japan to Seattle in 2001"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/s/shinjts01.shtml",
+        "supports": "wrong choice: Shinjo came from Japan to the Mets in 2001"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/t/tagucso01.shtml",
+        "supports": "wrong choice: Taguchi came from Japan to St. Louis in 2002"
+      },
+      {
+        "url": "https://www.mlb.com/video/matsui-wins-series-mvp-c1868460683",
+        "supports": "MLB.com: Matsui wins 2009 World Series MVP, first Japanese-born winner"
+      }
+    ],
+    "notes": "“First Japanese-born World Series MVP” is framed historically (“was the first”); Yoshinobu Yamamoto has since won one (2025), so “only” would be wrong. The year of the Phillies Series (2009) is kept out of the hints, story and media titles because 2009 is the Apr 5 answer (year the new Stadium opened)."
+  },
+  {
+    "date": "2027-02-17",
+    "level": "Medium",
+    "category": "By the numbers",
+    "question": "On November 29, 1976, Reggie Jackson signed with the Yankees as a free agent. How many years was that first Yankees contract for?",
+    "answer": "5",
+    "accept": [
+      "5",
+      "five",
+      "five years"
+    ],
+    "hints": [
+      "The deal covered every season Reggie played in pinstripes.",
+      "His first season under it was 1977, and his last was 1981, the year the Yankees lost the World Series to the Dodgers."
+    ],
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "10"
+    ],
+    "story": [
+      "Reggie chose New York even though another team offered him more money. In his five Yankees seasons he hit 144 home runs, and the Yankees won the World Series in 1977 and 1978.",
+      "When the deal ran out, he signed with the California Angels. In his first game back at Yankee Stadium, on April 27, 1982, he homered off Ron Guidry in a 3–1 Angels win."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "NPS-gCKwNyQ",
+        "title": "Reggie Jackson Interview on Signing with the New York Yankees (November 29, 1976)"
+      },
+      {
+        "type": "youtube",
+        "id": "F1M9tniZ7mc",
+        "title": "CAL@NYY: Reggie homers in Yankee Stadium return"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sabr.org/bioproj/person/reggie-jackson/",
+        "supports": "paid to play five years for New York; offers from the Orioles and Expos; his five years with the Yankees ended after the 1981 World Series loss to the Dodgers; then signed with the Angels"
+      },
+      {
+        "url": "https://baseballhall.org/discover/inside-pitch/jackson-signs-free-agent-contract",
+        "supports": "Nov. 29, 1976: five-year contract with the Yankees; he turned down more money from the Expos"
+      },
+      {
+        "url": "https://www.mlb.com/cut4/reggie-jackson-signs-with-yankees-in-1976/c-158356318",
+        "supports": "Nov. 29, 1976; five-year contract; 144 HR in five Yankees seasons; titles in 1977 and 1978"
+      },
+      {
+        "url": "https://www.cbssports.com/mlb/news/on-this-date-in-1976-yankees-sign-reggie-jackson/",
+        "supports": "five-year contract; the Expos topped the Yankees’ offer"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/j/jacksre01.shtml",
+        "supports": "Yankees 1977–1981; HR by season 32, 27, 29, 41, 15 = 144; Angels from 1982"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1981_WS.shtml",
+        "supports": "Dodgers beat the Yankees in the 1981 World Series"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1982/B04270NYA1982.htm",
+        "supports": "April 27, 1982 at Yankee Stadium: Reggie Jackson HR off Guidry in the 7th; Angels 3, Yankees 1"
+      },
+      {
+        "url": "https://www.mlb.com/news/reggie-jackson-top-moments",
+        "supports": "returning to Yankee Stadium with the Angels, he homered in the 7th off Guidry to clinch a 3–1 win"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/CAL/1982-schedule-scores.shtml",
+        "supports": "April 27 was the Angels’ first 1982 game at Yankee Stadium"
+      }
+    ],
+    "notes": "Years verified: SABR, the Hall of Fame, MLB.com and CBS all say five years. Dollar figure left out because sources disagree ($2.96M SABR, $3M MLB.com, $3.5M Hall/CBS). Accept list leaves out “5 years” on purpose: the app’s fuzzy matcher (1 edit allowed for strings of 5+ characters) would then also accept “3 years,” “4 years” and “6 years.” “five years” is safe (allows 2 edits; “four years” is 3 away). Signing video is from a non-official channel (Foggy Melson Sports); the 1982 clip is MLB’s. Story doesn’t name the Expos because Montreal is the May 5 answer."
+  },
+  {
+    "date": "2027-02-18",
+    "level": "Medium",
+    "category": "Name the player",
+    "question": "In 1962, a switch-hitting Yankees rookie filled in at shortstop while Tony Kubek was on military duty and won the American League Rookie of the Year award. Who was he?",
+    "answer": "Tom Tresh",
+    "accept": [
+      "tom tresh",
+      "tresh",
+      "thomas tresh",
+      "tommy tresh"
+    ],
+    "hints": [
+      "His father, Mike, had been a catcher for the Chicago White Sox in the 1940s.",
+      "His three-run homer in the 8th inning won Game 5 of the 1962 World Series against the Giants."
+    ],
+    "choices": [
+      "Tom Tresh",
+      "Phil Linz",
+      "Joe Pepitone",
+      "Jake Gibbs"
+    ],
+    "story": [
+      "Tresh hit .286 with 20 homers and 93 RBIs. When Kubek returned in August, Tresh moved to left field, and in the 7th inning of Game 7 he ran down a Willie Mays liner to protect a 1–0 lead. Willie McCovey tripled next.",
+      "Tresh won a Gold Glove in the outfield in 1965. That June, against his dad’s old team, the White Sox, he homered three times in one game: once batting right-handed and twice left-handed."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-02-18-tom-tresh.jpg",
+        "alt": "Tom Tresh in Yankees pinstripes, posing with a bat at Yankee Stadium",
+        "credit": "Photo: Requena Pan American Photos, public domain (published without copyright notice), via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Tom_Tresh_-_New_York_Yankees.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sabr.org/bioproj/person/tom-tresh/",
+        "supports": "Kubek’s National Guard unit called up for 1962; Tresh chosen at shortstop partly as a switch-hitter; Kubek back Aug. 6 and Tresh moved to left; .286, 20 HR, 93 RBI; Rookie of the Year; father Mike caught for the White Sox 1938–48; Game 5 homer; Game 7 catch on Mays; 1965 Gold Glove; June 6, 1965 three homers vs. the White Sox, first right-handed then two left-handed"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/tony-kubek/",
+        "supports": "Kubek recalled to active duty with a Wisconsin National Guard unit in Nov. 1961; expected to miss 1962"
+      },
+      {
+        "url": "https://www.baseball-reference.com/awards/awards_1962.shtml",
+        "supports": "1962 AL Rookie of the Year: Tom Tresh (.286, 20 HR, 93 RBI)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/t/treshmi01.shtml",
+        "supports": "Mike Tresh caught for the White Sox, 1938–1948"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1962/B10100NYA1962.htm",
+        "supports": "1962 WS Game 5: Tresh 3-run HR off Sanford in the 8th; Yankees 5, Giants 3"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/october-10-1962-tom-treshs-heroic-homer-moves-yankees-one-game-closer/",
+        "supports": "Game 5 winning three-run homer in the 8th"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1962/B10160SFN1962.htm",
+        "supports": "Game 7, 7th inning: Mays lined to left; McCovey tripled; Yankees led 1–0"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1965/B06062NYA1965.htm",
+        "supports": "June 6, 1965 (game 2): Tresh 3 HR vs. Chicago, off Pizarro (LHP) and Howard (RHP); Yankees 12–0"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/t/treshto01.shtml",
+        "supports": "switch-hitter; 1965 Gold Glove"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/p/pizarju01.shtml",
+        "supports": "Juan Pizarro threw left-handed (so Tresh batted right against him)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/h/howarbr01.shtml",
+        "supports": "Bruce Howard threw right-handed (so Tresh batted left against him)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1962.shtml",
+        "supports": "wrong choices: Phil Linz, Joe Pepitone and Jake Gibbs were all 1962 Yankees rookies (debuts April 13, April 10 and Sept. 11, 1962); Tresh won the award"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/g/gibbsja01.shtml",
+        "supports": "Jake Gibbs debuted Sept. 11, 1962, as a Yankees infielder"
+      }
+    ],
+    "notes": "Kubek was called up with his National Guard unit, so the question says “military duty.” Jim Bouton (May 26 answer) avoided as a wrong choice."
+  },
+  {
+    "date": "2027-02-19",
+    "level": "Medium",
+    "category": "Name the pitcher",
+    "question": "In 2008, at age 39, a Yankees right-hander won 20 games for the first time in his career and then retired. He had joined New York as a free agent from Baltimore after the 2000 season. Who was he?",
+    "answer": "Mike Mussina",
+    "accept": [
+      "mike mussina",
+      "mussina",
+      "moose",
+      "moose mussina"
+    ],
+    "hints": [
+      "He was a Stanford economics graduate who loved crossword puzzles.",
+      "On September 2, 2001, at Fenway Park, he was one strike from a perfect game when Carl Everett singled."
+    ],
+    "choices": [
+      "Mike Mussina",
+      "Roger Clemens",
+      "Andy Pettitte",
+      "Chien-Ming Wang"
+    ],
+    "story": [
+      "Mussina signed a six-year, $88.5 million deal and finally won No. 20 in his last start, on September 28, 2008, with six shutout innings at Fenway. He was the oldest first-time 20-game winner, and he joined Sandy Koufax on the short list of pitchers who retired right after a 20-win season.",
+      "The timing never worked out for a ring: he arrived right after the Yankees’ 2000 title and retired a year before their next one. The Hall of Fame elected him in 2019."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "6BCdKTtkXXQ",
+        "title": "Mussina gets his first 20-win season"
+      },
+      {
+        "type": "youtube",
+        "id": "W3xkQlFGpuk",
+        "title": "Everett breaks up Mussina's perfect game bid"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sabr.org/bioproj/person/mike-mussina/",
+        "supports": "Stanford economics degree; featured in crossword documentary Wordplay; six-year, $88.5M deal; Sept. 2, 2001 near-perfect game, Everett single after 1–2 count; 20th win in his final start Sept. 28, 2008; oldest first-time 20-game winner; retired after a 20-win season; Hall of Fame 2019"
+      },
+      {
+        "url": "https://www.mlb.com/news/mike-mussina-s-top-moments-c303002702",
+        "supports": "six-year, $88.5M deal; Sept. 2, 2001: first 26 retired, ahead 1–2 on pinch-hitter Everett, 1–0 win; Sept. 28, 2008: six shutout innings at Fenway, oldest first-time 20-game winner, joined Koufax; left without a championship; Yankees won the 2000 title before he arrived (three-time defending champions) and he left without a championship"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/27218196/he-was-poker-player-always-read-my-hand-rod-mike-mussina",
+        "supports": "Stanford economics degree; did crossword puzzles at his locker every day"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2001/B09020BOS2001.htm",
+        "supports": "Sept. 2, 2001: Everett pinch-hit single with 2 out in the 9th after 26 straight outs; Yankees 1–0"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2008/B09281BOS2008.htm",
+        "supports": "Sept. 28, 2008 (game 1) at Fenway: Mussina W (20–9), 6 IP, 0 R; Yankees 6–2"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/m/mussimi01.shtml",
+        "supports": "Orioles through 2000; Yankees 2001–2008; 20–9 in 2008, first 20-win season; born Dec. 8, 1968"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/2008.shtml",
+        "supports": "wrong choices: in 2008 Mussina went 20–9, Pettitte 14–14 and Wang 8–2; Clemens is not on the 2008 roster"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/c/clemero02.shtml",
+        "supports": "wrong choice: Clemens’s last season was 2007; he won 20 several times earlier"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/2009_WS.shtml",
+        "supports": "Yankees’ next title after 2000 came in 2009, the season after Mussina retired"
+      }
+    ],
+    "notes": "Signing month: B-R lists the signing as Dec. 7, 2000 while the agreement was reported in late November, so the question says “after the 2000 season.” Koufax claim: MLB.com says they were the only two pitchers in history to retire after a 20-win season; SABR says three (adds 1903’s Henry Schmidt), so the story says “the short list.” Story avoids printing 2009 (Apr 5 answer)."
+  },
+  {
+    "date": "2027-02-20",
+    "level": "Hard",
+    "category": "Name the player",
+    "question": "On April 5, 1977, the Yankees got shortstop Bucky Dent from the Chicago White Sox. Which outfielder from their pennant-winning team of the year before did they send to Chicago in the deal?",
+    "answer": "Oscar Gamble",
+    "accept": [
+      "oscar gamble",
+      "gamble",
+      "oscar"
+    ],
+    "hints": [
+      "A left-handed hitter, he had joined the Yankees in a trade with Cleveland before that pennant season.",
+      "He was famous for his huge Afro, which he had to cut before the Yankees would give him a uniform."
+    ],
+    "choices": [
+      "Oscar Gamble",
+      "Carlos May",
+      "Elliott Maddox",
+      "Roy White"
+    ],
+    "story": [
+      "The Yankees also sent $200,000 and two minor league pitchers. One, LaMarr Hoyt, won the AL Cy Young Award for the White Sox in 1983. Gamble hit 31 homers for Chicago in 1977, while Dent played shortstop for the Yankees’ 1977 and 1978 champions.",
+      "Gamble came back to New York in a July 1979 trade with Texas and stayed through 1984. His Topps Traded card from that first Yankees season shows him in a Yankees cap, airbrushed onto an older photo, so the big Afro is still there."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "BiCv90BJR8k",
+        "title": "Oscar Gamble tribute"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/players/g/gamblos01.shtml",
+        "supports": "Nov. 22, 1975 trade from Cleveland; April 5, 1977 trade with Polinsky, Hoyt and $200,000 for Dent; 31 HR for Chicago in 1977; July 30, 1979 trade back to the Yankees; Yankees through 1984"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/oscar-gamble/",
+        "supports": "traded to the Yankees after 1975; no uniform until he cut his Afro in spring 1976 (Steinbrenner’s policy); April 5, 1977 trade terms; 31 HR in 1977; 1979 trade for Mickey Rivers; 1976 Topps Traded card airbrushed"
+      },
+      {
+        "url": "https://baseballhall.org/discover/gamble-s-bat-good-humor-and-hair-made-him-an-icon-of-the-1970s",
+        "supports": "lefty-swinging; no uniform until he cut his hair in 1976; traded with two minor league prospects for Dent; 31 HR in 1977; returned in 1979 as part of a package for Rivers"
+      },
+      {
+        "url": "https://andscape.com/features/oscar-gamble-1976-baseball-card/",
+        "supports": "haircut before receiving Yankees cap and pinstripes; 1976 Topps card with the Yankees cap airbrushed onto an earlier photo"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/h/hoytla01.shtml",
+        "supports": "Hoyt drafted by the Yankees in 1973; traded April 5, 1977; 1983 AL Cy Young with Chicago"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/32763151/lamarr-hoyt-1983-al-cy-young-award-winner-dies-66",
+        "supports": "Hoyt won the 1983 AL Cy Young; traded to the White Sox in the Dent deal"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/d/dentbu01.shtml",
+        "supports": "Dent the Yankees’ shortstop in 1977 and 1978 (both World Series titles)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1976.shtml",
+        "supports": "wrong choices: Carlos May, Elliott Maddox and Roy White were 1976 Yankees outfielders"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/m/maddoel01.shtml",
+        "supports": "Maddox was traded to Baltimore on Jan. 20, 1977, not in the Dent deal"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/m/mayca01.shtml",
+        "supports": "Carlos May stayed with the Yankees until sold to the Angels in Sept. 1977"
+      }
+    ],
+    "notes": "Mickey Rivers (Feb 25 answer) is left out of the story even though Gamble came back in the 1979 Rivers trade. Also kept “1976” out of the text, since it is the Apr 10 answer (the renovated Stadium’s reopening year)."
   }
 ]
