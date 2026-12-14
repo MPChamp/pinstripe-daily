@@ -1,0 +1,51 @@
+[
+  {
+    "date": "2027-01-18",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "story[1]",
+        "problem": "‘capping the month that began with his homer at Fenway’ isn’t literally true. October 1978 began on Sunday, Oct. 1, when Cleveland beat the Yankees 9–2 at Yankee Stadium. That loss is what forced the playoff, and Dent played shortstop in it, going 0-for-2 with a walk. The Fenway homer came the next day, Oct. 2. MLB.com uses similar loose wording (‘a phenomenal October, which began when his homer…’), so this is minor, but Dad knows the Yankees lost that last Sunday.",
+        "evidence": "https://www.retrosheet.org/boxesetc/1978/B10010NYA1978.htm (Sunday, Oct. 1, 1978: Cleveland 9, Yankees 2; Dent ss, 0-for-2 with a walk). https://www.retrosheet.org/boxesetc/1978/B10020BOS1978.htm (Oct. 2 at Fenway: ‘HR: Dent (5,7th inning off Torrez 2 on 2 out)’). https://sabr.org/gamesproj/game/october-2-1978-bucky-dents-home-run-spurs-yankees-to-division-title-in-al-east-tiebreaker/ (‘Cleveland defeated New York, 9-2, while Boston topped Toronto, 5-0’ in the final game, forcing the playoff). The Series ended Oct. 17 (https://www.baseball-reference.com/postseason/1978_WS.shtml), 15 days after Oct. 2.",
+        "suggested_fix": "Second baseman Brian Doyle, filling in for the injured Willie Randolph, was just as hot, hitting .438. But the award went to Dent, just 15 days after his homer at Fenway."
+      },
+      {
+        "field": "sources",
+        "problem": "The reveal text is right, but the sources list doesn't back every fact twice. The SABR bio says the trade came ‘right before the 1977 season’ without naming April. Neither listed source covers Randolph's injury.",
+        "evidence": "SABR Dent bio: ‘Right before the 1977 season, the White Sox traded Dent to the Yankees.’ The April 5, 1977 date comes from Baseball Almanac and MLB.com (‘the final day of Spring Training in 1977’). Randolph's injury is in the SABR Doyle bio and on MLB.com.",
+        "suggested_fix": "[{\"url\": \"https://www.baseball-reference.com/postseason/1978_WS.shtml\", \"supports\": \"Yankees beat Dodgers 4–2 after losing Games 1–2; Dent WS MVP, 10-for-24, .417, 7 RBI; Doyle 7-for-16, .438; Stanley and Nettles on the 1978 WS roster\"}, {\"url\": \"https://www.retrosheet.org/boxesetc/1978/YPS_1978.htm\", \"supports\": \"WS game results Oct. 10–17; box scores sum to Dent 10-for-24, 7 RBI and Doyle 7-for-16; Randolph in no WS box score\"}, {\"url\": \"https://www.mlb.com/yankees/history/awards\", \"supports\": \"Bucky Dent, 1978 World Series MVP\"}, {\"url\": \"https://www.mlb.com/news/world-series-mvps-won-by-all-types-of-players/c-155542994\", \"supports\": \"Dent hit .417 (10-for-24) with seven RBIs; homer into the screen above the Green Monster earlier that October\"}, {\"url\": \"https://sabr.org/bioproj/person/bucky-dent/\", \"supports\": \"1978 WS MVP, .417, 7 RBI; traded by White Sox right before the 1977 season; second consecutive championship\"}, {\"url\": \"https://www.baseball-almanac.com/players/trades.php?p=dentbu01\", \"supports\": \"traded by White Sox to Yankees April 5, 1977\"}, {\"url\": \"https://www.mlb.com/news/bucky-dent-recalls-1977-yankees-championship-c243107532\", \"supports\": \"acquired from the White Sox on the final day of Spring Training, 1977\"}, {\"url\": \"https://sabr.org/bioproj/person/brian-doyle/\", \"supports\": \"Randolph pulled a hamstring Sept. 29, 1978, ending his season; Doyle's team-best .438 in the Series\"}, {\"url\": \"https://www.mlb.com/news/willie-randolph-a-legend-in-new-york-city-c212173538\", \"supports\": \"Randolph's season-ending injury; Doyle filled in at second base; second consecutive World Series\"}, {\"url\": \"https://sabr.org/gamesproj/game/october-2-1978-bucky-dents-home-run-spurs-yankees-to-division-title-in-al-east-tiebreaker/\", \"supports\": \"Oct. 2, 1978 homer at Fenway ‘high over the Green Monster’\"}]"
+      },
+      {
+        "field": "story[1]",
+        "problem": "None (flagged in notes). Randolph's injury and Doyle's .438 hold up. One caution: the Hall of Fame calls the injury a groin injury, while SABR and MLB.com say hamstring. The draft says only ‘injured,’ which is true either way. Don't add the type of injury later. Doyle played second in all six games and started four. Fred Stanley started Games 1 and 4 against lefty Tommy John, so ‘filling in’ is fair.",
+        "evidence": "https://sabr.org/bioproj/person/brian-doyle/ (‘On September 29 Randolph pulled a hamstring running out an eighth inning infield single… The injury ended Randolph's season’; ‘Doyle's team-best .438 Series average’). https://www.mlb.com/news/willie-randolph-a-legend-in-new-york-city-c212173538 (‘Randolph suffered a season-ending hamstring injury… with Brian Doyle filling in at second base’). https://baseballhall.org/discover/card-corner/1978-topps-willie-randolph (‘a groin injury just before the postseason started and did not play at all in October’). Retrosheet World Series fielding: Doyle at 2B in 6 games, 4 starts; Stanley at 2B in 3 games, 2 starts. The six Retrosheet box scores give Doyle 0+3+4+0+5+4 = 16 at-bats and 0+1+0+0+3+3 = 7 hits, for .4375.",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "story[0]",
+        "problem": "None (flagged in notes). Verified: 10-for-24, 7 RBIs, the Dodgers winning Games 1 and 2 (11–5 and 4–3), the Yankees winning Games 3–6 (5–1, 4–3 in 10 innings, 12–2 and 7–2), and the second straight title after 1977.",
+        "evidence": "https://www.baseball-reference.com/postseason/1978_WS.shtml (game results; Dent 6 G, 24 AB, 10 H, 7 RBI, .417). The Retrosheet box scores B10100LAN1978, B10110LAN1978, B10130NYA1978, B10140NYA1978, B10150NYA1978 and B10170LAN1978 give Dent 4 at-bats in each game, 1+1+1+1+3+3 = 10 hits and 2+0+1+0+1+3 = 7 RBIs. https://sabr.org/bioproj/person/bucky-dent/ (‘captured their second consecutive championship against the Los Angeles Dodgers’).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "hints[0]",
+        "problem": "None (flagged in notes). The trade date, April 5, 1977, is confirmed, so ‘April 1977’ is right.",
+        "evidence": "https://www.baseball-almanac.com/players/trades.php?p=dentbu01 (‘04-05-1977 Traded by Chicago White Sox to New York Yankees in exchange for Oscar Gamble, LaMarr Hoyt, Bob Polinsky and $200000’). https://www.mlb.com/news/bucky-dent-recalls-1977-yankees-championship-c243107532 (‘On the final day of Spring Training in 1977… the Yankees acquired shortstop Bucky Dent from the Chicago White Sox’). The SABR bio cites an April 6, 1977 Chicago Tribune report, and the NYT headline of April 6, 1977 is ‘Yankees Finally Acquire Dent, Trading Gamble and 2 Pitchers.’ This matches the Feb 20 draft (‘On April 5, 1977…’).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "choices",
+        "problem": "None (flagged in notes). All three wrong choices played for the 1978 Yankees, appeared in the Series, and are definitely wrong. Stanley played 70 games at shortstop in 1978 and played second in the Series. Doyle played second (and 7 games at shortstop in 1978) and hit .438, not .417. Nettles is the weakest fit for ‘shortstop,’ since he played third base (only 2 games at shortstop in 1978). But he's famous from this Series for his Game 3 defense, so he's an acceptable decoy.",
+        "evidence": "Retrosheet player pages (https://www.retrosheet.org/boxesetc/S/Pstanf101.htm, /D/Pdoylb101.htm, /N/Pnettg001.htm) give 1978 fielding of Stanley SS 70 / 2B 12; Doyle 2B 29 / SS 7 / 3B 5; Nettles 3B 159 / SS 2. Their World Series fielding was Stanley 2B 3 G, Doyle 2B 6 G, Nettles 3B 6 G. https://www.mlb.com/yankees/history/awards lists ‘Bucky Dent 1978’ as World Series MVP.",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "media",
+        "problem": "None. The media were added by this checker and verified. Video: oEmbed returns 200 from the official MLB channel, and the title is copied exactly. Its description reads ‘10/17/78: The Yankees take a 5-2 lead in the top of the 6th on Bucky Dent's RBI single to score Brian Doyle,’ which matches Retrosheet's Game 6 play-by-play (‘Dent singled to left [Doyle scored]… Yankees 5, Dodgers 2’). It shows the MVP and Doyle together in the clincher, and isn't the Fenway homer clip already used on Dec 26. Photo: in the public domain under Florida Statutes 257.35(6) (Florida Photographic Collection), which requires credit to the State Archives of Florida. The credit is included. Opened with Read: Dent, on the left, is in a plaid shirt and blazer next to a heavier man in a light suit. The file is 600×473, so no resize was needed.",
+        "evidence": "oEmbed for KVGhWaycwYw returned HTTP 200, author ‘MLB’. https://www.retrosheet.org/boxesetc/1978/B10170LAN1978.htm (Yankees 6th inning). https://commons.wikimedia.org/wiki/File:N.Y._Yankees_shortstop_Bucky_Dent_posing_with_Dr._Robert_McCabe_during_Burger_King_baseball_clinic_held_at_Miami-Dade_Community_College_North_Campus.jpg (license {{Attribution-FLGov-PhotoColl}}; source floridamemory.com/items/show/15366; date 1980-01-26). Florida Memory's companion item 15365 is titled ‘N.Y. Yankees shortstop Bucky Dent instructing kids at Burger King baseball clinic held at Miami-Dade Community College North Campus.’ I couldn't open the Florida Memory page itself (HTTP 403), so the January 1980 date in the alt text rests on Commons and that search listing.",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 32
+  }
+]

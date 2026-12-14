@@ -492,6 +492,91 @@
     "notes": "Hint 2 points to his nickname 'Babe' without writing it. It's the Stumper's big hint, so a checker should decide whether it gives away too much. 'Babe' alone is not on the accept list, since it would also fit Ruth. The SABR game story calls Dahlgren 27 and says he was the regular first baseman 'through 1941', but he was 26 (born June 15, 1912) and went to the Braves before the 1941 season, so I used neither claim. The SABR game story also says Wally Pipp was in Detroit that day, but sources disagree on whether he was at the game or only at the team hotel, so I left it out. The card image is small (271×318); I didn't enlarge it."
   },
   {
+    "date": "2027-01-18",
+    "level": "Easy",
+    "category": "Name the player",
+    "question": "The Yankees beat the Dodgers in six games to win the 1978 World Series. Which Yankee shortstop was named Series MVP after hitting .417?",
+    "answer": "Bucky Dent",
+    "accept": [
+      "bucky dent",
+      "dent",
+      "bucky",
+      "russell dent",
+      "russell earl dent"
+    ],
+    "hints": [
+      "The Yankees had acquired him from the Chicago White Sox in April 1977.",
+      "Earlier that same October, he hit one of the most famous home runs in Yankees history, over the Green Monster."
+    ],
+    "choices": [
+      "Bucky Dent",
+      "Fred Stanley",
+      "Brian Doyle",
+      "Graig Nettles"
+    ],
+    "story": [
+      "Dent went 10-for-24 with seven RBIs as the Yankees came back from losing the first two games to win four straight, for their second title in a row.",
+      "Second baseman Brian Doyle, filling in for the injured Willie Randolph, was just as hot, hitting .438. But the award went to Dent, just 15 days after his homer at Fenway."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "KVGhWaycwYw",
+        "title": "WS1978 Gm6: Dent's RBI single extends Yankees' lead"
+      },
+      {
+        "type": "image",
+        "src": "media/2027-01-18-bucky-dent.jpg",
+        "alt": "Yankees shortstop Bucky Dent (left) with Dr. Robert McCabe at a Burger King baseball clinic in Miami, January 1980",
+        "credit": "Photo: State Archives of Florida, Florida Memory, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:N.Y._Yankees_shortstop_Bucky_Dent_posing_with_Dr._Robert_McCabe_during_Burger_King_baseball_clinic_held_at_Miami-Dade_Community_College_North_Campus.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/postseason/1978_WS.shtml",
+        "supports": "Yankees beat Dodgers 4–2 after losing Games 1–2; Dent WS MVP, 10-for-24, .417, 7 RBI; Doyle 7-for-16, .438; Stanley and Nettles on the 1978 WS roster"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1978/YPS_1978.htm",
+        "supports": "WS game results Oct. 10–17; box scores sum to Dent 10-for-24, 7 RBI and Doyle 7-for-16; Randolph in no WS box score"
+      },
+      {
+        "url": "https://www.mlb.com/yankees/history/awards",
+        "supports": "Bucky Dent, 1978 World Series MVP"
+      },
+      {
+        "url": "https://www.mlb.com/news/world-series-mvps-won-by-all-types-of-players/c-155542994",
+        "supports": "Dent hit .417 (10-for-24) with seven RBIs; homer into the screen above the Green Monster earlier that October"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/bucky-dent/",
+        "supports": "1978 WS MVP, .417, 7 RBI; traded by White Sox right before the 1977 season; second consecutive championship"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/players/trades.php?p=dentbu01",
+        "supports": "traded by White Sox to Yankees April 5, 1977"
+      },
+      {
+        "url": "https://www.mlb.com/news/bucky-dent-recalls-1977-yankees-championship-c243107532",
+        "supports": "acquired from the White Sox on the final day of Spring Training, 1977"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/brian-doyle/",
+        "supports": "Randolph pulled a hamstring Sept. 29, 1978, ending his season; Doyle's team-best .438 in the Series"
+      },
+      {
+        "url": "https://www.mlb.com/news/willie-randolph-a-legend-in-new-york-city-c212173538",
+        "supports": "Randolph's season-ending injury; Doyle filled in at second base; second consecutive World Series"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/october-2-1978-bucky-dents-home-run-spurs-yankees-to-division-title-in-al-east-tiebreaker/",
+        "supports": "Oct. 2, 1978 homer at Fenway ‘high over the Green Monster’"
+      }
+    ],
+    "notes": "Replaced the old \"60\" day (Jan 3 gave it away). Independent fact-check: fix applied (story[1] wording: the month began with a loss to Cleveland on Oct. 1, so the award came 15 days after the Fenway homer). Injury type differs by source (groin vs hamstring): keep it as \"injured\"."
+  },
+  {
     "date": "2027-01-19",
     "level": "Easy",
     "category": "Name the player",
