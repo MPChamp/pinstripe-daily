@@ -1,0 +1,110 @@
+[
+  {
+    "date": "2027-01-11",
+    "verdict": "pass",
+    "issues": [],
+    "checked_claims": 22
+  },
+  {
+    "date": "2027-01-12",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "question",
+        "problem": "The phrase 'first player ever elected to the Hall of Fame unanimously by the Baseball Writers’ Association of America' handles Lee Smith (elected 16–0 by the Today’s Game Era Committee, not the BBWAA), but not Lou Gehrig. In December 1939 the BBWAA itself elected Gehrig in a special election, and the Hall of Fame’s own site calls that vote unanimous. A fan who remembers that Gehrig was elected unanimously in 1939 can fairly say the question is wrong. Rivera was the first unanimous pick in the writers’ regular elections, and that is the airtight claim.",
+        "evidence": "https://baseballhall.org/discover/lou-gehrigs-legacy-celebrated-every-day-at-hall-of-fame: 'On Dec. 7, 1939, the Baseball Writers' Association of America voted unanimously to suspend the waiting period and elected Gehrig to the Baseball Hall of Fame immediately.' https://baseballhall.org/discover-more/stories/baseball-history/iron-horse-steel-will says the same (the BBWAA 'unanimously waived the waiting period and inducted Gehrig right away'). https://bbwaa.com/19-hof/ calls the Gehrig and Clemente cases 'separate elections conducted by the BBWAA.' The MLB.com piece on Gehrig’s special election (https://www.mlb.com/news/lou-gehrig-hall-of-fame-special-election, Harrigan, June 1, 2024) says the tally was never released, so you can’t prove it was or wasn’t unanimous. Clemente’s 1973 special election was not unanimous. Lee Smith was elected by a committee, not the BBWAA. So 'regular elections' rules out both special elections and every committee vote.",
+        "suggested_fix": "In January 2019, a Yankee was named on all 425 ballots cast by the Baseball Writers’ Association of America, becoming the first unanimous pick in the writers’ regular Hall of Fame elections. Who was he?"
+      },
+      {
+        "field": "story[0]",
+        "problem": "'In 83 years of voting by the writers, nobody had been unanimous before' runs into the same Gehrig problem: his 1939 special election was BBWAA voting, and the Hall calls it unanimous.",
+        "evidence": "Same Hall of Fame pages as above. https://bbwaa.com/19-hof/ words it as 'For the first time in the 83 years of Baseball Writers' Association of America balloting' a player was elected unanimously, and the 83-year span still holds when the claim is limited to the regular elections.",
+        "suggested_fix": "In 83 years of the writers’ regular elections, nobody had been unanimous before. Ken Griffey Jr. had come closest, with 437 of 440 ballots in 2016. Rivera got in on his first try, along with Mike Mussina, Roy Halladay and Edgar Martinez."
+      }
+    ],
+    "checked_claims": 24
+  },
+  {
+    "date": "2027-01-13",
+    "verdict": "pass",
+    "issues": [],
+    "checked_claims": 17
+  },
+  {
+    "date": "2027-01-14",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "story[1]",
+        "problem": "Two problems. (1) The paragraph is labeled 'How they met:', but the photo wasn't their meeting. DiMaggio later had the press agent behind the photo shoot set up a date, so a fan who knows the blind-date story will balk. (2) In 'a publicity photo of Monroe posing with him', the word 'him' could be read as DiMaggio. The quote itself is fine: PBS and MLB.com both attribute it to DiMaggio, as Zernial told it.",
+        "evidence": "https://www.pbs.org/wgbh/americanexperience/features/dimaggio-meeting-marilyn-and-wedding/: 'Marilyn had done a few publicity photos with Gus Zernial'; Zernial reported that DiMaggio teased him, asking, 'How come I never get to pose with beautiful girls like that?'; then 'DiMaggio contacted Marsh and the two stars were set up on a date.'",
+        "suggested_fix": "How it started: according to outfielder Gus Zernial, DiMaggio saw a publicity photo of Monroe posing with Zernial and asked him, “How come I never get to pose with beautiful girls like that?”"
+      }
+    ],
+    "checked_claims": 21
+  },
+  {
+    "date": "2027-01-15",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "story[1]",
+        "problem": "Optional wording fix. 'That’s Rizzuto doing the play-by-play…' reads as if the media were the song, but the reveal shows a Kubrick photo. All the facts check out: he recorded in 1976 at the Hit Factory, publicly said he hadn’t known what the song was about, and ESPN and MLB.com both quote Meat Loaf with the same words.",
+        "evidence": "http://www.espn.com/espn/page2/story?page=pearlman%2F070816: 'Rizzuto arrived at Manhattan's The Hit Factory one day in 1976'; 'Publicly, Rizzuto maintained he had no idea'; '“Phil was no dummy -- he knew exactly what was going on, and he told me such,” Meat Loaf said.' MLB.com (https://www.mlb.com/news/phil-rizzuto-part-in-paradise-by-the-dashboard-light) carries the same quote, credited to Meat Loaf’s 2007 ESPN interview.",
+        "suggested_fix": "Rizzuto is the play-by-play voice in Meat Loaf’s rock hit “Paradise by the Dashboard Light.” He recorded his part in 1976 and later claimed he hadn’t understood what the song was really about. Meat Loaf’s verdict: “Phil was no dummy.”"
+      }
+    ],
+    "checked_claims": 20
+  },
+  {
+    "date": "2027-01-16",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "accept",
+        "problem": "For your information only; no change needed. The app accepts any guess that contains an accept-list entry as a whole word, so 'athletics' and 'kansas city' also accept 'Oakland Athletics', 'Philadelphia Athletics', 'Kansas City Royals' and 'Kansas City Blues'. 'Oakland A’s' is rejected, because 'as' is under 3 letters. No wrong multiple-choice option matches. Dropping 'kansas city' would reject the most natural correct answer, so leave the list as it is.",
+        "evidence": "Ran the site/app.js matching logic (the same norm/lev/match as tools/build.mjs) on those guesses. All four named above come back ACCEPTED, and 'Washington Senators', 'Detroit Tigers' and 'Baltimore Orioles' come back rejected.",
+        "suggested_fix": "No change. Optionally drop 'athletics' and 'the athletics' to stop accepting the Philadelphia and Oakland forms, but bare 'Athletics' would then be rejected too."
+      }
+    ],
+    "checked_claims": 22
+  },
+  {
+    "date": "2027-01-17",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "media[0].credit",
+        "problem": "The publisher in the credit is anachronistic. Gum, Inc. of Philadelphia issued the 1940 Play Ball set. The company wasn’t renamed Bowman until 1948. Commons lists 'Bowman Gum' as the author, but that is the successor company’s name. The card itself is right: 1940 Play Ball #3, Dahlgren in a Yankees cap, with the '1939 Pennant' banner that the set’s Yankees cards carry. It is PD-US-not-renewed.",
+        "evidence": "https://www.psacard.com/cardfacts/baseball-cards/1940-play-ball/141 and https://www.cardboardconnection.com/1940-play-ball-baseball-cards: the 1940 Play Ball set was issued by Philadelphia’s Gum, Inc. SABR’s Baseball Cards Research Committee (https://sabrbaseballcards.blog/category/brands/bowman-and-gum-inc/) treats Gum, Inc. as the company that later became Bowman, renamed in 1948.",
+        "suggested_fix": "Card: 1940 Play Ball, Gum, Inc., public domain, via Wikimedia Commons"
+      }
+    ],
+    "checked_claims": 19
+  },
+  {
+    "date": "2027-01-18",
+    "verdict": "replace",
+    "issues": [
+      {
+        "field": "question",
+        "problem": "This overlaps with another day; every fact here checks out. The Jan 3 question (content/drafts/2027-01-a.json, Tom Zachary) reads 'On September 30, 1927, at Yankee Stadium, Babe Ruth hit his record 60th home run of the season…', so it prints this day’s answer 15 days earlier. Jan 3’s story also tells the same game: tied 2–2 in the 8th, Koenig on third after a triple, the 4–2 win, the old record of 59 from 1921. Story paragraph 1 here retells it almost word for word. That breaks the season map’s spirit of a new angle at least four weeks apart.",
+        "evidence": "content/drafts/2027-01-a.json, 2027-01-03: question and story as quoted. content/topics.md: 'Each repeat needs a new angle, at least four weeks after the last time.' The facts on this day are confirmed: https://baseballhall.org/discover/short-stops/babe-ruths-60th-home-run-ball (60 was more than any other AL team; penultimate game Sept. 30; 2–2 in the 8th off Zachary; 4–2; 17 in September; 59 in 1921; Gehrig 47; WS sweep of the Pirates) and https://sabr.org/gamesproj/game/september-30-1927-babe-ruth-hits-record-60th-home-run/ (Koenig triple, 17th of September, 4–2). Retrosheet’s 1927 Yankees log has Sept. 30 as a 4–2 win over Washington and the season ending Oct. 1.",
+        "suggested_fix": "Preferred: in topics.md, move the '60' topic to a later Easy slot at least four weeks after Jan 3, then draft a different Easy Monday question for Jan 18 whose answer isn’t in topics.md. March already has Ruth’s 3 and 659 and Mantle’s 54, and June is full of home-run topics, so choose the new slot with that in mind. If it has to stay on Jan 18, delete story[0] and keep story[1] as the whole story: “He had broken his own record of 59, set in 1921. Lou Gehrig hit 47 that year, and the Yankees swept the Pirates in the World Series.”"
+      }
+    ],
+    "checked_claims": 18
+  },
+  {
+    "date": "2027-01-19",
+    "verdict": "pass",
+    "issues": [],
+    "checked_claims": 18
+  },
+  {
+    "date": "2027-01-20",
+    "verdict": "pass",
+    "issues": [],
+    "checked_claims": 19
+  }
+]

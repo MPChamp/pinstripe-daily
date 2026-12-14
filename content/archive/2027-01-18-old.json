@@ -1,0 +1,71 @@
+[
+  {
+    "date": "2027-01-18",
+    "level": "Easy",
+    "category": "Name the number",
+    "question": "In 1927, Babe Ruth set a new single-season home run record. How many home runs did he hit that year?",
+    "answer": "60",
+    "accept": [
+      "60",
+      "sixty",
+      "60 home runs",
+      "sixty home runs",
+      "60 homers",
+      "sixty homers"
+    ],
+    "hints": [
+      "His total was more than any other American League team hit that season.",
+      "Roger Maris broke the record in 1961 by hitting one more."
+    ],
+    "choices": [
+      "60",
+      "59",
+      "54",
+      "47"
+    ],
+    "story": [
+      "No. 60 came on September 30, 1927, in the season’s next-to-last game. With the score tied 2–2 in the 8th, Ruth hit a two-run homer off Washington’s Tom Zachary, and the Yankees won 4–2. It was his 17th homer of September.",
+      "He had broken his own record of 59, set in 1921. Lou Gehrig hit 47 that year, and the Yankees swept the Pirates in the World Series."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-01-18-ruth-gehrig.jpg",
+        "alt": "Babe Ruth and Lou Gehrig in Yankees uniforms at West Point in 1927",
+        "credit": "Photo: U.S. Military Academy, public domain (U.S. National Archives), via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth_%26_Lou_Gehrig_at_West_Point_1927.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://baseballhall.org/discover/short-stops/babe-ruths-60th-home-run-ball",
+        "supports": "60 HR in 1927, more than any other AL team; 60th on Sept. 30 in the season's penultimate game, off Tom Zachary of Washington, 8th inning, 2–2 tie, two-run shot, 4–2 win; broke his record of 59 from 1921; Gehrig hit 47; 17 HR in September; sweep of the Pirates"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/september-30-1927-babe-ruth-hits-record-60th-home-run/",
+        "supports": "60th HR off Zachary in the 8th with Koenig on third, giving a 4–2 lead; 17th HR of September; previous records 54 (1920) and 59 (1921)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/leagues/AL/1927.shtml",
+        "supports": "1927 AL team HR: Yankees 158; next highest Philadelphia 56; others 26–55"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/r/ruthba01.shtml",
+        "supports": "Ruth HR: 54 (1920), 59 (1921), 60 (1927), 54 (1928)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/g/gehrilo01.shtml",
+        "supports": "Gehrig 47 HR in 1927"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1927-schedule-scores.shtml",
+        "supports": "Sept. 30 was game 154, a 4–2 win over Washington; the season ended Oct. 1, so it was the next-to-last game; WS swept 4–0 vs. Pittsburgh"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/m/marisro01.shtml",
+        "supports": "Maris hit 61 HR in 1961"
+      }
+    ],
+    "notes": "Wrong choices: 59 (Ruth in 1921), 54 (Ruth in 1920 and 1928) and 47 (Gehrig in 1927). I left out Ruth's clubhouse 'Sixty! Count 'em' line: the Hall of Fame says he 'reportedly' said it, and it's profane in the original. I also left out Zachary's later claim that the ball was foul, which is lore. The photo is a 1927 U.S. Army photo (PD-USGov), already 1200 px wide."
+  }
+]

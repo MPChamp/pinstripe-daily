@@ -73,7 +73,7 @@ This file is the master list of topics: one answer per day, December 25, 2026 to
 | 2027-01-15 | Fri | Medium | Phil Rizzuto | 1950 MVP shortstop and the "Holy cow!" broadcaster |
 | 2027-01-16 | Sat | Hard | Kansas City Athletics | Team the Yankees got Roger Maris from (Dec 1959 trade) |
 | 2027-01-17 | Sun | Stumper | Babe Dahlgren | Replaced Gehrig at first base when his streak ended, May 2, 1939 |
-| 2027-01-18 | Mon | Easy | 60 | Ruth's home run total in 1927 |
+| 2027-01-18 | Mon | Easy | Bucky Dent | 1978 World Series MVP (replaces "60", which Jan 3's question gave away) |
 | 2027-01-19 | Tue | Easy | Don Mattingly | "Donnie Baseball" |
 | 2027-01-20 | Wed | Medium | Casey Stengel | Manager of 5 straight titles, 1949–53 |
 | 2027-01-21 | Thu | Medium | Elston Howard | First Black player on the Yankees (1955); 1963 AL MVP |

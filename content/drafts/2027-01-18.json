@@ -1,0 +1,25 @@
+[
+  {
+    "date": "2027-01-18",
+    "level": "Easy",
+    "category": "Name the player",
+    "question": "The Yankees beat the Dodgers in six games to win the 1978 World Series. Which Yankee shortstop was named Series MVP after hitting .417?",
+    "answer": "Bucky Dent",
+    "accept": ["bucky dent", "dent", "bucky", "russell dent", "russell earl dent"],
+    "hints": [
+      "The Yankees had acquired him from the Chicago White Sox in April 1977.",
+      "Earlier that same October, he hit one of the most famous home runs in Yankees history, over the Green Monster."
+    ],
+    "choices": ["Bucky Dent", "Fred Stanley", "Brian Doyle", "Graig Nettles"],
+    "story": [
+      "Dent went 10-for-24 with seven RBIs as the Yankees came back from losing the first two games to win four straight, for their second title in a row.",
+      "Second baseman Brian Doyle, filling in for the injured Willie Randolph, was just as hot, hitting .438. But the award went to Dent, capping the month that began with his homer at Fenway."
+    ],
+    "media": [],
+    "sources": [
+      {"url": "https://sabr.org/bioproj/person/bucky-dent/", "supports": "1978 WS MVP; acquired from White Sox April 1977"},
+      {"url": "https://www.baseball-reference.com/postseason/1978_WS.shtml", "supports": "Dent 10-for-24, .417, 7 RBI; Yankees won in 6 after losing Games 1–2; Doyle .438"}
+    ],
+    "notes": "Replacement for the old Jan 18 (answer 60), which Jan 3 gave away. Drafted by Claude from memory plus one search. Verify everything: Doyle's .438 and Randolph's injury, the 'losing the first two games' and 'four straight' details, the April 1977 trade, and that Stanley, Doyle and Nettles are fair wrong choices."
+  }
+]

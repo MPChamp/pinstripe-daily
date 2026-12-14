@@ -74,7 +74,7 @@
     "date": "2027-01-12",
     "level": "Easy",
     "category": "Name the player",
-    "question": "In January 2019, a Yankee became the first player ever elected to the Hall of Fame unanimously by the Baseball Writers’ Association of America, named on all 425 ballots. Who was he?",
+    "question": "In January 2019, a Yankee was named on all 425 ballots cast by the Baseball Writers’ Association of America, becoming the first unanimous pick in the writers’ regular Hall of Fame elections. Who was he?",
     "answer": "Mariano Rivera",
     "accept": [
       "mariano rivera",
@@ -96,7 +96,7 @@
       "Andy Pettitte"
     ],
     "story": [
-      "In 83 years of voting by the writers, nobody had been unanimous before. Ken Griffey Jr. had come closest, with 437 of 440 ballots in 2016. Rivera got in on his first try, along with Mike Mussina, Roy Halladay and Edgar Martinez.",
+      "In 83 years of the writers’ regular elections, nobody had been unanimous before. Ken Griffey Jr. had come closest, with 437 of 440 ballots in 2016. Rivera got in on his first try, along with Mike Mussina, Roy Halladay and Edgar Martinez.",
       "One more Mo distinction: he was the last big-leaguer to wear No. 42 as his own number. When MLB retired Jackie Robinson’s 42 in 1997, players already wearing it could keep it, and Rivera wore it until he retired after the 2013 season."
     ],
     "media": [
@@ -231,7 +231,7 @@
     ],
     "story": [
       "Reporters and fans mobbed City Hall. The marriage lasted only 274 days, but the two stayed close. When Monroe died in 1962, DiMaggio took charge of her funeral and had roses sent to her crypt every week.",
-      "How they met: according to outfielder Gus Zernial, DiMaggio saw a publicity photo of Monroe posing with him and asked, “How come I never get to pose with beautiful girls like that?”"
+      "How it started: according to outfielder Gus Zernial, DiMaggio saw a publicity photo of Monroe posing with Zernial and asked him, “How come I never get to pose with beautiful girls like that?”"
     ],
     "media": [
       {
@@ -299,7 +299,7 @@
     ],
     "story": [
       "Rizzuto also scored 125 runs in 1950, and the Yankees won the World Series. He spent his whole playing career with the Yankees and was elected to the Hall of Fame in 1994.",
-      "That’s Rizzuto doing the play-by-play in Meat Loaf’s rock hit “Paradise by the Dashboard Light.” He recorded his part in 1976 and later claimed he hadn’t understood what the song was really about. Meat Loaf’s verdict: “Phil was no dummy.”"
+      "Rizzuto is the play-by-play voice in Meat Loaf’s rock hit “Paradise by the Dashboard Light.” He recorded his part in 1976 and later claimed he hadn’t understood what the song was really about. Meat Loaf’s verdict: “Phil was no dummy.”"
     ],
     "media": [
       {
@@ -455,7 +455,7 @@
         "type": "image",
         "src": "media/2027-01-17-dahlgren.jpg",
         "alt": "Babe Dahlgren in a Yankees cap on his 1940 Play Ball baseball card",
-        "credit": "Card: Play Ball, published by Bowman Gum (1940), public domain, via Wikimedia Commons",
+        "credit": "Card: 1940 Play Ball, Gum, Inc., public domain, via Wikimedia Commons",
         "page": "https://commons.wikimedia.org/wiki/File:Babe_Dahlgren_1940.jpg"
       }
     ],
@@ -490,75 +490,6 @@
       }
     ],
     "notes": "Hint 2 points to his nickname 'Babe' without writing it. It's the Stumper's big hint, so a checker should decide whether it gives away too much. 'Babe' alone is not on the accept list, since it would also fit Ruth. The SABR game story calls Dahlgren 27 and says he was the regular first baseman 'through 1941', but he was 26 (born June 15, 1912) and went to the Braves before the 1941 season, so I used neither claim. The SABR game story also says Wally Pipp was in Detroit that day, but sources disagree on whether he was at the game or only at the team hotel, so I left it out. The card image is small (271×318); I didn't enlarge it."
-  },
-  {
-    "date": "2027-01-18",
-    "level": "Easy",
-    "category": "Name the number",
-    "question": "In 1927, Babe Ruth set a new single-season home run record. How many home runs did he hit that year?",
-    "answer": "60",
-    "accept": [
-      "60",
-      "sixty",
-      "60 home runs",
-      "sixty home runs",
-      "60 homers",
-      "sixty homers"
-    ],
-    "hints": [
-      "His total was more than any other American League team hit that season.",
-      "Roger Maris broke the record in 1961 by hitting one more."
-    ],
-    "choices": [
-      "60",
-      "59",
-      "54",
-      "47"
-    ],
-    "story": [
-      "No. 60 came on September 30, 1927, in the season’s next-to-last game. With the score tied 2–2 in the 8th, Ruth hit a two-run homer off Washington’s Tom Zachary, and the Yankees won 4–2. It was his 17th homer of September.",
-      "He had broken his own record of 59, set in 1921. Lou Gehrig hit 47 that year, and the Yankees swept the Pirates in the World Series."
-    ],
-    "media": [
-      {
-        "type": "image",
-        "src": "media/2027-01-18-ruth-gehrig.jpg",
-        "alt": "Babe Ruth and Lou Gehrig in Yankees uniforms at West Point in 1927",
-        "credit": "Photo: U.S. Military Academy, public domain (U.S. National Archives), via Wikimedia Commons",
-        "page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth_%26_Lou_Gehrig_at_West_Point_1927.jpg"
-      }
-    ],
-    "sources": [
-      {
-        "url": "https://baseballhall.org/discover/short-stops/babe-ruths-60th-home-run-ball",
-        "supports": "60 HR in 1927, more than any other AL team; 60th on Sept. 30 in the season's penultimate game, off Tom Zachary of Washington, 8th inning, 2–2 tie, two-run shot, 4–2 win; broke his record of 59 from 1921; Gehrig hit 47; 17 HR in September; sweep of the Pirates"
-      },
-      {
-        "url": "https://sabr.org/gamesproj/game/september-30-1927-babe-ruth-hits-record-60th-home-run/",
-        "supports": "60th HR off Zachary in the 8th with Koenig on third, giving a 4–2 lead; 17th HR of September; previous records 54 (1920) and 59 (1921)"
-      },
-      {
-        "url": "https://www.baseball-reference.com/leagues/AL/1927.shtml",
-        "supports": "1927 AL team HR: Yankees 158; next highest Philadelphia 56; others 26–55"
-      },
-      {
-        "url": "https://www.baseball-reference.com/players/r/ruthba01.shtml",
-        "supports": "Ruth HR: 54 (1920), 59 (1921), 60 (1927), 54 (1928)"
-      },
-      {
-        "url": "https://www.baseball-reference.com/players/g/gehrilo01.shtml",
-        "supports": "Gehrig 47 HR in 1927"
-      },
-      {
-        "url": "https://www.baseball-reference.com/teams/NYY/1927-schedule-scores.shtml",
-        "supports": "Sept. 30 was game 154, a 4–2 win over Washington; the season ended Oct. 1, so it was the next-to-last game; WS swept 4–0 vs. Pittsburgh"
-      },
-      {
-        "url": "https://www.baseball-reference.com/players/m/marisro01.shtml",
-        "supports": "Maris hit 61 HR in 1961"
-      }
-    ],
-    "notes": "Wrong choices: 59 (Ruth in 1921), 54 (Ruth in 1920 and 1928) and 47 (Gehrig in 1927). I left out Ruth's clubhouse 'Sixty! Count 'em' line: the Hall of Fame says he 'reportedly' said it, and it's profane in the original. I also left out Zachary's later claim that the ball was foul, which is lore. The photo is a 1927 U.S. Army photo (PD-USGov), already 1200 px wide."
   },
   {
     "date": "2027-01-19",
