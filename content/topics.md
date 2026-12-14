@@ -100,7 +100,7 @@ This file is the master list of topics: one answer per day, December 25, 2026 to
 | 2027-02-04 | Thu | Medium | Giancarlo Stanton | Acquired from Miami, Dec 2017, after his 59-homer MVP season |
 | 2027-02-05 | Fri | Medium | Fort Lauderdale | Spring training home before Tampa (verify the years) |
 | 2027-02-06 | Sat | Hard | Legends Field | Original name of Steinbrenner Field (1996) |
-| 2027-02-07 | Sun | Stumper | Waite Hoyt | Future Hall of Fame pitcher also bought from the Red Sox (Dec 1920) |
+| 2027-02-07 | Sun | Stumper | Waite Hoyt | Future Hall of Famer from the Red Sox, in an 8-player trade (Dec 15, 1920; a trade, not a purchase) |
 | 2027-02-08 | Mon | Easy | Roger Clemens | Acquired from Toronto, Feb 1999, for David Wells |
 | 2027-02-09 | Tue | Easy | CC Sabathia | Signed Dec 2008; 2009 ALCS MVP |
 | 2027-02-10 | Wed | Medium | Tony Kubek | 1957 AL Rookie of the Year |

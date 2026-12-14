@@ -55,7 +55,9 @@ A daily Yankees trivia game for Dad, built as a website he adds to his iPhone an
 - [ ] An idea for the Dec 31, 2027 finale question.
 - [ ] Name: keep "Pinstripe Daily" or personalize it.
 
-## Testing tricks
-- Add `?preview` to the web address to unlock every day.
-- Add `?date=2027-01-05` to pretend it's that day.
-- Both keep their scores separate from Dad's real ones.
+## Checking the questions before Christmas
+- **Review page:** https://mpchamp.github.io/pinstripe-daily/?review lists every approved question with its answer, hints, choices, story and video, a month at a time.
+- **Play any day:** https://mpchamp.github.io/pinstripe-daily/?preview unlocks every day. Each review card also has a "Play this day" link.
+- **Pretend it's a certain day:** add `?date=2027-01-05` to see the game exactly as Dad would that day.
+- **Test answers stay separate:** answers in preview and date modes never touch Dad's real scores, and a button clears them.
+- **The normal address** shows one day at a time, plus a calendar of earlier days he can make up.

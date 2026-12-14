@@ -35,6 +35,8 @@ const played = date => !!(S.days[date] && S.days[date].done);
 
 const open = DAYS.filter(d => d.date <= today);
 let sel = BY[today] ? today : open.length ? open[open.length - 1].date : null;
+const want = qs.get("day"); // test links from the review page jump straight to a day
+if (TEST && want && BY[want] && want <= today) sel = want;
 let fb = "", refocus = false;
 
 // ---------- answer matching: forgiving on spelling, strict on substance ----------
@@ -182,6 +184,42 @@ function cal() {
     const title = new Date(y, m, 1).toLocaleDateString("en-US", { month: "long", year: "numeric" });
     return `<div class="month"><h3>${title}</h3><div class="grid">${cells}</div></div>`;
   }).join("");
+  box.insertAdjacentHTML("afterbegin", `<p class="best">Missed a day? Tap any earlier day on the calendar to play it. Days you haven’t played yet are marked with a dot.</p>`);
+}
+
+// ---------- review page (?review): every question with its answer, a month at a time ----------
+function review() {
+  document.title = "Pinstripe Daily: review";
+  document.querySelector(".season").hidden = true;
+  document.querySelector(".foot").hidden = true;
+  $(".lede").textContent = "Review page: every question with its answer showing. The game itself still unlocks one day at a time; this page isn’t linked from it.";
+  const months = [...new Set(DAYS.map(d => d.date.slice(0, 7)))];
+  const nameOf = ym => toDate(ym + "-01").toLocaleDateString("en-US", { month: "long", year: "numeric" });
+  let cur = months.includes(qs.get("month")) ? qs.get("month") : months[0];
+  const draw = () => {
+    const list = DAYS.filter(d => d.date.startsWith(cur));
+    $("main").innerHTML = `<nav class="chips" aria-label="Month">${months.map(m => `<button type="button" class="chip" data-month="${m}"${m === cur ? ' aria-current="true"' : ""}>${esc(nameOf(m))}</button>`).join("")}</nav>`
+      + `<p class="rvcount">${list.length} questions in ${esc(nameOf(cur))}. ${DAYS.length} approved in all.</p>`
+      + list.map(p => `<article class="card rv" id="d-${p.date}">
+<div class="meta"><div><h2 class="date">${esc(longDate(p.date))}</h2><div class="tag">${esc(p.level)}</div></div><div class="cat">${esc(p.category)}</div></div>
+${p.intro ? `<p class="intro">${esc(p.intro)}</p>` : ""}<p class="q">${esc(p.question)}</p>
+<dl class="rvl">
+<dt>Answer</dt><dd><strong>${esc(p.answer)}</strong><span>Also accepts: ${p.accept.map(esc).join(", ")}</span></dd>
+<dt>Hint 1</dt><dd>${esc(p.hints[0])}</dd>
+<dt>Hint 2</dt><dd>${esc(p.hints[1])}</dd>
+<dt>Choices</dt><dd>${order(p.date).map(k => k === 0 ? `<strong>${esc(p.choices[k])} (correct)</strong>` : esc(p.choices[k])).join(" · ")}</dd>
+</dl>
+<div class="media">${media(p.media)}</div>
+<div class="story">${(p.story || []).map(s => `<p>${esc(s)}</p>`).join("")}</div>
+<a class="ghost" href="?preview&amp;day=${p.date}">Play this day</a>
+</article>`).join("");
+  };
+  document.addEventListener("click", e => {
+    const b = e.target.closest(".chip");
+    if (!b) return;
+    cur = b.dataset.month; draw(); window.scrollTo(0, 0);
+  });
+  draw();
 }
 
 function render() { card(); stats(); cal(); }
@@ -237,6 +275,10 @@ document.addEventListener("visibilitychange", () => {
   if (!document.hidden && !TEST && ymd(new Date()) !== today) location.reload();
 });
 
-if (TEST) $("#mode").textContent = `Test mode: pretending today is ${longDate(today)}. Scores in test mode are kept apart from the real ones.`;
+if (qs.has("review")) { review(); return; }
+if (TEST) {
+  $("#mode").innerHTML = `Test mode: every day up to ${esc(longDate(today))} is unlocked. Test answers are kept apart from the real ones. <button type="button" class="ghost" id="wipe">Clear my test answers</button>`;
+  $("#wipe").addEventListener("click", () => { S = { v: 1, days: {} }; save(); fb = ""; render(); });
+}
 render();
 })();
