@@ -34,6 +34,8 @@ This file is the master list of topics: one answer per day, December 25, 2026 to
 | Nov | Hardware: MVPs, Cy Youngs, Rookies of the Year, Gold Gloves |
 | Dec 2027 | Dynasties, and a season finale on Dec 31 |
 
+**Don't give away other days.** January's hints mention Howard's 32, Pettitte's 46, Bernie's 51 and Guidry's 49, so March avoids those numbers. Before drafting, check that no earlier question, hint or story prints a later day's answer.
+
 **Repeats.** Big names will be the answer more than once over the year: Reggie, Mantle, Ruth, Jeter, Judge and others. Each repeat needs a new angle, at least four weeks after the last time. They can show up as wrong choices or in stories any time.
 
 **Personal days still to collect from the family:** Dad's birthday, games he went to and family memories. The Dec 31, 2027 finale is a family question.
@@ -143,16 +145,16 @@ Number answers repeat across the year (for example "5"); that's fine as long as 
 | 2027-03-15 | Mon | Easy | 44 | Reggie's number, retired in 1993 |
 | 2027-03-16 | Tue | Easy | 7 | Mantle's number |
 | 2027-03-17 | Wed | Medium | 9 | Maris's number |
-| 2027-03-18 | Thu | Medium | 51 | Bernie Williams's number |
-| 2027-03-19 | Fri | Medium | 49 | Guidry's number |
-| 2027-03-20 | Sat | Hard | 32 | Elston Howard's number |
+| 2027-03-18 | Thu | Medium | 41 | Yankees AL pennants (verify the count through 2026) |
+| 2027-03-19 | Fri | Medium | 7 | World Series titles Joe McCarthy won as Yankees manager (verify) |
+| 2027-03-20 | Sat | Hard | 518 | Matsui's consecutive games to start his Yankees career (verify) |
 | 2027-03-21 | Sun | Stumper | 37 | Casey Stengel's number |
 | 2027-03-22 | Mon | Easy | 99 | Judge's number |
 | 2027-03-23 | Tue | Easy | 5 | DiMaggio's number |
 | 2027-03-24 | Wed | Medium | 20 | Posada's number |
 | 2027-03-25 | Thu | Medium | 15 | Munson's number |
 | 2027-03-26 | Fri | Medium | 16 | Whitey Ford's number |
-| 2027-03-27 | Sat | Hard | 46 | Pettitte's number |
+| 2027-03-27 | Sat | Hard | 3,465 | Jeter's career hits |
 | 2027-03-28 | Sun | Stumper | 110 | Wins by the 1927 Yankees (verify) |
 | 2027-03-29 | Mon | Easy | 1998 | The year they won 114 regular-season games |
 | 2027-03-30 | Tue | Easy | 62 | Judge's 2022 home runs, an AL record |

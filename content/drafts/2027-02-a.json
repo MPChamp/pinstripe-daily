@@ -78,6 +78,10 @@
         "supports": "MVP 2003, 2005, 2007; Gold Gloves at SS 2002–03; uniform No. 3 with Texas 2001–03, No. 13 with the Yankees; 2004 played 3B"
       },
       {
+        "url": "https://www.mlb.com/yankees/history/retired-numbers",
+        "supports": "Babe Ruth's No. 3 retired by the Yankees in 1948"
+      },
+      {
         "url": "https://www.retrosheet.org/boxesetc/2004/B03300TBA2004.htm",
         "supports": "media check: A-Rod's first regular-season game as a Yankee, March 30, 2004 at the Tokyo Dome, playing third, one hit (a double)"
       }
@@ -273,5 +277,297 @@
       }
     ],
     "notes": "Wrong choices are the other 2017 Marlins regulars traded that winter (Ozuna to St. Louis, Yelich to Milwaukee, Gordon to Seattle). 'mike stanton' is accepted because it was this player's name through 2011; note that a different Mike Stanton pitched in relief for the Yankees (1997–2002, 2005), but he can't fit a 2017 trade. Avoided the 'only reigning MVPs ever traded' count because sources word it differently."
+  },
+  {
+    "date": "2027-02-05",
+    "level": "Medium",
+    "category": "Name the city",
+    "question": "From 1962 through 1995, the Yankees held spring training in which Florida city, before moving their camp to Tampa in 1996?",
+    "answer": "Fort Lauderdale",
+    "accept": [
+      "fort lauderdale",
+      "ft lauderdale",
+      "lauderdale"
+    ],
+    "hints": [
+      "For most of the four decades before that, they had trained on the other coast, in St. Petersburg.",
+      "The 1960 spring-break movie “Where the Boys Are” was set there."
+    ],
+    "choices": [
+      "Fort Lauderdale",
+      "St. Petersburg",
+      "Pompano Beach",
+      "West Palm Beach"
+    ],
+    "story": [
+      "The 1961 champions were the first Yankees to train at the new Fort Lauderdale Stadium. In the photo from that spring, manager Ralph Houk, Mickey Mantle and Roger Maris meet Florida Gov. Farris Bryant.",
+      "After the Yankees left for Tampa, the Baltimore Orioles moved in and trained at the same ballpark from 1996 through 2009."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-02-05-fort-lauderdale-1962.jpg",
+        "alt": "Yankees manager Ralph Houk, Mickey Mantle, Florida Gov. Farris Bryant, Roger Maris and Florida Development Commission chairman Wendell Jarrard at spring training in Fort Lauderdale, 1962",
+        "credit": "Photo: State Archives of Florida, Florida Memory, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Governor_Bryant_with_members_from_the_New_York_Yankees_during_spring_training_-_Fort_Lauderdale,_Florida.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://floridagrapefruitleague.com/teams/new-york-yankees/",
+        "supports": "Florida Grapefruit League's Yankees history: St. Petersburg 1925–42, 1946–50, 1952–61; Ft. Lauderdale (Fort Lauderdale Stadium) 1962–95; Tampa 1996–present"
+      },
+      {
+        "url": "https://www.springtrainingonline.com/teams/ny-yankees.htm",
+        "supports": "Yankees spring sites: St. Petersburg 1924–42, 1946–50, 1952–61; Phoenix 1951; Fort Lauderdale 1962–1995; Tampa 1996–present; Fort Lauderdale Stadium later the Orioles' spring home"
+      },
+      {
+        "url": "https://www.springtrainingonline.com/200907231413/news/orioles-make-it-official.htm",
+        "supports": "Orioles trained in Fort Lauderdale from 1996 through 2009 before moving to Sarasota"
+      },
+      {
+        "url": "https://www.ballparksofbaseball.com/ballparks/ed-smith-stadium/",
+        "supports": "Orioles shifted from Fort Lauderdale to Sarasota in spring 2010"
+      },
+      {
+        "url": "https://www.tcm.com/watchtcm/titles/493",
+        "supports": "Where the Boys Are (1960): college students' spring break in Fort Lauderdale"
+      },
+      {
+        "url": "https://www.visitlauderdale.com/blog/stories/post/iconic-1960-spring-break-film-where-the-boys-are-comes-to-life-with-photo-exhibition-at-galleria/",
+        "supports": "the 1960 film was shot in and around Fort Lauderdale and immortalized its spring break"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Governor_Bryant_with_members_from_the_New_York_Yankees_during_spring_training_-_Fort_Lauderdale,_Florida.jpg",
+        "supports": "State Archives of Florida photo (floridamemory.com item 80450), 1962, spring training in Fort Lauderdale: Houk, Mantle, Gov. Bryant, Maris, Wendell Jarrard"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1961_WS.shtml",
+        "supports": "Yankees won the 1961 World Series, so the 1962 camp was the defending champions"
+      }
+    ],
+    "notes": "Years 1962–95 come from the Florida Grapefruit League and Spring Training Online, which agree; I couldn't reach a newspaper archive for a third. Some web pages say the Yankees 'moved to Tampa in 1995' loosely; every source agrees the first Tampa spring was 1996. St. Petersburg is a deliberate wrong choice: the Yankees trained there before 1962, so it is definitely wrong for 1962–95. Pompano Beach and West Palm Beach were nearby East Coast spring sites of the era. I left out the stadium's 2019 demolition because I could only date it from Wikipedia."
+  },
+  {
+    "date": "2027-02-06",
+    "level": "Hard",
+    "category": "Name the ballpark",
+    "question": "When the Yankees opened their new spring training ballpark in Tampa in 1996, it wasn’t yet named for George Steinbrenner. What was it called until it was renamed in his honor in 2008?",
+    "answer": "Legends Field",
+    "accept": [
+      "legends field",
+      "legends"
+    ],
+    "hints": [
+      "Like the ballpark’s name today, it ended in “Field.”",
+      "Its first word is a fitting label for Babe Ruth, Lou Gehrig, Joe DiMaggio and Mickey Mantle."
+    ],
+    "choices": [
+      "Legends Field",
+      "Al Lang Field",
+      "Al Lopez Field",
+      "Plant Field"
+    ],
+    "story": [
+      "The Boss lived in Tampa, and Legends Field opened there in March 1996. In 2008, after the Tampa City Council and the Hillsborough County Commission backed the change, it became George M. Steinbrenner Field.",
+      "In 2025 it hosted big-league games all summer. Hurricane Milton had shredded the roof of Tropicana Field, so the Tampa Bay Rays played their 2025 home games at the Yankees’ spring ballpark."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-02-06-legends-field.jpg",
+        "alt": "Legends Field in Tampa in March 2008, days before it was renamed, with the tarp on the infield after a rainstorm",
+        "credit": "Photo: Oughgh, CC BY-SA 3.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Legends_field.JPG"
+      },
+      {
+        "type": "image",
+        "src": "media/2027-02-06-rays-steinbrenner-field.jpg",
+        "alt": "The Tampa Bay Rays host the Colorado Rockies on Opening Day, March 28, 2025, at George M. Steinbrenner Field",
+        "credit": "Photo: Senior Airman Sterling Sutton, U.S. Air Force, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:MacDill_Aircrew,_service_members_kick_off_opening_day_ceremony_for_TB_Rays_(250328-F-YW699-1029).jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.milb.com/news/gcs-351813",
+        "supports": "MiLB.com, Feb 14, 2008: Yankees will rename Legends Field, built in 1996, George M. Steinbrenner Field; Steinbrenner lives in Tampa; he moved spring training to Tampa in 1996; Tampa City Council and Hillsborough County Commission unanimously recommended the change"
+      },
+      {
+        "url": "https://www.tampabay.com/archive/2008/02/15/legends-field-gets-a-new-name/",
+        "supports": "Tampa Bay Times headline: 'Legends Field gets a new name', to be known as Steinbrenner Field"
+      },
+      {
+        "url": "https://www.ballparksofbaseball.com/ballparks/steinbrenner-field/",
+        "supports": "originally known as Legends Field; opened March 1, 1996; renamed for Steinbrenner in March 2008; Rays' temporary home in 2025 after Hurricane Milton damaged Tropicana Field"
+      },
+      {
+        "url": "https://floridagrapefruitleague.com/teams/new-york-yankees/",
+        "supports": "complex built in 1996, renamed for Steinbrenner in 2008 after unanimous resolutions by the Hillsborough County Commission and Tampa City Council; Yankees trained at Al Lang Field in St. Petersburg 1952–61"
+      },
+      {
+        "url": "https://www.nbcnews.com/sports/mlb/tampa-bay-rays-yankees-spring-training-field-rcna180189",
+        "supports": "AP: Rays to play 2025 home games at the Yankees' spring training ballpark; Hurricane Milton shredded most of Tropicana Field's fabric roof on Oct. 9, 2024"
+      },
+      {
+        "url": "https://www.mlb.com/news/rays-transform-steinbrenner-field-for-2025-season",
+        "supports": "Rays forced out of Tropicana Field by Hurricane Milton damage, playing the 2025 season at Steinbrenner Field"
+      },
+      {
+        "url": "https://www.mlb.com/cut4/babe-ruth-s-longest-home-run",
+        "supports": "wrong choice Plant Field is a real Tampa ballpark (site of a famous 1919 Ruth homer)"
+      },
+      {
+        "url": "https://deadballbaseball.com/2015/02/plant-field-and-the-roots-of-spring-training-in-tampa-florida/",
+        "supports": "wrong choice Al Lopez Field was Tampa's spring park for the White Sox (from 1955) and Reds"
+      }
+    ],
+    "notes": "Hints are deliberately about the name's shape rather than claims about why it was named Legends Field, since I found no source explaining the name. All three wrong choices are real Tampa Bay-area spring ballparks (Al Lang Field in St. Petersburg, Al Lopez Field and Plant Field in Tampa); none was ever the name of this park. The Rays returned to Tropicana Field in 2026, so the story keeps the Rays sentence in the past tense about 2025 only."
+  },
+  {
+    "date": "2027-02-07",
+    "level": "Stumper",
+    "category": "Name the pitcher",
+    "question": "On December 15, 1920, the Red Sox and Yankees made an eight-player trade. Along with catcher Wally Schang, the Yankees got a 21-year-old right-hander from Brooklyn who later made the Hall of Fame. Who was he?",
+    "answer": "Waite Hoyt",
+    "accept": [
+      "waite hoyt",
+      "hoyt"
+    ],
+    "hints": [
+      "He had signed with the New York Giants at 15, while still a student at Brooklyn’s Erasmus Hall High School.",
+      "After his pitching days, he spent 24 years as the Cincinnati Reds’ radio voice."
+    ],
+    "choices": [
+      "Waite Hoyt",
+      "Herb Pennock",
+      "Sad Sam Jones",
+      "Bullet Joe Bush"
+    ],
+    "story": [
+      "Red Sox owner Harry Frazee was breaking up his team, and he had already sold Babe Ruth to New York. Hoyt won 19 games in each of his first two Yankees seasons.",
+      "In the 1921 World Series against the Giants, he threw three complete games, 27 innings, without allowing an earned run. He still lost the deciding Game 8, 1–0, when an error let in the only run.",
+      "He helped the Yankees win three World Series in the 1920s and was elected to the Hall of Fame in 1969."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-02-07-waite-hoyt.jpg",
+        "alt": "A young Waite Hoyt in a Yankees cap in 1921, his first season in New York",
+        "credit": "Photo: National Photo Company Collection, Library of Congress, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Hoyt,_N.Y.,_1921_LOC_npcc.04930.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/players/h/hoytwa01.shtml",
+        "supports": "Dec 15, 1920: traded by Boston with Harry Harper, Mike McNally and Wally Schang to the Yankees for Del Pratt, Muddy Ruel, Herb Thormahlen and Sammy Vick; born Sept 9, 1899 in Brooklyn; Erasmus Hall HS; signed with the Giants before 1915; 19–13 in 1921, 19–12 in 1922; Hall of Fame 1969"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/waite-hoyt/",
+        "supports": "same eight-player trade on Dec 15, 1920; Frazee dismantling the club, Mays traded and Ruth sold; signed with the Giants at 15 in 1915; 1921 WS: no earned run in 27 innings, lost the final game 1–0 on Peckinpaugh's error; Reds radio voice for 24 years, 1942–65; Hall of Fame 1969"
+      },
+      {
+        "url": "https://baseballhall.org/hall-of-famers/hoyt-waite",
+        "supports": "signed with the Giants as a 15-year-old at Erasmus High School in Brooklyn; acquired from the Red Sox before 1921 at age 21; 19 wins in each of his first two Yankees seasons; no earned run in 27 innings of the 1921 WS but 2–1; three Yankees titles in the 1920s; Reds broadcaster for 24 years; elected 1969"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1921_WS.shtml",
+        "supports": "1921 WS (best of nine): Hoyt 3 GS, 3 CG, 27 IP, 0 ER, 2–1; Game 8 Giants 1, Yankees 0, L Hoyt"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/babe-ruth/",
+        "supports": "Ruth sold by the Red Sox to the Yankees in December 1919"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/p/pennohe01.shtml",
+        "supports": "wrong choice: Pennock came from Boston on Jan 30, 1923"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/j/jonessa01.shtml",
+        "supports": "wrong choice: Sad Sam Jones came from Boston on Dec 20, 1921"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/b/bushjo01.shtml",
+        "supports": "wrong choice: Bullet Joe Bush came from Boston on Dec 20, 1921"
+      }
+    ],
+    "notes": "topics.md says Hoyt was 'bought' from the Red Sox, but Baseball-Reference/Retrosheet and SABR both list the Dec 15, 1920 deal as an eight-player trade (Hoyt, Schang, Harper, McNally for Pratt, Ruel, Thormahlen, Vick) with no cash, so the question calls it a trade. The 1921 Series was best-of-nine, which is why Game 8 was the decider. The wrong choices are the other ex-Red Sox pitchers the Yankees got in the early 1920s; each arrived in a different deal, and Pennock was a lefty from Pennsylvania."
+  },
+  {
+    "date": "2027-02-08",
+    "level": "Easy",
+    "category": "Name the pitcher",
+    "question": "In February 1999, the Yankees traded David Wells, Graeme Lloyd and Homer Bush to the Toronto Blue Jays for a five-time Cy Young Award winner. Who was he?",
+    "answer": "Roger Clemens",
+    "accept": [
+      "roger clemens",
+      "clemens",
+      "rocket"
+    ],
+    "hints": [
+      "He had spent his first 13 big-league seasons with the Boston Red Sox.",
+      "He went on to win World Series rings with the Yankees in 1999 and 2000."
+    ],
+    "choices": [
+      "Roger Clemens",
+      "Pat Hentgen",
+      "Juan Guzmán",
+      "Chris Carpenter"
+    ],
+    "story": [
+      "Clemens had won the AL pitching Triple Crown in both of his seasons in Toronto, 1997 and 1998. Going the other way was David Wells, who had thrown a perfect game for the Yankees the previous May.",
+      "On June 13, 2003, at Yankee Stadium, Clemens won his 300th game and struck out his 4,000th batter on the same night, beating the Cardinals 5–2."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "0EsGlYUQkqA",
+        "title": "6/13/03: Roger Clemens' 300th Win & 4,000th Strikeout"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/players/c/clemero02.shtml",
+        "supports": "Feb 18, 1999: traded by Toronto to the Yankees for Homer Bush, Graeme Lloyd and David Wells; Cy Youngs 1986, 1987, 1991, 1997, 1998 (five before the trade); No. 21 with Boston 1984–96; 2x Triple Crown; 2x World Series"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/players/trades.php?p=clemero02",
+        "supports": "02-18-1999 traded by Toronto to the Yankees for Homer Bush, Graeme Lloyd and David Wells; drafted by Boston 1983, free agent Nov 1996, signed with Toronto Dec 1996"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/awards/pitrip.shtml",
+        "supports": "pitching Triple Crown: Clemens 1997 (21 W, 2.05, 292 K) and 1998 (20 W, 2.65, 271 K), both with Toronto"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1999_WS.shtml",
+        "supports": "Yankees over Atlanta 4–0, Clemens on the staff"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/2000_WS.shtml",
+        "supports": "Yankees over the Mets 4–1, Clemens on the staff"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1998/B05170NYA1998.htm",
+        "supports": "Wells's perfect game, May 17, 1998"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2003/B06130NYA2003.htm",
+        "supports": "Friday, June 13, 2003 at Yankee Stadium: Yankees 5, Cardinals 2; Clemens W, 6.2 IP, 10 K"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/june-13-2003-300-wins-and-4000-ks-at-night-fans-delight/",
+        "supports": "300th win and 4,000th strikeout (Edgar Renteria, 2nd inning) in the same game vs. St. Louis; entered with 3,996 K"
+      },
+      {
+        "url": "https://www.cbsnews.com/news/clemens-gets-300th-win/",
+        "supports": "300th win and 4,000th strikeout in the same 5–2 win over the Cardinals; 21st pitcher to 300 wins, third to 4,000 K"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/TOR/1998.shtml",
+        "supports": "wrong choices Hentgen, Guzmán and Carpenter all pitched for the 1998 Blue Jays; none went to the Yankees in this deal"
+      }
+    ],
+    "notes": "Wrong choices are Clemens's Toronto rotation-mates (Guzmán was traded to Baltimore in July 1998). Skipped a uniform-number detail: Baseball-Reference shows him in No. 12 and then No. 22 in 1999, and I couldn't confirm the reason with a second source. No image: the Commons API was rate-limiting me at the time; the MLB Vault video covers the 300th-win night."
   }
 ]

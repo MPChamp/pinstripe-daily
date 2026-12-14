@@ -34,6 +34,7 @@ The independent checker caught every one of these, so avoid them up front:
 - **"First", "only" and "record":** check them literally. "First Yankee to reach 3,000 hits" was wrong, because Paul Waner reached 3,000 before he played for the Yankees. "First to get his 3,000th hit as a Yankee" was right.
 - **Personal claims from memoirs:** tell them as claims, especially when the person later walked them back.
 - **Wrong choices** must be plausible for that exact year. For example, don't pick a player who hadn't debuted yet.
+- **Don't give away other days.** Before writing a hint or story, search content/season/ and content/drafts/ for your answer, so you know no earlier question or hint already prints it. Also check topics.md so your hints and stories don't print a later day's answer (for example, a player's uniform number that's a later answer). An earlier draft lost a day because the Jan 3 question printed Jan 18's answer.
 - **Retrosheet box scores and play-by-play** (`retrosheet.org/boxesetc/YYYY/B<MMDD>0<HOME>YYYY.htm`) are excellent for game details. Use them.
 
 ## Final reply

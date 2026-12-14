@@ -1,0 +1,661 @@
+[
+  {
+    "date": "2027-02-21",
+    "level": "Stumper",
+    "category": "Name the city",
+    "question": "Babe Ruth’s first spring training as a Yankee came in 1920, a few weeks after his sale from the Red Sox. In which Florida city did the Yankees train that spring?",
+    "answer": "Jacksonville",
+    "accept": [
+      "jacksonville",
+      "jacksonville florida",
+      "jax"
+    ],
+    "hints": [
+      "The Yankees had trained there in 1919, too, and in 1921 they moved their camp to Shreveport, Louisiana.",
+      "Today the city is home to the NFL’s Jaguars."
+    ],
+    "choices": [
+      "Jacksonville",
+      "St. Petersburg",
+      "Tampa",
+      "Fort Lauderdale"
+    ],
+    "story": [
+      "The Yankees trained in Jacksonville in 1919 and 1920, then moved to Shreveport, Louisiana, in 1921 and New Orleans in 1922. They came back to Florida a few years later, in St. Petersburg.",
+      "Ruth’s first camp had some drama. During an exhibition against Brooklyn, he climbed into the stands after a heckler, and the fan pulled a knife. Pitcher Ernie Shore stepped in as peacemaker, and nobody was hurt.",
+      "Then Ruth hit 54 home runs in 1920, shattering the record of 29 he had set with Boston in 1919."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-02-21-babe-ruth-1920.jpg",
+        "alt": "Babe Ruth in Yankees pinstripes holding a bat in 1920, his first season with the team",
+        "credit": "Photo: Bain News Service, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:1920_Babe_Ruth_by_Bain.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sabr.org/journal/article/babe-ruth-and-ownership-not-a-match-made-in-heaven/",
+        "supports": "Ruth’s first spring training with the Yankees; Jacksonville, Florida, was the Yankees’ spring-training site"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/ernie-shore/",
+        "supports": "1920 spring training in Jacksonville; exhibition vs. the Dodgers; Ruth went into the stands after a heckler, the fan had a knife, Shore stepped between as peacemaker; Brooklyn Eagle: no blood shed"
+      },
+      {
+        "url": "https://thebaseballchronologyhome.wordpress.com/2018/11/02/1920-1929/",
+        "supports": "Charlton’s Baseball Chronology, March 23, 1920: spring game in Jacksonville between the Dodgers and Yankees; Ruth went into the stands, the fan pulled a knife, Ernie Shore pulled him away"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/teams/springtrainingsites-al.shtml",
+        "supports": "Yankees sites: Jacksonville 1919–20, Shreveport 1921, New Orleans 1922–24, St. Petersburg from 1925, Fort Lauderdale from 1962 (so St. Petersburg, Tampa and Fort Lauderdale are all wrong for 1920)"
+      },
+      {
+        "url": "https://www.springtrainingonline.com/teams/ny-yankees.htm",
+        "supports": "Yankees sites: Jacksonville 1919–1920, Shreveport 1921, New Orleans from 1922, then St. Petersburg (dated 1924 here)"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/babe-ruth/",
+        "supports": "Ruth left for spring training in Florida in Feb 1920; record 29 HR in 1919; 54 HR in 1920"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/r/ruthba01.shtml",
+        "supports": "29 HR in 1919 (Boston), 54 HR in 1920 (Yankees)"
+      },
+      {
+        "url": "https://www.jaguars.com/",
+        "supports": "the NFL’s Jacksonville Jaguars (hint 2)"
+      }
+    ],
+    "notes": "Brief flagged this as uncertain. Jacksonville 1920 is backed by two SABR pieces, Charlton’s Chronology, Baseball Almanac and Spring Training Online, so I kept it. Left out on purpose: the heckler game’s date (only Charlton gives March 23); who else stepped in (Ruth’s autobiography credits co-owner Til Huston, SABR thinks both Shore and Huston did, so the story names only Shore, whom both sources credit); the palm-tree collision (SABR journal puts it in Jacksonville, SABR’s Ruth bio in Miami); the exact year St. Petersburg started (1924 vs. 1925 in sources, so the story says ‘a few years later’). The Ruth photo is a 1920 Bain News Service image, probably at the Polo Grounds, not Jacksonville; the alt text doesn’t claim a location."
+  },
+  {
+    "date": "2027-02-22",
+    "level": "Easy",
+    "category": "Name the manager",
+    "question": "Who managed the Yankees from 1996 through 2007, taking them to the playoffs in all 12 seasons and winning four World Series titles?",
+    "answer": "Joe Torre",
+    "accept": [
+      "joe torre",
+      "torre"
+    ],
+    "hints": [
+      "Before New York he managed the Mets, Braves and Cardinals, and as a player he was the 1971 National League MVP.",
+      "A Brooklyn native, he wore No. 6, which the Yankees retired in 2014."
+    ],
+    "choices": [
+      "Joe Torre",
+      "Joe Girardi",
+      "Buck Showalter",
+      "Don Mattingly"
+    ],
+    "story": [
+      "His first Yankees team, in 1996, lost the first two games of the World Series to Atlanta, then won four straight for the club’s first title since 1978. Three more followed in a row, 1998–2000, starting with the 114-win 1998 team.",
+      "During that 1996 Series, his older brother Frank got a heart transplant, the day before the Yankees clinched in Game 6. Frank had played for the Milwaukee Braves team that beat the Yankees in the 1957 World Series.",
+      "Torre’s Yankees went 1,173–767 in the regular season, and he entered the Hall of Fame as a manager in 2014."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "sJe2dNJ3q48",
+        "title": "1996 WS Gm6: The Yankees win the World Series"
+      },
+      {
+        "type": "youtube",
+        "id": "cyhIzvArQ2E",
+        "title": "Yanks honor Torre, retire his No. 6"
+      },
+      {
+        "type": "image",
+        "src": "media/2027-02-22-joe-torre.jpg",
+        "alt": "Joe Torre in a Yankees cap and warm-up jacket at spring training in 2007",
+        "credit": "Photo: Googie man, CC BY-SA 3.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Joe_Torre_by_GoogieMan.JPG"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/managers/torrejo01.shtml",
+        "supports": "Yankees manager 1996–2007, 1,173–767, 12 postseasons, 6 pennants, 4 titles, 114 wins in 1998; earlier managed Mets, Braves, Cardinals"
+      },
+      {
+        "url": "https://baseballhall.org/hall-of-famers/torre-joe",
+        "supports": "born in Brooklyn; 1971 NL MVP; 1996 WS won after trailing 0–2; three straight titles 1998–2000; playoffs all 12 seasons; Hall of Fame class of 2014 as manager"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/11397690/joe-torre-no-6-retired-new-york-yankees",
+        "supports": "Yankees retired No. 6 on Aug. 23, 2014; four titles, six pennants in 12 seasons"
+      },
+      {
+        "url": "https://www.mlb.com/news/yankees-to-retire-joe-torres-number/c-74780086",
+        "supports": "Yankees retiring Torre’s No. 6 in 2014"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1996_WS.shtml",
+        "supports": "Braves won Games 1–2, Yankees won Games 3–6; Game 6 on Oct. 26, 1996"
+      },
+      {
+        "url": "https://www.upi.com/Archives/1996/10/25/Heart-transplant-for-ex-ballplayer-Torre/8848846216000/",
+        "supports": "Frank Torre’s heart transplant on Friday, Oct. 25, 1996, in the middle of the World Series; played for the Milwaukee Braves"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/11520028/frank-torre-dies-82",
+        "supports": "AP obituary: Joe’s older brother; recovering from a heart transplant the day before the Yankees clinched; homered twice as Milwaukee beat the Yankees in the 1957 World Series"
+      },
+      {
+        "url": "https://www.si.com/mlb/2014/09/13/ap-bbo-obit-frank-torre",
+        "supports": "same facts on Frank Torre (1957 WS, transplant before the clincher)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/managers.shtml",
+        "supports": "wrong choices: Showalter managed 1992–95, Girardi 2008–17, Mattingly never managed the Yankees"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/",
+        "supports": "World Series titles in 1978 and then 1996 (first since 1978)"
+      }
+    ],
+    "notes": "One CBS piece says Frank got the heart ‘hours after the Game 5 win’ and a Spokesman-Review piece says Oct. 26; UPI’s same-day report (Friday, Oct. 25) and the AP obit (‘the day before’ the clincher) agree, so I went with the day before Game 6."
+  },
+  {
+    "date": "2027-02-23",
+    "level": "Easy",
+    "category": "Name the player",
+    "question": "In December 2005, a Red Sox center fielder signed with the Yankees for four years and $52 million, then cut his long hair and shaved his beard to meet George Steinbrenner’s grooming code. Who was he?",
+    "answer": "Johnny Damon",
+    "accept": [
+      "johnny damon",
+      "damon"
+    ],
+    "hints": [
+      "He had batted leadoff for Boston’s 2004 World Series champions.",
+      "In Game 7 of the 2004 ALCS at Yankee Stadium, he hit a grand slam and a two-run homer off Javier Vázquez."
+    ],
+    "choices": [
+      "Johnny Damon",
+      "Kevin Millar",
+      "Trot Nixon",
+      "Bill Mueller"
+    ],
+    "story": [
+      "Damon got the haircut at a Manhattan salon the day before he was introduced at Yankee Stadium. “He looks like a Yankee, he sounds like a Yankee and he is a Yankee,” Steinbrenner said in a statement.",
+      "His best pinstriped moment came in Game 4 of the 2009 World Series in Philadelphia. With two outs in the 9th of a 4–4 game, he singled, then stole second and third on one play because the shift left third uncovered. Alex Rodriguez doubled him home in a 7–4 win.",
+      "The Yankees finished off the Phillies in six games."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "ePx54DlQdh0",
+        "title": "2009 WS Gm 4: Damon singles, then steals two bases"
+      },
+      {
+        "type": "image",
+        "src": "media/2027-02-23-johnny-damon.jpg",
+        "alt": "A smiling, clean-shaven Johnny Damon in a Yankees cap with sunglasses on the brim, 2009",
+        "credit": "Photo: Keith Allison (cropped by Muboshgu), CC BY-SA 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Damon_crop.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.espn.com/mlb/news/story?id=2269963",
+        "supports": "AP: $52 million, four-year deal finalized Friday (Dec. 23, 2005); hair and beard cut a day earlier at a Manhattan salon; complied with Steinbrenner’s code; Steinbrenner quote"
+      },
+      {
+        "url": "https://www.taipeitimes.com/News/sport/archives/2005/12/25/2003286035",
+        "supports": "NY Times News Service: four-year, $52 million contract; shave and haircut before the Yankee Stadium introduction; same Steinbrenner quote in a statement"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/johnny-damon/",
+        "supports": "signed with New York for $52 million over four years; Boston leadoff man; 2004 ALCS Game 7 grand slam and two-run homer off Vázquez; 2009 WS Game 4 double steal"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/d/damonjo01.shtml",
+        "supports": "primary position CF for 2005 Red Sox; Yankees 2006–09"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2004/B10200NYA2004.htm",
+        "supports": "2004 ALCS Game 7: Damon batting 1st, grand slam in the 2nd and two-run HR in the 4th, both off Vázquez; Boston won 10–3"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2009/B11010PHI2009.htm",
+        "supports": "2009 WS Game 4 (Nov. 1): two outs in the 9th, Damon singled, stole second and third (no one covering third), Rodriguez doubled him home; Yankees won 7–4"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/2009_WS.shtml",
+        "supports": "Yankees beat the Phillies in six games"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/BOS/2005.shtml",
+        "supports": "Millar, Nixon and Mueller were 2005 Red Sox teammates (none signed with the Yankees)"
+      }
+    ],
+    "notes": "Signing date varies (Dec. 20 per Wikipedia, finalized Dec. 23 per AP), so the question says only December 2005."
+  },
+  {
+    "date": "2027-02-24",
+    "level": "Medium",
+    "category": "Name the pitcher",
+    "question": "Which Yankees left-hander was named American League Rookie of the Year for the strike-shortened 1981 season?",
+    "answer": "Dave Righetti",
+    "accept": [
+      "dave righetti",
+      "righetti",
+      "rags",
+      "rags righetti"
+    ],
+    "hints": [
+      "He came to New York from Texas in a 10-player trade in November 1978.",
+      "On July 4, 1983, he no-hit the Red Sox at Yankee Stadium."
+    ],
+    "choices": [
+      "Dave Righetti",
+      "Ron Guidry",
+      "Tommy John",
+      "Rudy May"
+    ],
+    "story": [
+      "Righetti went 8–4 with a 2.05 ERA in 15 starts in 1981.",
+      "His Fourth of July gem came in 94-degree heat. He threw 132 pitches, won 4–0 and finished it by striking out Wade Boggs. It was the first Yankees no-hitter since Don Larsen’s perfect game in the 1956 World Series.",
+      "When Goose Gossage left for San Diego after that season, the Yankees made Righetti their closer. In 1986 he saved 46 games, breaking the major league record of 45 shared by Dan Quisenberry and Bruce Sutter."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "W2Xn2ftOneY",
+        "title": "Righetti no-hits the Red Sox"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/players/r/righeda01.shtml",
+        "supports": "1981 AL Rookie of the Year; throws left; 1981: 8–4, 2.05 ERA, 15 GS; 1986: 46 saves; nickname Rags"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/dave-righetti/",
+        "supports": "one of 10 players in the Nov. 10, 1978 trade with Texas; 1981 rookie honors, 8–4, 2.05; July 4, 1983 no-hitter vs. Boston, first Yankee no-hitter since Larsen in 1956, Boggs the last out; became closer in 1984 after Gossage signed with San Diego; 46 saves in 1986 broke the record shared by Quisenberry and Sutter"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/players/trades.php?p=lylesp01",
+        "supports": "Nov. 10, 1978 trade: Lyle, Ramos, Heath, McCall, Rajsich to Texas for Righetti, Beniquez, Griffin, Mirabella, Jemison (10 players)"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/july-4-1983-dave-righetti-tosses-a-no-hitter-on-fourth-of-july/",
+        "supports": "4–0 no-hitter, 94 degrees at game time, 132 pitches, Boggs swung and missed for the last out; Rookie of the Year two years earlier"
+      },
+      {
+        "url": "https://www.mlb.com/news/dave-righetti-recalls-his-fourth-of-july-no-hitter",
+        "supports": "Boggs swung through a breaking ball for the final out; 132 pitches on a 94-degree afternoon; Guidry: nobody had thrown a no-hitter since Don Larsen; 1981 Rookie of the Year"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1983/B07040NYA1983.htm",
+        "supports": "box score: Yankees 4, Red Sox 0; 0 hits, 4 BB, 9 SO; Boggs struck out to end it"
+      },
+      {
+        "url": "https://www.baseball-reference.com/leaders/SV_season.shtml",
+        "supports": "no season before 1986 above 45 saves (Quisenberry 45 in 1983, Sutter 45 in 1984); Righetti 46 in 1986"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1981.shtml",
+        "supports": "Guidry, Tommy John and Rudy May were all left-handed starters on the 1981 Yankees (none was a rookie)"
+      }
+    ],
+    "notes": "Sources differ on the count to Boggs (1–2 per SABR Games Project, 2–2 elsewhere), so the story leaves the count out. ‘First Yankees no-hitter since Larsen’ is from SABR’s bio; B-Ref’s no-hitter list shows no Yankee no-hitter between Larsen (1956) and Righetti. No free image of Righetti found that wasn’t a team or card photo."
+  },
+  {
+    "date": "2027-02-25",
+    "level": "Medium",
+    "category": "Name the player",
+    "question": "On December 11, 1975, the Yankees traded Bobby Bonds to the California Angels for pitcher Ed Figueroa and a speedy center fielder. Who was the center fielder?",
+    "answer": "Mickey Rivers",
+    "accept": [
+      "mickey rivers",
+      "rivers",
+      "mick the quick",
+      "mick rivers"
+    ],
+    "hints": [
+      "He had led the American League with 70 stolen bases for the Angels in 1975.",
+      "In his first Yankees season, he hit .312 and finished third in the AL MVP voting, behind Thurman Munson and George Brett."
+    ],
+    "choices": [
+      "Mickey Rivers",
+      "Elliott Maddox",
+      "Oscar Gamble",
+      "Paul Blair"
+    ],
+    "story": [
+      "Figueroa won 19 games in 1976, and the Yankees won their first pennant since 1964. Rivers hit .326 the next year and played center field for the 1977 and 1978 champions.",
+      "It was a busy day for GM Gabe Paul. The same day, he also sent pitcher Doc Medich to Pittsburgh for second baseman Willie Randolph and pitchers Dock Ellis and Ken Brett.",
+      "In the deciding Game 5 of the 1977 ALCS at Kansas City, Rivers singled home the tying run in the 9th, and the Yankees went on to win 5–3 and reach the World Series."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-02-25-mickey-rivers.jpg",
+        "alt": "Mickey Rivers, smiling in Yankees pinstripes, gives a thumbs-up in 2010",
+        "credit": "Photo: John Rice, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Mickey_Rivers_2010.jpeg"
+      },
+      {
+        "type": "youtube",
+        "id": "qsvCo5Ras0c",
+        "title": "1978 ALCS Gm4: Rivers' spectacular catch in center"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sabr.org/bioproj/person/bobby-bonds/",
+        "supports": "Dec. 11, 1975: Bonds to the Angels for pitcher Ed Figueroa and center fielder Mickey Rivers; GM Gabe Paul"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/ed-figueroa/",
+        "supports": "Dec. 11, 1975 trade (Gabe Paul sent Bonds for Rivers and Figueroa); Figueroa won 19 in 1976"
+      },
+      {
+        "url": "https://www.mlb.com/news/mickey-rivers-1977-world-series-c259074168",
+        "supports": "Rivers and Figueroa acquired from the Angels in Dec. 1975 for Bonds; .326 in 1977; center fielder; drove in the tying run in the 9th of 1977 ALCS Game 5, a 5–3 win"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/r/rivermi01.shtml",
+        "supports": "70 SB led AL in 1975; 1976: .312, 43 SB, MVP-3; 1977: .326; primary position CF"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/yearly/yr1975a.shtml",
+        "supports": "Rivers (California) led the 1975 AL with 70 stolen bases"
+      },
+      {
+        "url": "https://www.baseball-reference.com/awards/awards_1976.shtml",
+        "supports": "1976 AL MVP: Munson 1st, Brett 2nd, Rivers 3rd"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/",
+        "supports": "pennants 1964 then 1976; titles 1977 and 1978"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/willie-randolph/",
+        "supports": "Dec. 11, 1975: Pirates traded Randolph, Ken Brett and Dock Ellis to the Yankees for Doc Medich"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/dock-ellis/",
+        "supports": "same trade, same date"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1977/B10090KCA1977.htm",
+        "supports": "1977 ALCS Game 5: Rivers singled home Blair with the tying run in the 9th; Yankees won 5–3"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1976.shtml",
+        "supports": "wrong choices: Maddox and Gamble were 1976 Yankees outfielders"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/elliott-maddox/",
+        "supports": "Maddox was bought from Texas in March 1974; traded with Rick Bladt to Baltimore for Paul Blair in January 1977"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/oscar-gamble/",
+        "supports": "Gamble came from Cleveland for Pat Dobson after the 1975 season (not from the Angels)"
+      }
+    ],
+    "notes": "The video is a Rivers highlight from the 1978 ALCS (MLB’s description: 10/7/78, running catch on Freddie Patek’s drive), not a moment in the story; no clip of his 1977 ALCS hit was found on official channels. Paul Blair was an Oriole in Dec. 1975, which makes him a plausible center-field guess but clearly wrong. Feb 20’s answer is Oscar Gamble, so he appears here as a wrong choice five days later."
+  },
+  {
+    "date": "2027-02-26",
+    "level": "Medium",
+    "category": "Name the player",
+    "question": "In December 1973, the Yankees traded veteran reliever Lindy McDaniel to Kansas City for an outfielder who would play 11 seasons in pinstripes and later manage the team. Who was he?",
+    "answer": "Lou Piniella",
+    "accept": [
+      "lou piniella",
+      "piniella",
+      "sweet lou"
+    ],
+    "hints": [
+      "He had been the American League Rookie of the Year in 1969, the Royals’ first season.",
+      "Born in Tampa, he later managed the Cincinnati Reds to the 1990 World Series title."
+    ],
+    "choices": [
+      "Lou Piniella",
+      "Bobby Murcer",
+      "Roy White",
+      "Elliott Maddox"
+    ],
+    "story": [
+      "Piniella hit .305 in his first Yankees season and played through 1984, winning titles in 1977 and 1978. He managed the club in 1986 and 1987 and for part of 1988.",
+      "In the 1978 playoff at Fenway, he lost Jerry Remy’s 9th-inning liner in the sun but acted as if he had it. Rick Burleson held up at second, so Jim Rice’s long fly only moved him to third, and Yaz popped out to end it.",
+      "Twelve days later, his single in the 10th inning won Game 4 of the World Series against the Dodgers."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "3kXpqcky2WM",
+        "title": "NYY@BOS: Piniella makes a heads-up play in the ninth"
+      },
+      {
+        "type": "youtube",
+        "id": "BYn0DYJz5Uo",
+        "title": "WS Gm4: Lou Piniella hits game-winning single in 10th"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sabr.org/bioproj/person/lindy-mcdaniel/",
+        "supports": "Dec. 7, 1973 swap with Kansas City for pitcher Ken Wright and outfielder Lou Piniella"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/players/trades.php?p=pinielo01",
+        "supports": "Dec. 7, 1973: Royals traded Piniella and Ken Wright to the Yankees for Lindy McDaniel"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/lou-piniella/",
+        "supports": "born in Tampa; 1969 Rookie of the Year with the first-year Royals; traded for McDaniel; retired June 1984; managed the Yankees from 1986; 1990 Reds title; lost Remy’s liner in the sun and decoyed so Burleson didn’t reach third, then Rice’s deep drive and Yaz popout; winning single in 10th of 1978 WS Game 4"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/p/pinielo01.shtml",
+        "supports": "1969 AL ROY; .305 in 1974; Yankees 1974–1984 (11 seasons); born in Tampa; nickname Sweet Lou"
+      },
+      {
+        "url": "https://www.baseball-reference.com/managers/pinielo01.shtml",
+        "supports": "managed Yankees 1986, 1987, part of 1988; 1990 Reds won the World Series"
+      },
+      {
+        "url": "https://www.bostonglobe.com/sports/1978/10/03/yankees-have-final-say-again-beat-red-sox/3ByRPZ8dpA7fLC2W0TelkK/story.html",
+        "supports": "one-out walk to Burleson; Remy lined toward Piniella, who never saw it; Burleson held up; would have scored on Rice’s fly; Yaz popped out"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1978/B10020BOS1978.htm",
+        "supports": "9th inning: Burleson walk, Remy single (Burleson to second), Rice fly to right (Burleson to third), Yastrzemski popped out; 5–4"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/",
+        "supports": "World Series titles in 1977 and 1978"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/elliott-maddox/",
+        "supports": "wrong choice: Maddox was bought from Texas in March 1974, not traded from Kansas City"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/managers.shtml",
+        "supports": "wrong choices: Murcer, White and Maddox never managed the Yankees; Piniella 1986–88"
+      }
+    ],
+    "notes": "Boston Globe’s game story mentions the sun only on Piniella’s 6th-inning catch; the sun on Remy’s ball comes from SABR’s bio (Piniella: he lost it in the sun) and MLB’s video description (‘fights the elements’). Game 4 date (Oct. 14, 1978) is from MLB’s video description and SABR; twelve days after Oct. 2."
+  },
+  {
+    "date": "2027-02-27",
+    "level": "Hard",
+    "category": "Name the pitcher",
+    "question": "Less than a month after this Yankees reliever won the 1977 AL Cy Young Award, the team signed Goose Gossage. Graig Nettles quipped that he had gone “from Cy Young to Sayonara.” Who was he?",
+    "answer": "Sparky Lyle",
+    "accept": [
+      "sparky lyle",
+      "lyle",
+      "sparky",
+      "albert lyle"
+    ],
+    "hints": [
+      "He came to the Yankees from the Red Sox in a March 1972 trade for Danny Cater.",
+      "A left-hander, he later wrote The Bronx Zoo, a diary of the 1978 season, with Peter Golenbock."
+    ],
+    "choices": [
+      "Sparky Lyle",
+      "Catfish Hunter",
+      "Dick Tidrow",
+      "Ron Guidry"
+    ],
+    "story": [
+      "Lyle went 13–5 with a 2.17 ERA and 26 saves in 72 games, and he was the first American League reliever to win the Cy Young. That October he won Games 4 and 5 of the ALCS at Kansas City and Game 1 of the World Series, a 12-inning win over the Dodgers.",
+      "Gossage took over as closer in 1978, and Lyle went 9–3 with nine saves as the Yankees won it all again. That November they traded him to Texas in a 10-player deal that brought a young Dave Righetti to New York."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "7fqDNlRft_w",
+        "title": "1977 ALCS Gm4: Lyle tosses 5 1/3 scoreless innings"
+      },
+      {
+        "type": "image",
+        "src": "media/2027-02-27-sparky-lyle.jpg",
+        "alt": "Sparky Lyle, with his trademark white mustache, in a Somerset Patriots cap in 2019",
+        "credit": "Photo: Flickr user slgckgc, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Sparky_Lyle_(48032437317)_(cropped).jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://web.archive.org/web/20100604084146/http://sportsillustrated.cnn.com/vault/article/magazine/MAG1094851/index.htm",
+        "supports": "Sports Illustrated, Jonathan Yardley, Apr. 23, 1979: 1977 Cy Young (13–5, 2.17, 26 saves); his joy lasted less than a month, Steinbrenner signed Gossage before November was out; ‘As Lyle’s teammate Graig Nettles put it, overnight Lyle went “from Cy Young to Sayonara.”’"
+      },
+      {
+        "url": "https://baseballhall.org/discover/card-corner/1978-topps-sparky-lyle",
+        "supports": "first AL reliever to win the Cy Young; 13–5, 26 saves, 2.17 in 72 games; Yankees signed Gossage that winter; Nettles said Lyle went “from Cy Young to sayonara”; 1978: 9–3, nine saves, Yankees repeated; traded to Texas in a 10-player deal that brought a young Dave Righetti"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/sparky-lyle/",
+        "supports": "1972 spring-training trade from Boston for Danny Cater (and Mario Guerrero later); first AL Cy Young for a reliever; Gossage became the closer; Nov. 10 10-player deal with Texas including Righetti; wrote The Bronx Zoo (1979) with Peter Golenbock"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/l/lylesp01.shtml",
+        "supports": "1977: 13–5, 2.17, 72 G, 26 SV, Cy Young; 1978: 9–3, 9 SV; throws left"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/players/trades.php?p=lylesp01",
+        "supports": "Mar. 22, 1972: Red Sox traded Lyle to the Yankees for Danny Cater and a PTBNL; Nov. 10, 1978: Yankees traded Lyle and four others to Texas for Righetti and four others"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1977_ALCS.shtml",
+        "supports": "Lyle the winning pitcher in Games 4 and 5"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1977/B10080KCA1977.htm",
+        "supports": "ALCS Game 4 at Kansas City: Lyle W, 5.1 scoreless innings, 6–4"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1977/B10090KCA1977.htm",
+        "supports": "ALCS Game 5 at Kansas City: Lyle W, 5–3"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1977/B10110NYA1977.htm",
+        "supports": "WS Game 1: Yankees 4, Dodgers 3 in 12 innings; Lyle W (3.2 IP, 0 R)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1977_WS.shtml",
+        "supports": "Game 1: 12 innings, Lyle the winner"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1977.shtml",
+        "supports": "wrong choices: Hunter, Tidrow and Guidry were 1977 Yankees pitchers; only Lyle won the 1977 Cy Young"
+      }
+    ],
+    "notes": "Nettles quote checked as the brief asked: Sports Illustrated (1979, via the Wayback Machine copy of the SI Vault page) and the Hall of Fame’s Card Corner both attribute it to Nettles with the same words (only the capital S on Sayonara differs; the question follows SI). Gossage’s contract is given as $2.75 million (SI) vs. $2.7 million (Hall), so it’s left out. Catfish Hunter (1974 Cy Young with Oakland) and Ron Guidry (1978 Cy Young) are deliberate traps; Guidry hadn’t won his yet when the quip was made. Lyle appears alive as of Dec 2026 (a Somerset Patriots release that month plans a 50th-anniversary night for him); the story makes no claim either way."
+  },
+  {
+    "date": "2027-02-28",
+    "level": "Stumper",
+    "category": "Name the player",
+    "question": "In December 1982, the Yankees sent Dave Collins, Mike Morgan, cash and a 19-year-old prospect to Toronto for Dale Murray and Tom Dodd. The prospect went on to hit 493 big-league home runs. Who was he?",
+    "answer": "Fred McGriff",
+    "accept": [
+      "fred mcgriff",
+      "mcgriff",
+      "crime dog",
+      "the crime dog"
+    ],
+    "hints": [
+      "The Yankees had drafted him out of a Tampa high school in 1981, and he never played a big-league game for them.",
+      "He won the 1995 World Series with Atlanta, and ESPN’s Chris Berman nicknamed him after a cartoon crime-fighting dog."
+    ],
+    "choices": [
+      "Fred McGriff",
+      "Steve Balboni",
+      "Willie McGee",
+      "Otis Nixon"
+    ],
+    "story": [
+      "McGriff debuted with Toronto in 1986 and led the AL with 36 home runs in 1989. Three years later he led the NL with 35 for San Diego.",
+      "His 493 career homers tied Lou Gehrig. In December 2022 a Hall of Fame committee elected him on all 16 ballots. Don Mattingly was on the same ballot and got eight votes."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "4hZNT99Vyjw",
+        "title": "FULL SPEECH: Fred McGriff is immortalized in Cooperstown!"
+      },
+      {
+        "type": "image",
+        "src": "media/2027-02-28-fred-mcgriff.jpg",
+        "alt": "Fred McGriff, smiling, in a Tampa Bay Devil Rays uniform with No. 29 at Tropicana Field in 2007",
+        "credit": "Photo: Wknight94, CC BY-SA 3.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Fred_McGriff.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-almanac.com/players/trades.php?p=mcgrifr01",
+        "supports": "drafted by the Yankees in the 9th round, June 1981; Dec. 9, 1982: traded with Dave Collins, Mike Morgan and cash to Toronto for Dale Murray and Tom Dodd"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/fred-mcgriff/",
+        "supports": "Yankees drafted him in 1981; traded with Collins, Morgan and cash to Toronto for Murray and Dodd; born in Tampa Oct. 31, 1963 (age 19 at the trade); 493 HR tied Lou Gehrig; Berman’s ‘Crime Dog’ nickname after McGruff; 1995 Braves title; elected unanimously in Dec. 2022"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/m/mcgrifr01.shtml",
+        "supports": "493 HR; led AL with 36 (1989, TOR) and NL with 35 (1992, SDP); debut May 17, 1986 with Toronto; drafted out of Thomas Jefferson HS in Tampa; never played for the Yankees"
+      },
+      {
+        "url": "https://baseballhall.org/hall-of-famers/mcgriff-fred",
+        "supports": "493 HR; 1992 HR title; two homers in the 1995 World Series for the champion Braves; Yankees drafted him in 1981 and traded him to Toronto for Dodd and Murray"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/g/gehrilo01.shtml",
+        "supports": "Gehrig hit 493 career home runs"
+      },
+      {
+        "url": "https://www.mlb.com/news/fred-mcgriff-elected-to-hall-of-fame-2023-class",
+        "supports": "Contemporary Baseball Era committee, Dec. 2022: McGriff on all 16 ballots; Mattingly 8 votes"
+      },
+      {
+        "url": "https://baseballhall.org/news/fred-mcgriff-unanimously-elected-to-hall-of-fame",
+        "supports": "McGriff named on all 16 ballots; 1995 World Series champion"
+      },
+      {
+        "url": "https://www.si.com/mlb/bluejays/onsi/fire-hydrant-joins-top-ten-list-of-all-time-blue-jays-nicknames",
+        "supports": "Chris Berman coined ‘The Crime Dog’ as a play on McGruff, the crime-prevention cartoon dog"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/players/trades.php?p=balbost01",
+        "supports": "wrong choice: Balboni, a Yankees draftee, was traded to Kansas City in Dec. 1983"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/players/trades.php?p=mcgeewi01",
+        "supports": "wrong choice: McGee was traded by the Yankees to St. Louis in Oct. 1981"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/players/trades.php?p=nixonot01",
+        "supports": "wrong choice: Nixon was traded by the Yankees to Cleveland in Feb. 1984"
+      }
+    ],
+    "notes": "Trade details checked as the brief asked: Dec. 9, 1982, McGriff + Collins + Morgan + cash for Murray + Dodd (Baseball Almanac, SABR, Hall of Fame agree; only Baseball Almanac gives the exact day, so the question says December 1982). 493 HR confirmed by B-Ref and the Hall. Left out the ‘first since the dead-ball era to lead both leagues’ line: the Hall says ‘since the dead-ball era’ and SABR says ‘since the 19th century’, and Sam Crawford led both leagues in 1901 and 1908, so SABR’s wording looks wrong. Hint 2 alludes to the nickname without using it (the build check looks for ‘crime dog’ as a phrase)."
+  }
+]

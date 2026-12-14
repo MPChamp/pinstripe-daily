@@ -1,0 +1,186 @@
+[
+  {
+    "date": "2027-01-21",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "media[0]",
+        "problem": "Couldn't confirm what the video says. Its transcript can't be fetched, so nobody has checked whether it repeats the claim that Howard invented the batting donut. The risk is real: MLB.com’s own Howard article of Dec. 4, 2026 says he ‘is credited with inventing the weighted donut,’ and this 2015 video looks like the companion piece. The title and description are on topic. Everything the reveal text itself says checks out.",
+        "evidence": "oEmbed 200, title ‘Elston Howard: A Man of Firsts’, New York Yankees channel, 6:10 long, published Dec. 21, 2015. Its description reads: ‘first black Yankees player, first black AL MVP, 12-time All-Star and first black AL coach.’ https://www.mlb.com/yankees/news/elston-howard-was-a-man-of-firsts-for-ny-mlb-c216273326 says ‘Howard is credited with inventing the weighted donut.’ https://sabr.org/bioproj/person/elston-howard/ says only that ‘Howard helped a New Jersey entrepreneur, Frank Hamilton, to market the doughnut.’",
+        "suggested_fix": "Have a person watch the 6-minute video before Jan 21. If it says ‘credited with inventing,’ the claim is the Yankees’ attribution, so keep the video. If it flatly says he invented the donut, delete the youtube item from media and keep the photo."
+      },
+      {
+        "field": "story[0]",
+        "problem": "None. Verified: the debut is confirmed by Retrosheet, entering in the 6th for Irv Noren in left field and going 1-for-1. In the 8th, ‘Howard singled to center [Mantle scored].’",
+        "evidence": "https://www.retrosheet.org/boxesetc/1955/B04140BOS1955.htm (April 14, 1955, Fenway Park, Boston 8, Yankees 4; Howard 1 AB, 1 H, 1 RBI); https://sabr.org/bioproj/person/elston-howard/ (‘He got a base hit and knocked in a run’ at Fenway on April 14).",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 21
+  },
+  {
+    "date": "2027-01-22",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "media[1]",
+        "problem": "The notes flagged the photo’s identification. It holds up well enough to keep. The catcher’s No. 27 is legible, and Brad Gulden wore 27 for the 1979 Yankees. Hunter started four home games in 1979 with Gulden catching (Aug. 4, Aug. 9, Aug. 16 and Sept. 2), all after Billy Martin returned as manager on June 19. The man in the middle has a mustache. A blog account (not a reliable source) says Martin had one when he returned in 1979, which would fit. The faces are small, so the photo can’t prove it’s Hunter by itself, but nothing contradicts the caption. FlickreviewR confirmed the CC BY-SA 2.0 license on March 4, 2010. The Flickr page itself now returns 404.",
+        "evidence": "https://www.baseball-reference.com/teams/NYY/1979-uniform-numbers.shtml (Gulden 27, Hunter 29, Narron 38); https://www.baseball-reference.com/players/gl.fcgi?id=guldebr01&t=b&year=1979 and https://www.baseball-reference.com/players/gl.fcgi?id=hunteca01&t=p&year=1979 (the home dates match); https://commons.wikimedia.org/wiki/File:MartinHunterGulden1979.jpg (FlickreviewR passed it 2010-03-04).",
+        "suggested_fix": "Keep the image and the alt text as written."
+      },
+      {
+        "field": "story[0]",
+        "problem": "None. ‘Finley was late making the payments’ matches the Hall of Fame’s wording. SABR says Finley ‘had not yet made arrangements to pay’ the deferred money, which agrees.",
+        "evidence": "https://baseballhall.org/discover/inside-pitch/catfish-hunter-signs-with-yankees (‘Finley, however, was late in delivering the insurance payments’; Seitz upheld the grievance Dec. 16; about $3.2 million over five years); https://sabr.org/bioproj/person/catfish-hunter/ (Seitz ruled Dec. 16; $3.2 million over five years; 1975: 23 wins, 328 IP; Finley coined ‘Catfish’).",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 20
+  },
+  {
+    "date": "2027-01-23",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[0]",
+        "problem": "‘caught for seven World Series champions’ isn’t literally true. Dickey debuted on Aug. 15, 1928 and caught 10 games for the 1928 champions, though he only watched that World Series. So he caught for eight title teams and won seven Series as a player. A stickler could object either way, so the hint should use the standard phrasing.",
+        "evidence": "https://sabr.org/bioproj/person/bill-dickey/ (debuted Aug. 15, 1928, played 10 games that year, ‘was a spectator’ as the Yankees swept the Cardinals; played in eight Series and won seven); https://www.mlb.com/yankees/history/retired-numbers (‘handled Yankee pitching staffs on eight World Series teams, winning seven championships’).",
+        "suggested_fix": "He debuted with the Yankees in 1928 and went on to play in eight World Series, winning seven."
+      }
+    ],
+    "checked_claims": 18
+  },
+  {
+    "date": "2027-01-24",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "None, but here is the nuance behind it. SABR says the colonel rank came with his appointment as aide-de-camp to Governor David Hill, after he joined a National Guard regiment in 1886. The Hall says he became ‘a colonel in the Seventh Regiment of the National Guard.’ ‘A title from his National Guard days’ is true under both accounts.",
+        "evidence": "https://sabr.org/bioproj/person/jacob-ruppert/ (joined the National Guard in 1886; aide-de-camp to Gov. Hill, ‘given the rank of colonel, a largely ceremonial title’; four terms in Congress; bought the club January 1915; 10 pennants and seven titles; died Jan. 13, 1939); https://baseballhall.org/hall-of-famers/ruppert-jacob (Seventh Regiment colonel; four terms; Ruth for ‘a record’ price; 1923 stadium and Huston buyout). Hall election: https://www.si.com/mlb/2012/12/03/deacon-white-hank-oday-jacob-ruppert-pre-integration-hall-of-fame and https://www.mlb.com/news/hank-oday-jacob-ruppert-deacon-white-elected-to-baseball-hall-of-fame/c-40499080 (Pre-Integration Era Committee, Dec. 3, 2012).",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 19
+  },
+  {
+    "date": "2027-01-25",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "choices",
+        "problem": "The question asks ‘Which left-hander…’, but Roger Clemens and David Cone are right-handers. The question itself rules them out, so they aren’t plausible picks. Replace them with Yankees left-handers who are definitely wrong. CC Sabathia and David Wells both have fewer than 12 postseason wins: B-R’s top 10 ends at 11 and neither is in it.",
+        "evidence": "https://www.baseball-reference.com/postseason/Playoffs_pitching.shtml (career postseason wins: Pettitte 19, Verlander 17, Smoltz 15, Glavine 14, Kershaw 13, Clemens 12, Foster 12, then Maddux, Cole and Schilling with 11; neither Sabathia nor Wells is in the top 10).",
+        "suggested_fix": "[\"Andy Pettitte\", \"Whitey Ford\", \"CC Sabathia\", \"David Wells\"]"
+      },
+      {
+        "field": "question",
+        "problem": "None: I re-verified the record independently. B-R’s leaderboard includes the 2026 postseason (its menu links the 2026 World Series, Rays vs. Brewers) and shows Pettitte 19, Verlander 17. Verlander’s 2026 Tigers went 76–86 and missed the playoffs, and he said he would retire after 2026. Pettitte’s postseason line is 19–11 in 44 starts, with 2005 Houston 1–1, so 18 Yankees wins.",
+        "evidence": "https://www.baseball-reference.com/postseason/Playoffs_pitching.shtml (site updated Dec. 11, includes 2026); https://www.baseball-reference.com/players/p/pettian01.shtml (postseason 19–11, 44 GS, 2005 HOU 1–1); https://www.mlb.com/yankees/history/retired-numbers (18–10 in 40 postseason starts as a Yankee; won all three 2009 clinchers); https://www.espn.com/mlb/story/_/id/49307720/tigers-justin-verlander-retire-2026-season (Verlander retiring after 2026). Photo check: Pettitte started at Baltimore on Aug. 31, 2009 (https://www.baseball-reference.com/players/gl.fcgi?id=pettian01&t=p&year=2009), so the alt text is correct.",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 18
+  },
+  {
+    "date": "2027-01-26",
+    "verdict": "pass",
+    "issues": [],
+    "checked_claims": 17
+  },
+  {
+    "date": "2027-01-27",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "story[2]",
+        "problem": "None, with one note. MLB.com says No. 21 was assigned to O’Neill by the Reds in 1985 and that Clemente is why it became special to him. The draft says only that ‘the number meant something to him,’ which fits. ‘Boyhood idol’ is Baseball Almanac’s wording; SABR says he ‘took a shine to’ Clemente at that first game in 1970.",
+        "evidence": "https://www.mlb.com/yankees/news/paul-o-neill-yankees-no-21-retired (Steinbrenner gave him the ‘Warrior’ nickname; .303 as a Yankee; No. 21 ‘assigned to him when he joined the Reds in 1985’; first game at Crosley Field with Clemente in the background); https://sabr.org/bioproj/person/paul-oneill/ (Nov. 3, 1992 trade for Kelly; 1994 .359; in 2001 WS Game 5 the fans chanted as the top of the 9th began and he ‘doffed his cap’; Crosley Field, summer 1970, ‘took a shine to’ Clemente); https://www.baseball-almanac.com/players/player.php?p=oneipa01 (Steinbrenner: ‘the ultimate warrior’; ‘boyhood idol’).",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 19
+  },
+  {
+    "date": "2027-01-28",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "choices",
+        "problem": "Tommy John wasn’t on the 1978 Yankees. He pitched for the Dodgers that year, against the Yankees in the World Series, and joined New York in 1979. The brief requires every wrong choice to be on the team that season. Ken Holtzman is a left-hander who pitched for the 1978 Yankees (1–0) before his June trade to the Cubs.",
+        "evidence": "https://www.baseball-reference.com/teams/NYY/1978.shtml (the 1978 staff includes Guidry L 25–3, Lyle L 9–3, Gullett L 4–2, Holtzman L 1–0 and Lindblad L 0–0; Tommy John isn’t listed); https://www.baseball-reference.com/teams/NYY/1979-uniform-numbers.shtml (Tommy John wore 25 for the 1979 Yankees).",
+        "suggested_fix": "[\"Ron Guidry\", \"Ken Holtzman\", \"Don Gullett\", \"Sparky Lyle\"]"
+      },
+      {
+        "field": "media[1].alt",
+        "problem": "Small point: the source caption doesn’t say the photo was taken ‘before’ the game. It says only that the Yankees were in town to play Florida State and that rain stopped the game after one inning.",
+        "evidence": "https://commons.wikimedia.org/wiki/File:Florida_Governor_Bob_Graham_wearing_a_New_York_Yankees_uniform.jpg (dated 1980-03-28: ‘Ron Guidry, left, and Florida Governor Bob Graham converse about the finer arts of pitching. The Yankees were in town for a baseball game with the Florida State University Seminoles’; source https://www.floridamemory.com/items/show/19398).",
+        "suggested_fix": "Ron Guidry (left) talks pitching with Florida Governor Bob Graham, who is wearing a Yankees uniform, when the Yankees visited Florida State for an exhibition game in March 1980"
+      }
+    ],
+    "checked_claims": 20
+  },
+  {
+    "date": "2027-01-29",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "media[0]",
+        "problem": "The notes asked whether the off-topic video is fair to use. It is. It shows the moment the story’s second paragraph sets up as Winfield’s answer to ‘Mr. May’: an October game-winner in the 11th inning, Oct. 24, 1992. It comes from MLB’s official channel and runs 57 seconds. The Yankees-era photo with Jeter balances it. If you’d rather the first thing on screen be a Yankees image, list the photo first.",
+        "evidence": "oEmbed 200, title ‘1992 WS Gm6: Winfield gives Jays the lead’, MLB channel. Its description reads: ‘10/24/92: Dave Winfield two-run double gives the Blue Jays a 4-3 lead in the 11th inning of Game 6.’",
+        "suggested_fix": "Optional: swap the two media items so the Dodger Stadium photo with Jeter comes first. No wording change needed."
+      },
+      {
+        "field": "choices",
+        "problem": "None. All three wrong choices were on the 1985 Yankees. SABR dates the remark to Sept. 15, 1985 at Yankee Stadium and quotes it in full.",
+        "evidence": "https://www.baseball-reference.com/teams/NYY/1985.shtml (Baylor DH, 142 G; Griffey LF, 127 G; Henderson CF, 143 G; Winfield RF, 155 G); https://sabr.org/bioproj/person/dave-winfield/ (‘Where is Reggie Jackson? We need a Mr. October or a Mr. September. Winfield is Mr. May.’ Sept. 15, 1985; contract Dec. 15, 1980, 10 years, $23.3M; 1-for-22 in the 1981 WS; 6-feet-6; 3,000th hit Sept. 16, 1993 with Minnesota; elected 2001); https://www.espn.com/page2/s/list/steinbrenner.html (same quote attributed to Steinbrenner).",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 22
+  },
+  {
+    "date": "2027-01-30",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "question",
+        "problem": "‘right before George Steinbrenner was banned’ isn’t literally true. Commissioner Fay Vincent imposed the ban on July 30, 1990, and ordered Steinbrenner to step down as general partner by Aug. 20. Steinbrenner named Michael GM on Aug. 20, three weeks after the ruling, as his last official act before the ban took effect. A fan who remembers the July 30 headlines could call the question wrong. (SABR’s Michael bio gives ‘early 1990’ for the appointment, which is wrong. AP and SABR’s Hardy Peterson bio both give Aug. 20.)",
+        "evidence": "https://www.si.com/mlb/2017/09/07/ap-bba-obit-michael (AP: reinstated as GM ‘Aug. 20, 1990, the last day before Steinbrenner started serving a suspension’); https://sabr.org/bioproj/person/hardy-peterson/ (‘On August 20, 1990, Steinbrenner, in his last official move before a supposed lifetime ban from baseball … made Gene Michael general manager’); https://www.thecrimson.com/article/1990/7/31/steinbrenner-ordered-to-quit-pnew-york-george/ (July 31, 1990 wire report: Vincent’s ruling of the day before orders him to resign as general partner); https://thisdayinbaseball.com/in-a-surprisingly-harsh-ruling-commissioner-fay-vincent-orders-yankees-owner-george-steinbrenner-to-resign-as-the-clubs-general-partner-by-august-20th-and-ban/ (July 30 ruling, resign by Aug. 20).",
+        "suggested_fix": "In August 1990, in his last official move before his ban from running the Yankees took effect, George Steinbrenner named a general manager who held on to the team’s best prospects and built the core of the late-’90s dynasty. Who was he?"
+      },
+      {
+        "field": "story",
+        "problem": "None. Verified, with no changes needed: Michael was a Yankees shortstop 1968–74 and managed the club in 1981 and 1982. He kept Jeter, Williams, Posada, Rivera and Pettitte and turned down trade requests for them. He got O’Neill for Kelly. He left the GM job after 1995 and Bob Watson succeeded him. ‘Stick’ came from his slight build. The Bernie story is worded so it’s true under every version.",
+        "evidence": "https://sabr.org/bioproj/person/gene-michael/ (shortstop 1968–74; managed 1981 and 1982; ‘hung onto’ the core; refused deals for Pettitte, Rivera and Posada; Kelly-for-O’Neill; left after 1995, Watson hired; ‘Stick’ for slight build); https://www.si.com/mlb/2017/09/07/ap-bba-obit-michael (GM until October 1995; Watson, then Cashman; developed Jeter, Williams, Rivera, Posada and Pettitte).",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 19
+  },
+  {
+    "date": "2027-01-31",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "‘The number was meant to put him next in line’ states the Yankees’ intent as fact. The sources describe how people read the number, not what the club decided. SABR calls it an ‘implication’, and yankeenumbers.com says he ‘was seen as the next in line.’ SPEC rule 6 forbids treating lore as fact.",
+        "evidence": "https://sabr.org/bioproj/person/mickey-mantle/ (Pete Sheehy issued No. 6 at spring training, ‘the implication being that Mantle was expected to be the next great Yankee’); https://www.yankeenumbers.com/1518/MickeyMantle (‘was seen as the next in line for Yankee greatness after Babe Ruth (#3), Lou Gehrig (#4) and Joe DiMaggio (#5)’).",
+        "suggested_fix": "Many saw the number as putting him next in line after Babe Ruth (3), Lou Gehrig (4) and Joe DiMaggio (5)."
+      },
+      {
+        "field": "story[0]",
+        "problem": "Same problem, softer: ‘the message was clear’ suggests the team deliberately sent a message, but the sources call it an implication.",
+        "evidence": "Same as hints[1]. The debut is confirmed: April 17, 1951, vs. Boston at Yankee Stadium (https://www.baseball-reference.com/players/m/mantlmi01.shtml; SABR).",
+        "suggested_fix": "The Yankees gave the 19-year-old his number in spring training of 1951, and many took it as a sign he was expected to be the next great Yankee. Mantle debuted on April 17 against the Red Sox at Yankee Stadium."
+      },
+      {
+        "field": "choices",
+        "problem": "None. 9, 17 and 1 are definitely wrong. Mantle wore only No. 6 (1951) and No. 7 (1951–68, plus 1970 as a coach). The ‘+1’ next to his numbers on B-R is unexplained, but no source lists a third number. Packing the clothes, the late-August recall in No. 7, and the 1969 and 2014 retirements all check out.",
+        "evidence": "https://www.yankeenumbers.com/1518/MickeyMantle (6 in 1951; 7 1951–68 and 1970 as a coach); https://sabr.org/bioproj/person/mickey-mantle/ (Mutt ‘proceeded to pack up Mantle’s belongings’; recalled ‘by late August’ and assigned No. 7); https://baseballhall.org/discover-more/stories/baseball-history/character-courage-cooperstown (by Mantle’s recollection his father began packing his clothes); https://www.mlb.com/yankees/history/retired-numbers (No. 7 retired 1969; No. 6, Torre, 2014).",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 17
+  }
+]

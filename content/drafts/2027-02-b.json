@@ -1,0 +1,314 @@
+[
+  {
+    "date": "2027-02-11",
+    "level": "Medium",
+    "category": "Name the player",
+    "question": "In December 1995, the Yankees traded pitcher Sterling Hitchcock and third baseman Russ Davis to the Seattle Mariners for the first baseman who would take over from Don Mattingly. Who was he?",
+    "answer": "Tino Martinez",
+    "accept": [
+      "tino martinez",
+      "martinez",
+      "tino",
+      "constantino martinez"
+    ],
+    "hints": [
+      "He was born in Tampa, Florida, and had hit 31 home runs for Seattle in 1995.",
+      "In Game 1 of the 1998 World Series, he hit a grand slam off San Diego’s Mark Langston."
+    ],
+    "choices": [
+      "Tino Martinez",
+      "Cecil Fielder",
+      "Will Clark",
+      "John Olerud"
+    ],
+    "story": [
+      "Seattle also sent pitchers Jeff Nelson and Jim Mecir to New York. Tino had big shoes to fill, and in 1997 he hit 44 homers, drove in 141 runs and finished second to Ken Griffey Jr. in the MVP voting.",
+      "His 1998 slam came one pitch after a borderline 2–2 pitch was called a ball. Three years later, in Game 4 of the 2001 World Series, he hit a two-out, two-run homer off Arizona’s Byung-Hyun Kim in the 9th to tie the game."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "FsP21Taiu0E",
+        "title": "WS1998 Gm1: Tino hits a grand slam in the seventh"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.spokesman.com/stories/1995/dec/07/its-finally-a-done-deal-ms-trade-tino-to-yanks/",
+        "supports": "trade: Martinez, Nelson, Mecir to NY for Hitchcock and Davis; Martinez replacing Mattingly; 1995: .293, 31 HR, 111 RBI"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/players/trades.php?p=martiti02",
+        "supports": "trade with Mecir and Nelson to the Yankees for Russ Davis and Sterling Hitchcock"
+      },
+      {
+        "url": "https://www.mlb.com/cut4/22-years-ago-the-yankees-acquired-tino-martinez-from-the-mariners-c262834274",
+        "supports": "trade terms; replacing Mattingly; 1997: 44 HR, 141 RBI, second in MVP voting to Griffey; game-tying two-run HR off Kim in the 9th of 2001 WS Game 4"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/m/martiti02.shtml",
+        "supports": "born in Tampa, FL; 1995: 31 HR; 1997: 44 HR, 141 RBI, MVP-2"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/tino-martinez/",
+        "supports": "born December 7, 1967, in Tampa, FL (stub page)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/awards/awards_1997.shtml",
+        "supports": "1997 AL MVP: Griffey 1st, Martinez 2nd"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1998/B10170NYA1998.htm",
+        "supports": "1998 WS Game 1: Martinez grand slam off Langston with 2 out in the 7th; Yankees won 9–6"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/october-17-1998-greg-vaughn-homers-twice-and-tony-gwynn-once-but-yankees-rally-to-beat-padres-in-world-series-opener/",
+        "supports": "borderline 2–2 pitch from Langston called a ball; slam came on the next pitch"
+      },
+      {
+        "url": "https://www.mlb.com/news/tino-martinez-recalls-yankees-dynasty-c267270982",
+        "supports": "first year taking over for Mattingly at first; 2–2 pitch called a ball, next pitch into the upper deck off Langston"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2001/B10310NYA2001.htm",
+        "supports": "2001 WS Game 4: with two outs in the 9th, Martinez homered off Kim scoring O’Neill to tie 3–3"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/f/fieldce01.shtml",
+        "supports": "wrong choice: Cecil Fielder was with Detroit in 1995 (joined the Yankees by a July 1996 trade)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/c/clarkwi02.shtml",
+        "supports": "wrong choice: Will Clark played first base for Texas in 1995"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/o/oleruj01.shtml",
+        "supports": "wrong choice: John Olerud played first base for Toronto in 1995"
+      }
+    ],
+    "notes": "Trade date: Baseball Almanac and MLB.com say Dec. 7, 1995, but the Spokesman-Review says the deal was completed late Wednesday (Dec. 6), so the question says only “December 1995.” Mattingly sat out 1996 and formally retired in 1997, so the question says “take over from,” not “replace the retired.” Dollar figure of Tino’s contract left out of the story (only one solid source)."
+  },
+  {
+    "date": "2027-02-12",
+    "level": "Medium",
+    "category": "Name the player",
+    "question": "On November 27, 1972, the Yankees sent four young players, including outfield prospect Charlie Spikes, to Cleveland for catcher Jerry Moses and a third baseman who would play 11 seasons in the Bronx. Who was he?",
+    "answer": "Graig Nettles",
+    "accept": [
+      "graig nettles",
+      "nettles",
+      "puff"
+    ],
+    "hints": [
+      "He led the American League with 32 home runs in 1976.",
+      "His diving stops at third base saved Ron Guidry and the Yankees in Game 3 of the 1978 World Series."
+    ],
+    "choices": [
+      "Graig Nettles",
+      "Sal Bando",
+      "Aurelio Rodríguez",
+      "Bill Melton"
+    ],
+    "story": [
+      "Cleveland got John Ellis, Jerry Kenney, Charlie Spikes and Rusty Torres. Nettles manned third base in the Bronx from 1973 through 1983 and won World Series rings in 1977 and 1978.",
+      "In March 1984 the Yankees traded him to the Padres in his hometown, San Diego. That October he was back in the World Series, against Detroit, with Padres teammate Steve Garvey, one of the Dodgers he’d robbed in 1978."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "8hZKwCd3RDE",
+        "title": "1978 WS Gm3: Nettles saves two runs with a great play"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/players/n/nettlgr01.shtml",
+        "supports": "Nov. 27, 1972 trade (with Moses for Ellis, Kenney, Spikes, Torres); March 30, 1984 trade to San Diego; born in San Diego; nickname Puff; 1976 AL HR leader"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/players/trades.php?p=nettlgr01",
+        "supports": "11-27-1972 trade terms; 03-30-1984 trade to San Diego"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/october-13-1978-graig-nettles-defense-leads-yankees-in-game-three-win/",
+        "supports": "Nov. 27, 1972 trade terms; Game 3 1978 WS: diving stops robbing Reggie Smith, Steve Garvey and Davey Lopes; Yankees won 5–1"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/graig-nettles/",
+        "supports": "trade terms; 11 seasons in the Bronx; led AL with 32 HR in 1976; 1977 and 1978 champions; traded to San Diego March 30, 1984; born in San Diego; 1984 Padres with Garvey lost the World Series to Detroit"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1978/B10130NYA1978.htm",
+        "supports": "1978 WS Game 3: Yankees 5, Dodgers 1; Guidry the winning pitcher"
+      },
+      {
+        "url": "https://www.thecrimson.com/article/1978/10/14/yanks-and-guidry-win-game-three/",
+        "supports": "Game 3: Guidry win, Nettles’ fielding saved runs"
+      },
+      {
+        "url": "https://www.mlbtraderumors.com/2012/04/this-date-in-transactions-history-graig-nettles.html",
+        "supports": "1984 trade to San Diego; Nettles a San Diego native"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1984_WS.shtml",
+        "supports": "Nettles and Garvey played for San Diego against Detroit in the 1984 World Series"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/OAK/1972.shtml",
+        "supports": "wrong choice: Sal Bando was Oakland’s third baseman in 1972"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/DET/1972.shtml",
+        "supports": "wrong choice: Aurelio Rodríguez was Detroit’s third baseman in 1972"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/CHW/1972.shtml",
+        "supports": "wrong choice: Bill Melton was a White Sox third baseman in 1972"
+      }
+    ],
+    "notes": "Left out of the story: why the trade to San Diego happened (his book “Balls”). SABR says the book was released before spring training 1984; MLB Trade Rumors says Steinbrenner got a sneak preview, so the timing is murky. Also left out the 1982 captaincy (only one source checked)."
+  },
+  {
+    "date": "2027-02-13",
+    "level": "Hard",
+    "category": "Name the pitcher",
+    "question": "In March 1973, at spring training, two Yankees pitchers revealed that they had swapped families and homes. One was Mike Kekich. Who was the other?",
+    "answer": "Fritz Peterson",
+    "accept": [
+      "fritz peterson",
+      "peterson",
+      "fritz",
+      "fred peterson"
+    ],
+    "hints": [
+      "Like Kekich, he was a left-hander, and he won 20 games for the Yankees in 1970.",
+      "He started the Yankees’ last game before Yankee Stadium closed for its 1974–75 renovation, on September 30, 1973."
+    ],
+    "choices": [
+      "Fritz Peterson",
+      "Mel Stottlemyre",
+      "Steve Kline",
+      "Sparky Lyle"
+    ],
+    "story": [
+      "The two pitchers were close friends, and the swap had begun in 1972. It went two different ways: Kekich and Marilyn Peterson soon split up, but Fritz and Susanne Kekich married in 1974 and stayed together for the rest of his life.",
+      "The Yankees traded Kekich to Cleveland that June. In April 1974, Peterson went to Cleveland too, in a seven-player deal that brought Chris Chambliss to the Bronx."
+    ],
+    "media": [],
+    "sources": [
+      {
+        "url": "https://sabr.org/bioproj/person/fritz-peterson/",
+        "supports": "swap began in 1972 and was announced in March 1973; Kekich and Marilyn Peterson had split; Peterson married Susanne Kekich; 20 wins and All-Star in 1970; started the last game at the old Yankee Stadium; traded to Cleveland April 26, 1974 with three other pitchers"
+      },
+      {
+        "url": "https://www.espn.com/blog/sweetspot/post/_/id/55522/throwback-thursday-wife-swap",
+        "supports": "swap occurred in 1972 and was made public at spring training 1973; Kekich traded to Cleveland in June"
+      },
+      {
+        "url": "https://tht.fangraphs.com/tht-live/40th-anniversary-kekich-peterson-wife-swap-story/",
+        "supports": "made public March 1973; Kekich and Marilyn never married and broke up; Peterson and Susanne married; Peterson traded to Cleveland in early 1974 in the Chambliss deal"
+      },
+      {
+        "url": "https://time.com/archive/6840788/the-sexes-switch-pitchers/",
+        "supports": "March 1973 disclosure of the swap between Kekich and Peterson families"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/39932497/former-yankees-20-game-winner-fritz-peterson-dies-82",
+        "supports": "1970 All-Star and 20-game winner; 1973 spring training announcement; Susanne Kekich married Peterson in 1974 in a union that lasted until his death"
+      },
+      {
+        "url": "https://sports.yahoo.com/yankees-pitcher-fritz-peterson-infamous-for-trading-wives-with-a-teammate-dies-at-82-161401164.html",
+        "supports": "disclosed trade of families and homes at spring training 1973; married Susanne in 1974 and stayed together until his death; 1970 20 wins and All-Star"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/p/peterfr01.shtml",
+        "supports": "throws left; April 26, 1974: traded with Beene, Buskey and Kline to Cleveland for Chambliss, Tidrow and Upshaw"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/k/kekicmi01.shtml",
+        "supports": "Kekich throws left; traded to Cleveland June 12, 1973"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1973/B09300NYA1973.htm",
+        "supports": "Sept. 30, 1973 at Yankee Stadium: Peterson started; Detroit won 8–5"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1974.shtml",
+        "supports": "Yankees played 1974 home games at Shea Stadium during the renovation"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1973.shtml",
+        "supports": "wrong choices: Stottlemyre, Kline and Lyle were all 1973 Yankees pitchers"
+      }
+    ],
+    "notes": "Announcement date verified only to the month. ESPN and the Daily Beast say March 4, 1973; The Hardball Times and others say March 5; Murray Chass’s NYT story ran March 6. Sources disagree, so the question says only “March 1973.” Kept tasteful: no quotes, no details about the couples beyond who married whom. Peterson died Oct. 19, 2023 (announced April 2024), so the story says “for the rest of his life” rather than giving a year. When the swap started is disputed (summer vs. October 1972), so the story says only “in 1972.”"
+  },
+  {
+    "date": "2027-02-14",
+    "level": "Stumper",
+    "category": "Name the player",
+    "question": "On July 21, 1988, the Yankees traded young outfielder Jay Buhner to the Seattle Mariners for a veteran slugger. Who did the Yankees get?",
+    "answer": "Ken Phelps",
+    "accept": [
+      "ken phelps",
+      "phelps",
+      "kenneth phelps"
+    ],
+    "hints": [
+      "He was a left-handed slugger who had been born in Seattle.",
+      "His first name was Ken. Years later on Seinfeld, Frank Costanza screamed at George Steinbrenner about this trade."
+    ],
+    "choices": [
+      "Ken Phelps",
+      "Alvin Davis",
+      "Jim Presley",
+      "Steve Balboni"
+    ],
+    "story": [
+      "The Yankees also sent two minor leaguers to Seattle. Buhner hit 307 home runs for the Mariners. Phelps hit 17 in 131 games for the Yankees before they traded him to Oakland in August 1989, and he got a World Series ring with the A’s that fall.",
+      "On Seinfeld, the Steinbrenner character answered Frank’s rant by saying his baseball people loved Phelps’s bat. A twist: the Yankees had drafted Phelps in the first round back in January 1974, but he didn’t sign."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "4kKRzjwQx0w",
+        "title": "Buhner, Phelps on '88 trade, 'Seinfeld' fame"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/players/p/phelpke01.shtml",
+        "supports": "July 21, 1988 trade for Buhner, Rick Balabon and a PTBNL (Troy Evers); Aug. 30, 1989 trade to Oakland; drafted by the Yankees in the 1st round of the January 1974 draft but did not sign; bats left; born in Seattle; NYY: 10 HR in 45 G (1988), 7 HR in 86 G (1989)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/b/buhneja01.shtml",
+        "supports": "trade terms; Buhner’s Seattle HR by season sum to 307"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/players/trades.php?p=phelpke01",
+        "supports": "1974 Yankees 1st-round pick (11th overall), did not sign; July 21, 1988 trade; Aug. 30, 1989 trade to Oakland"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/ken-phelps/",
+        "supports": "born August 6, 1954 in Seattle (stub page)"
+      },
+      {
+        "url": "https://www.cbssports.com/mlb/news/watch-jay-buhner-and-ken-phelps-reminisce-about-trade-and-seinfeld/",
+        "supports": "Seinfeld episode “The Caddy”; Buhner 307 HR for Seattle; Phelps a left-handed power hitter; World Series ring with Oakland in 1989"
+      },
+      {
+        "url": "https://www.seinfeldscripts.com/TheCaddy.html",
+        "supports": "transcript: Frank’s rant about the Buhner trade; Steinbrenner says his baseball people love Phelps’ bat"
+      },
+      {
+        "url": "https://tvquot.es/seinfeld/the-caddy/2/",
+        "supports": "same scene from The Caddy (used for paraphrase only)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/SEA/1988.shtml",
+        "supports": "wrong choices: Alvin Davis, Jim Presley and Steve Balboni all played for the 1988 Mariners"
+      }
+    ],
+    "notes": "Seinfeld line paraphrased, not quoted: transcripts disagree on Frank’s numbers (30 vs. 35 home runs). The Steinbrenner character was voiced by Larry David; not mentioned. Wrong choice Steve Balboni: he was a 1988 Mariner and came back to the Yankees from Seattle in a separate 1989 trade, so he is definitely wrong for this deal but could look tempting. The minor leaguer’s name is spelled Rick (B-R) or Rich (Baseball Almanac) Balabon, so the story doesn’t name him."
+  }
+]

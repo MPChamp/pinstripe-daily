@@ -18,6 +18,7 @@ The project folder is `/Users/michaelspirk/Documents/Dad Yankee Trivia Game`.
    - **(g) Check the media:**
      - For each YouTube id, run the oEmbed curl from SPEC.md. It must return HTTP 200, and the title must match the moment.
      - Each image must exist in `site/media/` and show the right subject: open it with Read. Its license must be free and its credit present.
+   - **(g2) Check for give-aways across days:** search content/season/ and the other drafts for this day's answer. Also check whether this day's hints or story print an answer listed later in content/topics.md. Report every collision.
    - **(h) Read the notes:** take special care with anything flagged in a day's `"notes"`.
 
 3. Write your report to the check file named in your prompt as a JSON array:
