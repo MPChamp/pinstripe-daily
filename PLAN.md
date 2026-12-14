@@ -51,6 +51,7 @@ A daily Yankees trivia game for Dad, built as a website he adds to his iPhone an
 - [x] Christmas morning welcome note (keep the current one).
 - [x] Hosting account (GitHub: MPChamp).
 - [ ] Dad's birthday, plus any games he went to or family Yankees memories to turn into questions. These can be added any time, even after launch.
+- [ ] A short Father's Day note (June 20, 2027), shown above that day's question. The question is about Yogi managing his son.
 - [ ] An idea for the Dec 31, 2027 finale question.
 - [ ] Name: keep "Pinstripe Daily" or personalize it.
 

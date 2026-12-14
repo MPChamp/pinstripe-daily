@@ -1,0 +1,277 @@
+[
+  {
+    "date": "2027-02-01",
+    "level": "Easy",
+    "category": "Name the player",
+    "question": "In February 2004, the Yankees sent Alfonso Soriano and a player to be named later to Texas for the reigning American League MVP, a shortstop who agreed to move to third base because Derek Jeter was staying at short. Who was he?",
+    "answer": "Alex Rodriguez",
+    "accept": [
+      "alex rodriguez",
+      "rodriguez",
+      "a-rod",
+      "arod",
+      "alex"
+    ],
+    "hints": [
+      "That winter, a deal that would have sent him to the Red Sox fell apart.",
+      "He had worn No. 3 with Texas, but the Yankees had retired that number for Babe Ruth, so he switched to No. 13."
+    ],
+    "choices": [
+      "Alex Rodriguez",
+      "Nomar Garciaparra",
+      "Miguel Tejada",
+      "Edgar Rentería"
+    ],
+    "story": [
+      "The Yankees needed a third baseman because Aaron Boone, their 2003 ALCS hero, had torn up his knee playing pickup basketball. Texas also agreed to pay $67 million of the $179 million left on A-Rod’s record 10-year, $252 million contract.",
+      "Texas got to pick the player to be named from a pool of Yankees prospects that included Robinson Canó. The Rangers chose shortstop Joaquín Árias. A-Rod went on to win AL MVP awards as a Yankee in 2005 and 2007."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-02-01-alex-rodriguez.jpg",
+        "alt": "Alex Rodriguez, wearing No. 13, throws from third base for the Yankees at Camden Yards in 2008",
+        "credit": "Photo: Keith Allison, CC BY-SA 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Alex_Rodriguez_throwing_ball_against_Orioles_5-28-08.jpg"
+      },
+      {
+        "type": "youtube",
+        "id": "r7dRGR9GDOA",
+        "title": "NYY@TB: A-Rod gets his first hit as a Yankee in Japan"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.espn.com/mlb/news/story?id=1735937",
+        "supports": "trade approved Feb 2004; Soriano plus a player to be named from a pool of five prospects (Baseball America listed Arias and Cano among them); Texas pays $67M of the $179M left on the $252M, 10-year deal; reigning AL MVP; moves from SS to 3B, replacing injured Boone, Jeter stays at short"
+      },
+      {
+        "url": "https://www.cbsnews.com/news/blockbuster-a-rod-trade-okd/",
+        "supports": "$67M of $179M left on his record $252M, 10-year contract; move to third replacing injured Boone; Jeter kept at short; Red Sox had hoped to get him; No. 13 reserved for him"
+      },
+      {
+        "url": "https://www.mlb.com/news/alex-rodriguez-yankees-trade-anniversary",
+        "supports": "Mike Lupica, MLB.com: Red Sox deal fell apart; Boone, the Game 7 ALCS home run hero, tore up his knee in a pickup basketball game; A-Rod agreed to move to third because of Jeter; No. 3 with Texas, No. 13 with the Yankees because Ruth had worn 3"
+      },
+      {
+        "url": "https://www.espn.com/mlb/news/story?id=1744985",
+        "supports": "Boone hurt his knee (torn ACL) in a pickup basketball game in January 2004, which set the stage for the A-Rod trade"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2003/B10160NYA2003.htm",
+        "supports": "2003 ALCS Game 7: Boone homered in the 11th to beat Boston 6–5"
+      },
+      {
+        "url": "https://www.mlbtraderumors.com/2009/11/trades-of-the-decade-arod-for-soriano.html",
+        "supports": "Feb 16, 2004 trade; Arias sent to complete it; $67M of $179M; Red Sox deal fell through when the MLBPA stepped in; moved to third because of Jeter; two MVP awards as a Yankee"
+      },
+      {
+        "url": "https://www.mlbtraderumors.com/2011/04/this-date-in-transactions-history-joaquin-arias.html",
+        "supports": "Texas chose Arias from a pool of five prospects that included Robinson Cano"
+      },
+      {
+        "url": "https://www.cbssports.com/mlb/news/happy-10th-anniversary-a-rod-traded-to-yankees/",
+        "supports": "Red Sox deal had appeared to be in place and fell through; reigning AL MVP; two MVPs with the Yankees; Arias completed the deal April 23, 2004"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/r/rodrial01.shtml",
+        "supports": "MVP 2003, 2005, 2007; Gold Gloves at SS 2002–03; uniform No. 3 with Texas 2001–03, No. 13 with the Yankees; 2004 played 3B"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2004/B03300TBA2004.htm",
+        "supports": "media check: A-Rod's first regular-season game as a Yankee, March 30, 2004 at the Tokyo Dome, playing third, one hit (a double)"
+      }
+    ],
+    "notes": "The exact date varies by source (agreement announced around Feb 14–15, official/introduced Feb 16–17), so the question says only February 2004. Avoided 'only reigning MVP ever traded' claims. Wrong choices were all AL/NL shortstops in 2003; none was traded to the Yankees."
+  },
+  {
+    "date": "2027-02-02",
+    "level": "Easy",
+    "category": "Name the player",
+    "question": "In December 2022, the Yankees re-signed their star slugger to a nine-year, $360 million contract and named him the 16th captain in team history, the first since Derek Jeter. Who is he?",
+    "answer": "Aaron Judge",
+    "accept": [
+      "aaron judge",
+      "judge"
+    ],
+    "hints": [
+      "He grew up in Linden, California, and the Giants and Padres both tried to sign him that winter.",
+      "That season he hit 62 home runs, breaking Roger Maris’s American League record."
+    ],
+    "choices": [
+      "Aaron Judge",
+      "Giancarlo Stanton",
+      "Anthony Rizzo",
+      "Gleyber Torres"
+    ],
+    "story": [
+      "Hal Steinbrenner closed the deal while on vacation in Italy. He pulled over at a highway rest area to call Judge and offer the ninth year he wanted.",
+      "Derek Jeter sat beside Judge at the Yankee Stadium press conference. The captains before him include Lou Gehrig, Thurman Munson, Ron Guidry, Don Mattingly and Jeter."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "3806p-fDJSM",
+        "title": "Aaron Judge becomes 16th Captain of New York Yankees"
+      },
+      {
+        "type": "image",
+        "src": "media/2027-02-02-aaron-judge.jpg",
+        "alt": "Aaron Judge in the Yankees’ home pinstripes in the outfield, May 2023",
+        "credit": "Photo: Doc Cardio, CC BY-SA 4.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Judge_2023.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/35297571/yankees-name-aaron-judge-16th-captain-franchise-history",
+        "supports": "Dec 21, 2022: 16th captain, first since Jeter (2003–14); nine years, $360M; Giants and Padres offers; full list of previous captains"
+      },
+      {
+        "url": "https://www.mlb.com/news/aaron-judge-news-conference-yankees-new-contract",
+        "supports": "captaincy vacant since Jeter; Jeter on hand at the Yankee Stadium press conference; Steinbrenner offered the ninth year by phone from a highway rest area in Italy; Judge a product of Linden, Calif.; Giants and Padres interest; 62 homers broke Maris's AL record; Judge's list of past captains (Munson, Gehrig, Guidry, Randolph, Jeter, Mattingly)"
+      },
+      {
+        "url": "https://sports.ksl.com/mlb/aaron-judge-becomes-yanks-captain-with-derek-jeter-at-side/496944",
+        "supports": "AP: Jeter beside Judge on the dais; 16th captain; nine years, $360M; Steinbrenner on vacation in Italy, called from a highway rest area and raised the offer to nine years; Giants and Padres; reigning AL MVP; AL-record 62 homers; earlier captains Munson, Nettles, Randolph, Guidry, Mattingly, Jeter"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/j/judgeaa01.shtml",
+        "supports": "Linden HS (Linden, CA); 62 HR in 2022; 2022 AL MVP"
+      }
+    ],
+    "notes": "Question says 'slugger' rather than 'right fielder' because Judge played mostly center field in 2022. Steinbrenner first texted Judge, then called; the story says only that he called, which every source agrees on. Image is the Commons file described as Aaron Judge in May 2023; no jersey number is visible, so the checker may prefer to drop it and keep only the video."
+  },
+  {
+    "date": "2027-02-03",
+    "level": "Medium",
+    "category": "Name the pitcher",
+    "question": "In December 2019, the Yankees gave a free-agent ace a nine-year, $324 million contract, at the time the largest ever for a pitcher. Who was he?",
+    "answer": "Gerrit Cole",
+    "accept": [
+      "gerrit cole",
+      "cole"
+    ],
+    "hints": [
+      "The Yankees had drafted him out of high school in 2008, but he went to UCLA instead.",
+      "He came over from the Houston Astros after striking out 326 batters in 2019."
+    ],
+    "choices": [
+      "Gerrit Cole",
+      "Stephen Strasburg",
+      "Zack Wheeler",
+      "Madison Bumgarner"
+    ],
+    "story": [
+      "Cole’s deal topped the seven-year, $245 million contract Stephen Strasburg had signed with Washington less than two days earlier. His $36 million a year was also a record for a pitcher.",
+      "As an 11-year-old at the 2001 World Series in Arizona, Cole held up a sign reading “Yankee Fan Today Tomorrow Forever.” He brought the same sign to his introductory press conference, and admitted another family at his hotel had actually made it."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "vwKQWtkBKH8",
+        "title": "Gerrit Cole displays childhood sign while being introduced by the Yankees | MLB on ESPN"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/28271369/sources-yankees-gerrit-cole-agree-record-9-year-324m-deal",
+        "supports": "record 9-year, $324M deal; surpasses Strasburg's deal (finalized that Monday) for most total money and AAV for a pitcher, $36M; drafted by Yankees 28th overall in 2008 but chose UCLA; 326 strikeouts in 2019"
+      },
+      {
+        "url": "https://www.cbssports.com/mlb/news/gerrit-cole-signs-with-yankees-for-record-breaking-324-million-deal/",
+        "supports": "richest ever signed by a pitcher; Strasburg (7 years, $245M) held the records for less than 48 hours; $36M AAV; Yankees drafted him out of high school; 20-5, 326 strikeouts with Houston in 2019"
+      },
+      {
+        "url": "https://www.mlb.com/yankees/news/gerrit-cole-yankees-deal",
+        "supports": "record-setting 9-year, $324M; surpasses Strasburg's 7-year, $245M; 28th overall pick in 2008, honored UCLA commitment; 326 strikeouts in 2019; sign at the 2001 World Series at age 11"
+      },
+      {
+        "url": "https://www.mlb.com/news/gerrit-cole-yankees-press-conference",
+        "supports": "brought the 2001 WS sign to his Dec 18, 2019 press conference; sign was made by another family staying on the same floor of the Ritz-Carlton in Phoenix, who left it with him"
+      },
+      {
+        "url": "https://www.ksl.com/article/sports/national/future-sign-cole-arrives-with-old-placard-of-yankees-fealty/46692669",
+        "supports": "AP: age 11, sign read 'Yankee Fan Today Tomorrow Forever', 2001 WS in Arizona; Cole said he didn't make it, another family gave it to him at the hotel; record $324M, about $36M a year"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/28326087/gerrit-cole-was-my-dream-pitch-yankees",
+        "supports": "sign at the 2001 World Series in Phoenix at 11; brought it to the news conference; record for a pitcher in total value and AAV; 2008 draft and UCLA"
+      }
+    ],
+    "notes": "Worded historically: Yoshinobu Yamamoto's 12-year, $325M deal (Dec 2023) later passed Cole's total, so no 'still the largest' claim. Sources differ on whether the sign photo was from Game 6 or Game 7, so the story says only 'the 2001 World Series in Arizona'. No 'right-hander' in the question so the lefty Bumgarner remains a fair choice; all three wrong choices were 2019–20 free-agent starters who signed elsewhere (Strasburg re-signed with Washington, Wheeler with Philadelphia, Bumgarner with Arizona)."
+  },
+  {
+    "date": "2027-02-04",
+    "level": "Medium",
+    "category": "Name the player",
+    "question": "In December 2017, the Yankees traded Starlin Castro and two prospects to the Miami Marlins for the reigning National League MVP, who had just hit 59 home runs. Who was he?",
+    "answer": "Giancarlo Stanton",
+    "accept": [
+      "giancarlo stanton",
+      "stanton",
+      "giancarlo",
+      "mike stanton"
+    ],
+    "hints": [
+      "Before agreeing to come to New York, he used his no-trade clause to turn down deals to the Giants and Cardinals.",
+      "In his first two big-league seasons, 2010 and 2011, he went by “Mike.”"
+    ],
+    "choices": [
+      "Giancarlo Stanton",
+      "Marcell Ozuna",
+      "Christian Yelich",
+      "Dee Gordon"
+    ],
+    "story": [
+      "His 59 homers and 132 RBIs were Marlins records. With Aaron Judge, who hit 52 as a rookie, the Yankees now had both of 2017’s 50-homer men.",
+      "In his first game as a Yankee, on Opening Day 2018 in Toronto, he homered twice in a 6–1 win. The deal echoed another Yankees blockbuster: in 2004 they had traded for reigning MVP Alex Rodriguez."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "2JDYnw1rlfY",
+        "title": "Stanton CRUSHES two home runs in his Yankees debut"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/players/s/stantmi03.shtml",
+        "supports": "Dec 11, 2017: traded by Miami to the Yankees for Starlin Castro, José Devers and Jorge Guzmán; 2017 NL MVP; played 2010–11 as Mike Stanton"
+      },
+      {
+        "url": "https://www.mlb.com/news/yankees-acquire-giancarlo-stanton-from-marlins-c263175874",
+        "supports": "Castro plus prospects Guzman and Devers; reigning NL MVP; Marlins records 59 HR and 132 RBI; Giants and Cardinals deals blocked by his no-trade clause; first reigning MVP traded since A-Rod in 2004"
+      },
+      {
+        "url": "https://www.baseballamerica.com/stories/yankees-acquire-giancarlo-stanton-from-marlins/",
+        "supports": "Castro, Guzman, Devers; reigning NL MVP with 59 HR and 132 RBI; he nixed a Giants deal; he and Judge combined for 111 HR in 2017"
+      },
+      {
+        "url": "https://www.mlbtraderumors.com/2017/12/yankees-to-acquire-giancarlo-stanton.html",
+        "supports": "Giants and Cardinals deals blocked with his no-trade clause; 59 HR; NL MVP; Judge the only other player with more than 50 homers in 2017"
+      },
+      {
+        "url": "https://www.espn.com/mlb/spring2012/story/_/id/7629838/spring-training-2012-mike-stanton-miami-marlins-wants-called-giancarlo-stanton",
+        "supports": "in 2012 the Marlins outfielder known as Mike Stanton asked to be called Giancarlo"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/j/judgeaa01.shtml",
+        "supports": "Judge 52 HR and AL Rookie of the Year in 2017"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2018/B03290TOR2018.htm",
+        "supports": "March 29, 2018 at Rogers Centre: Yankees 6, Blue Jays 1; Stanton 3-for-5 with 2 HR (1st off Happ, 9th off Clippard), 4 RBI"
+      },
+      {
+        "url": "https://mlb.nbcsports.com/2018/03/29/giancarlo-stanton-homers-twice-in-yankees-debut/",
+        "supports": "Stanton homered twice in his Yankees debut on Opening Day in Toronto"
+      },
+      {
+        "url": "https://www.espn.com/mlb/news/story?id=1735937",
+        "supports": "A-Rod was the reigning AL MVP when the Yankees traded for him in 2004"
+      }
+    ],
+    "notes": "Wrong choices are the other 2017 Marlins regulars traded that winter (Ozuna to St. Louis, Yelich to Milwaukee, Gordon to Seattle). 'mike stanton' is accepted because it was this player's name through 2011; note that a different Mike Stanton pitched in relief for the Yankees (1997–2002, 2005), but he can't fit a 2017 trade. Avoided the 'only reigning MVPs ever traded' count because sources word it differently."
+  }
+]

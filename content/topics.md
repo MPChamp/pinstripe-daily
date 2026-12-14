@@ -192,3 +192,74 @@ Number answers repeat across the year (for example "5"); that's fine as long as 
 | 2027-04-28 | Wed | Medium | Pope Benedict XVI | Celebrated Mass at Yankee Stadium, Apr 2008 (verify) |
 | 2027-04-29 | Thu | Medium | Muhammad Ali | Fought Ken Norton at Yankee Stadium, Sept 1976 |
 | 2027-04-30 | Fri | Medium | New York Giants | The NFL team that played at Yankee Stadium, 1956–73 (verify) |
+
+## May 2027: aces (pitchers, perfect games, no-hitters, closers)
+
+| Date | Day | Level | Answer | Angle |
+|---|---|---|---|---|
+| 2027-05-01 | Sat | Hard | Allie Reynolds | Threw two no-hitters in 1951 |
+| 2027-05-02 | Sun | Stumper | Dale Mitchell | Final out of Larsen's perfect game (called strike three) |
+| 2027-05-03 | Mon | Easy | Don Larsen | Perfect game, 1956 World Series |
+| 2027-05-04 | Tue | Easy | David Cone | Perfect game on Yogi Berra Day, July 18, 1999 |
+| 2027-05-05 | Wed | Medium | Montreal Expos | Cone's perfect-game opponent |
+| 2027-05-06 | Thu | Medium | Jim Abbott | No-hitter against Cleveland, Sept 4, 1993 |
+| 2027-05-07 | Fri | Medium | Dwight Gooden | No-hitter against Seattle, May 14, 1996 |
+| 2027-05-08 | Sat | Hard | Wade Boggs | Struck out to end Righetti's July 4, 1983 no-hitter (verify) |
+| 2027-05-09 | Sun | Stumper | Domingo Germán | Perfect game against Oakland, June 28, 2023 |
+| 2027-05-10 | Mon | Easy | Goose Gossage | Hall of Fame closer of the '78 champions |
+| 2027-05-11 | Tue | Easy | Enter Sandman | Rivera's entrance song |
+| 2027-05-12 | Wed | Medium | Cutter | Rivera's signature pitch |
+| 2027-05-13 | Thu | Medium | John Wetteland | Closer and 1996 World Series MVP |
+| 2027-05-14 | Fri | Medium | Mel Stottlemyre | Yankee ace of the '60s, later the dynasty's pitching coach |
+| 2027-05-15 | Sat | Hard | Jack Chesbro | 41 wins in 1904 |
+| 2027-05-16 | Sun | Stumper | Spud Chandler | 1943 AL MVP as a pitcher (verify any "only" claim) |
+| 2027-05-17 | Mon | Easy | Orlando Hernández | "El Duque," arrived from Cuba in 1998 |
+| 2027-05-18 | Tue | Easy | Gerrit Cole | Unanimous 2023 AL Cy Young (verify) |
+| 2027-05-19 | Wed | Medium | Lefty Gomez | Went 6–0 in World Series play (verify) |
+| 2027-05-20 | Thu | Medium | Bob Turley | 1958 Cy Young and World Series MVP |
+| 2027-05-21 | Fri | Medium | Tommy John | The surgery's namesake; pitched for the Yankees twice |
+| 2027-05-22 | Sat | Hard | Ed Figueroa | 20 wins in 1978 (verify the first-Puerto-Rican-born angle) |
+| 2027-05-23 | Sun | Stumper | Johnny Murphy | "Fireman," an early relief ace of the 1930s–40s |
+| 2027-05-24 | Mon | Easy | Joba Chamberlain | Swarmed by midges in Cleveland, 2007 ALDS |
+| 2027-05-25 | Tue | Easy | 4 | Perfect games in Yankees history (verify through 2026) |
+| 2027-05-26 | Wed | Medium | Jim Bouton | Wrote *Ball Four* |
+| 2027-05-27 | Thu | Medium | Jimmy Key | Started the 1996 World Series clincher (verify) |
+| 2027-05-28 | Fri | Medium | Luis Tiant | Joined the Yankees from Boston for 1979 |
+| 2027-05-29 | Sat | Hard | Andy Hawkins | Lost a no-hitter 4–0 at Chicago, July 1, 1990 |
+| 2027-05-30 | Sun | Stumper | George Mogridge | First Yankee no-hitter, 1917 (verify) |
+| 2027-05-31 | Mon | Easy | Aroldis Chapman | Flamethrowing closer (verify the angle) |
+
+## Jun 2027: sluggers (home runs, Maris, Judge; Father's Day is Jun 20)
+
+| Date | Day | Level | Answer | Angle |
+|---|---|---|---|---|
+| 2027-06-01 | Tue | Easy | Roger Maris | 61 in '61 |
+| 2027-06-02 | Wed | Medium | Tracy Stallard | Gave up Maris's 61st |
+| 2027-06-03 | Thu | Medium | Ford Frick | Commissioner behind the "asterisk" (there was no actual asterisk) |
+| 2027-06-04 | Fri | Medium | Jesús Tinoco | Gave up Judge's 62nd, Oct 4, 2022 |
+| 2027-06-05 | Sat | Hard | Sal Durante | Fan who caught Maris's 61st |
+| 2027-06-06 | Sun | Stumper | Cory Youmans | Fan who caught Judge's 62nd (verify) |
+| 2027-06-07 | Mon | Easy | Babe Ruth | "The Sultan of Swat" |
+| 2027-06-08 | Tue | Easy | Alex Rodriguez | 500th home run, Aug 4, 2007, the youngest ever to get there |
+| 2027-06-09 | Wed | Medium | Philadelphia Athletics | Opponent for Gehrig's 4-homer game, June 3, 1932 (verify) |
+| 2027-06-10 | Thu | Medium | Bobby Murcer | Drove in all 5 runs on the day of Munson's funeral, Aug 6, 1979 (verify) |
+| 2027-06-11 | Fri | Medium | Jason Giambi | Walk-off grand slam in the 14th, in the rain, 2002 (verify) |
+| 2027-06-12 | Sat | Hard | Kevin Maas | Record-fast start to his home run total, 1990 (verify) |
+| 2027-06-13 | Sun | Stumper | Johnny Mize | Hall of Fame slugger on the 1949–53 champions |
+| 2027-06-14 | Mon | Easy | Aaron Judge | 52 homers as a rookie in 2017 |
+| 2027-06-15 | Tue | Easy | Reggie Jackson | "Mr. October" |
+| 2027-06-16 | Wed | Medium | Washington | Mantle's 565-foot "tape-measure" homer at Griffith Stadium, 1953 (verify) |
+| 2027-06-17 | Thu | Medium | Chris Chambliss | Walk-off homer to win the 1976 pennant |
+| 2027-06-18 | Fri | Medium | Jim Leyritz | Game-tying homer off Mark Wohlers, 1996 World Series Game 4 |
+| 2027-06-19 | Sat | Hard | Tony Lazzeri | 11 RBIs in one game, 1936 |
+| 2027-06-20 | Sun | Stumper | Dale | Father's Day: Yogi managed his son Dale Berra in 1985 (needs the family's intro) |
+| 2027-06-21 | Mon | Easy | Derek Jeter | "Mr. November," the walk-off homer on Nov 1, 2001 |
+| 2027-06-22 | Tue | Easy | Scott Brosius | 1998 World Series MVP |
+| 2027-06-23 | Wed | Medium | Aaron Boone | Walk-off homer in Game 7 of the 2003 ALCS |
+| 2027-06-24 | Thu | Medium | Luke Voit | Led MLB in home runs in 2020 (verify) |
+| 2027-06-25 | Fri | Medium | Cecil Fielder | Former Detroit home run champ who joined the Yankees in July 1996 |
+| 2027-06-26 | Sat | Hard | Charlie Root | Cubs pitcher on the "called shot," 1932 |
+| 2027-06-27 | Sun | Stumper | Casey Stengel | Inside-the-park homer for the Giants, the first World Series homer at Yankee Stadium, 1923 (verify) |
+| 2027-06-28 | Mon | Easy | M&M Boys | Mantle and Maris's nickname |
+| 2027-06-29 | Tue | Easy | Lou Gehrig | 23 career grand slams, a record until A-Rod passed it (verify) |
+| 2027-06-30 | Wed | Medium | Joe Gordon | Second baseman and 1942 AL MVP |

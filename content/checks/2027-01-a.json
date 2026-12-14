@@ -1,0 +1,180 @@
+[
+  {
+    "date": "2027-01-01",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "question",
+        "problem": "Optional, low priority. Sources disagree on the price. SABR, History.com, ESPN and the Seattle Times say $10 million, but the Hall of Fame gives a net price of $8.7 million. The notes say some accounts give $8.8 million. 'About $10 million' is defensible, but 'a reported $10 million' is true under every account.",
+        "evidence": "https://baseballhall.org/hof/2017-todays-game-era-ballot/steinbrenner-george: 'On Jan. 3, 1973, a group of investors led by the 42-year-old George Steinbrenner purchased the Yankees … from CBS for a net price of $8.7 million.' https://sabr.org/bioproj/person/george-steinbrenner/: CBS 'was willing to sell it to Steinbrenner's syndicate for $10 million.'",
+        "suggested_fix": "“On January 3, 1973, a group led by George Steinbrenner bought the Yankees for a reported $10 million. Which company sold the team to them?”"
+      }
+    ],
+    "checked_claims": 22
+  },
+  {
+    "date": "2027-01-02",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "sources",
+        "problem": "Resolves the notes flag. Glenn Stout's site isn't needed, because the Nanette facts check out with stronger sources. SABR's Frazee bio gives the Broadway opening as Sept 16, 1925 and says the Ruth money didn't finance it. Playbill's Broadway record (and IBDB) give the same opening date, with H. H. Frazee as producer. Dec 26, 1919 to Sept 16, 1925 is more than 5 years 8 months, so 'more than five years after the sale' holds. Everything else also checks out: Jan 5, 1920 announcement, deal struck in late December, $100,000 in four annual $25,000 installments, the 29-HR record, 54 HR in 1920, and Frazee owning the team Nov 1916–1923. All three distractors are wrong owners (Lannin before Frazee, Quinn and Yawkey after).",
+        "evidence": "https://sabr.org/bioproj/person/harry-frazee/: 'The show opened on Broadway on September 16, 1925'; 'Frazee also did not use the proceeds of the sale to finance No, No Nanette, either directly or indirectly'; 'Frazee owned the Boston Red Sox from November 1, 1916, to August 1, 1923.' https://playbill.com/production/no-no-nanette-globe-theatre-vault-0000005092: opened Sept 16, 1925 at the Globe Theatre, producer H. H. Frazee. https://baseballhall.org/discover/sale-of-ruth-to-yankees-shook-baseball-world: 'announced on Jan. 5, 1920 – though the transaction had been consummated a week earlier'; '$100,000, payable in four annual installments of $25,000'.",
+        "suggested_fix": "No text change. In sources, replace the glennstout.com line with https://playbill.com/production/no-no-nanette-globe-theatre-vault-0000005092 (supports: 'No, No, Nanette' opened on Broadway Sept 16, 1925, produced by H. H. Frazee). Optional context for the drafter: 'Nanette' was adapted from Frazee's play 'My Lady Friends' (Broadway, Dec 1919), which Leigh Montville tied to the Ruth money. The story only talks about 'Nanette', so it stays accurate."
+      }
+    ],
+    "checked_claims": 21
+  },
+  {
+    "date": "2027-01-03",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "'His initials are T.Z.' hands over an obvious piece of the answer. SPEC forbids that, and the Dec 26 check flagged 'His initials are M.T.' for the same reason. The rest of hint 2 (12–0 for the 1929 Yankees) is correct. The replacement below is still a strong hint for a Stumper.",
+        "evidence": "https://www.baseball-reference.com/players/z/zachato01.shtml: 1928 Yankees (7 G), 1928 World Series 1–0 for NYY, 1929 NYY 12–0. https://sabr.org/bioproj/person/tom-zachary/: 'the Yankees picked him up on August 23, 1928'; 'Zachary started Game 3 of the Series against Jesse Haines' (Yankees won 7–3); 1929: 'he went 12-0.'",
+        "suggested_fix": "“He joined the Yankees late the next season and won a World Series game for them that October. In 1929, he went 12–0 for New York.”"
+      },
+      {
+        "field": "story / sources",
+        "problem": "No error, all verified. Retrosheet confirms one out (Combs grounded out), Koenig's triple, Ruth's HR with one on, the 4–2 final, and Johnson batting for Zachary as the third out of the 9th. Baseball-Reference's play-by-play gives the 1–1 count (CBX) and 'Fly Ball to Deep RF Line', which matches the Hall of Fame. Johnson was 39. Braxton, Marberry and Hadley all pitched for 1927 Washington, and Zachary was the only Washington pitcher that day.",
+        "evidence": "https://www.retrosheet.org/boxesetc/1927/B09300NYA1927.htm: 'Combs grounded out … Koenig tripled to left; Ruth homered to right [Koenig scored]'; 9th: 'JOHNSON BATTED FOR ZACHARY; Johnson flied to right; Walter Johnson's last appearance as a player'. https://baseballhall.org/discover/short-stops/babe-ruths-60th-home-run-ball: 'On a 1-1 pitch from Zachary, Ruth … pulled the ball down the right field line'.",
+        "suggested_fix": "No change. Optionally, add the Retrosheet box score to sources."
+      }
+    ],
+    "checked_claims": 26
+  },
+  {
+    "date": "2027-01-04",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "story[1]",
+        "problem": "Minor. 'The video shows Mantle’s May 30 homer' overstates what's in the clip. I checked its frames. It's a Yankees 'Pinstripes of the Past' piece: a narrator captioned on screen as Brian Richards talks over archival photos and generic Mantle film, a façade photo with the ball's path drawn in, and the ball itself. There's no identifiable film of the May 30 homer. The homer facts are right. Retrosheet's play-by-play even notes 'the ball came within 18 inches of leaving Yankee Stadium' (game 1, 5th inning, off Ramos, 2 on).",
+        "evidence": "YouTube v1BIDagu0Mc (oEmbed 200, title matches exactly, New York Yankees channel, 56 s). Description: 'On May 30, 1956, Mantle crushed a home run that reportedly came within 18 inches of leaving the stadium.' Storyboard frames show the narrator, stills and the ball, not game film of the homer. https://www.retrosheet.org/boxesetc/1956/B05301NYA1956.htm: 'Mantle homered to right [Bauer scored, McDougald scored]; the ball came within 18 inches of leaving Yankee Stadium'.",
+        "suggested_fix": "“The batting title was the closest race: Ted Williams of the Red Sox finished second at .345. The video tells the story of Mantle’s May 30 homer off Washington’s Pedro Ramos, which reportedly came within about 18 inches of leaving Yankee Stadium.”"
+      }
+    ],
+    "checked_claims": 20
+  },
+  {
+    "date": "2027-01-05",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "question, story[0]",
+        "problem": "Reliable sources disagree on one word of the quote, so SPEC rule 2 applies. 'Face of the earth' appears in the HOF 'luckiest man' page, the SABR Journal and ESPN. 'Face of this earth' appears in the HOF's own retired-numbers page, SABR's Games Project and Sports Illustrated's full text (citing lougehrig.com). The embedded MLB clip plays the newsreel audio of that opening line, so if it says 'this earth', the quote right above it would be wrong. The fix below quotes only the words every version shares.",
+        "evidence": "https://baseballhall.org/discover/retired-numbers-date-back-to-lou-gehrig-day: 'luckiest man on the face of this earth'. https://www.si.com/mlb/2009/07/05/gehrig-text: 'Yet today I consider myself the luckiest man on the face of this earth.' Versus https://baseballhall.org/discover-more/stories/baseball-history/lou-gehrig-luckiest-man and https://www.espn.com/mlb/story/_/id/11159148/mlb-remembering-lou-gehrig-farewell-speech ('face of the earth').",
+        "suggested_fix": "Question: “On July 4, 1939, between games of a doubleheader at Yankee Stadium, a Yankee told the crowd that he considered himself “the luckiest man.” Who was he?” Story[0]: “Gehrig had recently been diagnosed with ALS. On Lou Gehrig Appreciation Day, 61,808 fans heard him call himself the luckiest man on the face of the earth. Written accounts of the speech differ by one word: some have him saying “this earth.””"
+      }
+    ],
+    "checked_claims": 21
+  },
+  {
+    "date": "2027-01-06",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "media[0]",
+        "problem": "Resolves the notes flag: drop the SNY video. It passes oEmbed (200, title matches), but I checked its storyboard frames across all 95 seconds. It opens with a 'Tri-State Cadillac' sponsor bumper. Next comes about 25 seconds of SNY/New York Post 'Sports Shorts' host Brandon London on a studio set, and it ends with an NY Post/SNY logo slate. The middle is generic DiMaggio still photos with a 'July 17, 1941' caption in the corner, but several are plainly not from that night. They show him in home pinstripes at Yankee Stadium, while the game was a night road game in Cleveland. There's no footage of the game, and I couldn't get the narration to check it. It's not an MLB or Yankees channel either.",
+        "evidence": "YouTube hwhmcaCHuIc (SNY channel, 95 s, published 2023-07-17). Storyboard sheets show the sponsor bumper (0–7 s), host on set (7–21 s and about 80–92 s), stills captioned 'July 17, 1941' including pinstriped home-uniform portraits, and an NY Post/SNY end slate. Retrosheet confirms the game was at Cleveland Stadium (N): https://www.retrosheet.org/boxesetc/1941/B07170CLE1941.htm.",
+        "suggested_fix": "Delete the youtube item from media and keep the 1941 Play Ball card image as the day’s only media. I checked it: it shows DiMaggio, and Commons tags it 'PD US not renewed' (Gum, Inc., 1941), so it's fine as is."
+      },
+      {
+        "field": "accept",
+        "problem": "Resolves the notes flag (no change needed). 'Guardians' and 'cleveland guardians' are fair: they name the same franchise, they can't match any wrong choice, and anyone who types them has identified the right team. 'cleveland guardians' is redundant, since match() already accepts any guess that contains 'cleveland', but it does no harm. Leaving out 'naps' is right for 1941.",
+        "evidence": "tools/build.mjs match(): an accept entry of 3+ letters found as a whole word in the guess counts as a match. The build check with --drafts reports no errors or warnings for this date.",
+        "suggested_fix": "No change: keep 'cleveland guardians' and 'guardians'."
+      },
+      {
+        "field": "story / hints",
+        "problem": "No error, all verified. Retrosheet play-by-play: DiMaggio grounded out third to first in the 1st and 7th, walked in the 4th, and grounded into a 6-4-3 double play off Bagby in the 8th. Yankees won 4–3. Attendance 67,468, a night game. Al Smith started; B-Ref lists him as throwing left. SABR: 'a new record for a night game', and DiMaggio 'hit safely in his next 16 games.'",
+        "evidence": "https://www.retrosheet.org/boxesetc/1941/B07170CLE1941.htm; https://www.baseball-reference.com/players/s/smithal03.shtml ('Throws: Left', Cleveland 1940–45); https://sabr.org/gamesproj/game/july-17-1941-dimaggios-streak-stopped-at-56-by-clevelands-stellar-defense/",
+        "suggested_fix": "No change. Optionally, add the Retrosheet box score to sources."
+      }
+    ],
+    "checked_claims": 22
+  },
+  {
+    "date": "2027-01-07",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "'Enough for a ring on every finger' equals 10, so hint 2 states the answer outright. SPEC: 'Neither hint may contain the answer or an obvious piece of it.' The replacement below rules out 8 and 9, and with hint 1 (14 Series) it leaves 10–14, so it still helps a lot without giving the answer.",
+        "evidence": "DiMaggio's 9 titles: https://www.baseball-reference.com/players/d/dimagjo01.shtml (World Series wins in 1936, 1937, 1938, 1939, 1941, 1947, 1949, 1950, 1951; loss in 1942). https://baseballhall.org/discover/inside-pitch/dimaggio-walks-away-from-the-game-with-the-same-dignity-he-played-it: nine World Series rings in 13 seasons.",
+        "suggested_fix": "“Joe DiMaggio won 9 titles as a player, and Yogi topped him.”"
+      },
+      {
+        "field": "story",
+        "problem": "No error, all verified. B-Ref's postseason table: 14 World Series, won 1947, 1949–53, 1956, 1958, 1961 and 1962, lost 1955, 1957, 1960 and 1963. Games add up to 75. He played 2 games in the 1962 Series.",
+        "evidence": "https://www.baseball-reference.com/players/b/berrayo01.shtml; https://baseballhall.org/hall-of-famers/berra-yogi (10 as a player, 3 as a coach).",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 15
+  },
+  {
+    "date": "2027-01-08",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "question",
+        "problem": "The question's date range ('between 1950 and 1967') rules out all three wrong choices at once. Ruffing pitched for the Yankees 1930–46, Gomez 1930–42 and Pettitte 1995–2013, so at the choices stage only Ford fits the years. That's the same problem the Dec 29 check flagged with Orlando Hernández. Ruffing, Pettitte and Gomez are the best possible distractors (Nos. 2–4 on the franchise wins list), so drop the years instead. Hint 1 (Army, 1951–52) then gives the era as a clue.",
+        "evidence": "https://www.baseball-reference.com/teams/NYY/leaders_pitch.shtml: Wins: 1. Whitey Ford 236, 2. Red Ruffing 231, 3. Andy Pettitte 219, 4. Lefty Gomez 189. https://www.baseball-reference.com/players/f/fordwh01.shtml: 236–106, .690; 1951–52 'Did not play - military service'; 1961 25–4, Cy Young; born New York, NY; throws left; nicknames 'The Chairman of the Board or Slick'.",
+        "suggested_fix": "“Which pitcher won 236 games for the Yankees, setting the franchise record?” Alternative, if you'd rather keep the years: keep the question and swap the wrong choices for era-mates Allie Reynolds, Vic Raschi and Mel Stottlemyre."
+      },
+      {
+        "field": "story",
+        "problem": "No error, all verified. The HOF confirms Ford broke Ruth's 29⅔ in Game 4 of the 1961 Series (Oct 8), the streak reached 33⅔ in Game 1 of 1962, and he won a record 10 WS games.",
+        "evidence": "https://baseballhall.org/discover-more/stories/inside-pitch/ford-breaks-ruth-record",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 21
+  },
+  {
+    "date": "2027-01-09",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[0]",
+        "problem": "'He spent five seasons with the Yankees' gives the answer away to this player. Dad knows Reggie arrived in 1977 (the Christmas Day question even says so), so five seasons means 1981 by simple arithmetic. That makes hint 1 as strong as hint 2, which breaks 'Hint 1 helps a little' on a Hard day. The replacement below needs him to remember which year was Reggie's 15-homer season.",
+        "evidence": "https://www.baseball-reference.com/players/j/jacksre01.shtml and MLB's stats API (https://statsapi.mlb.com/api/v1/people/116439/stats?stats=yearByYear&group=hitting) both give his Yankees home runs as 32 (1977), 27 (1978), 29 (1979), 41 (1980) and 15 (1981), so 15 was his fewest.",
+        "suggested_fix": "“In his last season as a Yankee, he hit only 15 home runs, his fewest for them in any season.”"
+      },
+      {
+        "field": "sources",
+        "problem": "Resolves the notes flag. The rain-shortened game is confirmed by Retrosheet, so Pinstripe Alley isn't needed. Reggie homered to right off Guidry leading off the 7th, and the game was called for rain after 7 innings, Angels 3–1. It was the Angels' first game at Yankee Stadium in 1982: there was no game on April 26, and the Tigers were there April 25. MLB's video description also calls it his first appearance there since signing with the Angels. Reggie also played Game 6 of the 1981 Series, so hint 2's 'last game as a Yankee' holds.",
+        "evidence": "https://www.retrosheet.org/boxesetc/1982/B04270NYA1982.htm: 'ANGELS 7TH: Reggie Jackson homered to right … YANKEES 7TH: … game called due to rain', CAL 3, NY 1. https://www.retrosheet.org/boxesetc/1981/B10280NYA1981.htm: Jackson rf, 5 AB.",
+        "suggested_fix": "No text change. In sources, replace the pinstripealley.com line with https://www.retrosheet.org/boxesetc/1982/B04270NYA1982.htm (supports: Jackson HR off Guidry leading off the 7th; game called for rain after 7; Angels 3–1)."
+      }
+    ],
+    "checked_claims": 18
+  },
+  {
+    "date": "2027-01-10",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "Two problems. 'His initials are M.H.' gives away an obvious piece of the answer, which SPEC forbids. And 'managed the Yankees from 1918 until he died' isn't literally true: he left the team a few days after Sept 15, 1929, and Art Fletcher managed the last 11 games before Huggins died on Sept 25. The replacement still helps a lot for a Stumper.",
+        "evidence": "https://www.baseball-reference.com/teams/NYY/managers.shtml: Huggins 1918–1929; Art Fletcher 1929 (11 G). https://sabr.org/bioproj/person/miller-huggins/: 'a run-down and worn-out Huggins left the team, and went to St. Vincent's Hospital'. Huggins managed the 1927 Yankees (B-Ref managers page; https://baseballhall.org/hall-of-famers/huggins-miller: 'led the Yankees to their first six American League pennants and three World Series championships during the 1920s').",
+        "suggested_fix": "“He also managed Babe Ruth and the 1927 “Murderers’ Row” Yankees, and he died late in the 1929 season.”"
+      },
+      {
+        "field": "story[0]",
+        "problem": "'Huggins went on to win six pennants and three World Series' reads as if those came after 1923. In fact the six pennants (1921–23, 1926–28) and three titles (1923, 1927, 1928) are his career totals, and they include 1923.",
+        "evidence": "https://baseballhall.org/hall-of-famers/huggins-miller: 'first six American League pennants and three World Series championships during the 1920s'.",
+        "suggested_fix": "“The Yankees beat the Giants four games to two, after losing to them in the 1921 and 1922 World Series. In all, Huggins won six pennants and three World Series with the Yankees.”"
+      },
+      {
+        "field": "story[1]",
+        "problem": "Sources disagree on where the monument stood. SABR's Huggins bio says 'by the center field flagpole', and SABR's Monument Park article says 'the deepest part of left-center field'. The Hall of Fame says only that the plaque was 'placed in Yankee Stadium.' The fix below is true either way.",
+        "evidence": "https://sabr.org/bioproj/person/miller-huggins/ (May 30, 1932, by the center field flagpole); https://sabr.org/journal/article/of-monuments-and-men-the-story-of-monument-park-at-yankee-stadium/ (deepest part of left-center, about 460 feet); https://baseballhall.org/hall-of-famers/huggins-miller ('In 1932, a plaque dedicated to Huggins was placed in Yankee Stadium', beginning 'the tradition that is now known as Monument Park').",
+        "suggested_fix": "“Huggins died on September 25, 1929. In 1932, the Yankees unveiled a monument to him in the outfield, by the flagpole, starting the tradition that became Monument Park.”"
+      }
+    ],
+    "checked_claims": 21
+  }
+]
