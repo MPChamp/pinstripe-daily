@@ -1,0 +1,300 @@
+[
+  {
+    "date": "2027-02-01",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "Cross-day give-away (g2): the hint prints that No. 3 was retired for Babe Ruth. The answer to Mar 1 in topics.md is “3” (Babe Ruth’s uniform number).",
+        "evidence": "content/topics.md: “2027-03-01 | Mon | Easy | 3 | Babe Ruth's uniform number”. The facts in the hint are correct: ESPN, Feb 15, 2004 (https://www.espn.com/mlb/news/story?id=1735937) says “He won't be able to wear No. 3” because it was retired for Ruth, and that he will wear No. 13. Baseball-Reference (https://www.baseball-reference.com/players/r/rodrial01.shtml) lists his numbers as 3, 3, 13.",
+        "suggested_fix": "He had worn a different number with Texas, but the Yankees had long since retired it, so he switched to No. 13."
+      },
+      {
+        "field": "story[0]",
+        "problem": "Cross-day give-away (g2): the story names “Aaron Boone, their 2003 ALCS hero.” The answer to Jun 23 in topics.md is Aaron Boone, for his walk-off homer in Game 7 of the 2003 ALCS. The facts themselves are correct.",
+        "evidence": "content/topics.md: “2027-06-23 | Wed | Medium | Aaron Boone | Walk-off homer in Game 7 of the 2003 ALCS”. ESPN (https://www.espn.com/mlb/news/story?id=1744985): Boone was hurt Jan. 16 in a pickup basketball game and had ACL surgery, which “set the stage” for the A-Rod trade. ESPN (https://www.espn.com/mlb/news/story?id=1719255) and UPI, Jan 26, 2004 (https://www.upi.com/Sports_News/2004/01/26/Yankees-Boone-hurts-knee-may-miss-season/60641075163452/) report the same injury. ESPN 1735937 and CBS News (https://www.cbsnews.com/news/blockbuster-a-rod-trade-okd/) both say $67M of the $179M left on the $252M, 10-year deal, and CBS calls the contract a “record.”",
+        "suggested_fix": "The Yankees needed a third baseman because their starter there had torn up his knee playing pickup basketball that January. Texas also agreed to pay $67 million of the $179 million left on A-Rod’s record 10-year, $252 million contract."
+      },
+      {
+        "field": "accept",
+        "problem": "The bare first name “alex” lets wrong answers through. The app’s match() accepts any guess that contains an accept entry of 3 or more letters as a whole word, so “Alex Gonzalez” counts as correct. Two different shortstops named Alex Gonzalez played in 2003, one for the Marlins against the Yankees in the World Series and one for the Cubs. A first name isn’t a well-known nickname, so SPEC doesn’t call for it.",
+        "evidence": "site/app.js match(): `return a.length >= 3 && (\" \" + g + \" \").includes(\" \" + a + \" \")`. SPEC.md accept rules call for the full name, the last name and well-known nicknames only.",
+        "suggested_fix": "\"accept\": [\"alex rodriguez\", \"rodriguez\", \"a-rod\", \"arod\"]"
+      },
+      {
+        "field": "cross-day (g2), informational",
+        "problem": "Other collisions, none needing a fix. This answer appears again after Feb 1, so it gives nothing away early: the Feb 4 story (“reigning MVP Alex Rodriguez”), the Feb 23 story in drafts/2027-02-c.json, and Jun 8 in topics.md, where A-Rod is the answer for his 500th homer, more than four weeks later. The question and hint 2 also name Derek Jeter (Jun 21) and Babe Ruth (Apr 12, Jun 7). topics.md allows big names in stories at any time. The answer doesn’t appear in content/season/ or in any earlier draft.",
+        "evidence": "node search of content/season/*.json and content/drafts/*.json. content/topics.md ‘Repeats’ paragraph: big names “can show up as wrong choices or in stories any time.”",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 27
+  },
+  {
+    "date": "2027-02-02",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "story[1]",
+        "problem": "“Derek Jeter sat beside Judge” isn’t literally accurate. AP says Judge sat between his wife, Samantha, and Hal Steinbrenner. Jeter was one of the group flanking them on the dais.",
+        "evidence": "AP via Boston Globe, Dec 21, 2022 (https://www.bostonglobe.com/2022/12/21/sports/aaron-judge-becomes-yankees-captain-with-derek-jeter-side/) and KSL (https://sports.ksl.com/mlb/aaron-judge-becomes-yanks-captain-with-derek-jeter-at-side/496944): “Judge sat on a dais at Yankee Stadium between his wife, Samantha, and Steinbrenner. Flanking them were Jeter; Judge’s agent, Page Odle; Yankees president Randy Levine; general manager Brian Cashman; manager Aaron Boone…” The captain list is correct per ESPN (https://www.espn.com/mlb/story/_/id/35297571/yankees-name-aaron-judge-16th-captain-franchise-history), which gives all 15 earlier captains, Gehrig, Munson, Guidry, Mattingly and Jeter among them.",
+        "suggested_fix": "Derek Jeter joined Judge on the dais at the Yankee Stadium press conference. The captains before him include Lou Gehrig, Thurman Munson, Ron Guidry, Don Mattingly and Jeter."
+      },
+      {
+        "field": "hints[1]",
+        "problem": "Cross-day give-away (g2): the hint prints “62” and “Roger Maris’s American League record.” In topics.md the answer to Mar 30 is “62” (Judge’s 2022 home runs, an AL record), and the answer to Jun 1 is Roger Maris (61 in ’61). The facts themselves are correct.",
+        "evidence": "content/topics.md: “2027-03-30 | Tue | Easy | 62 | Judge's 2022 home runs, an AL record” and “2027-06-01 | Tue | Easy | Roger Maris | 61 in '61”. AP (Boston Globe/KSL, above) calls Judge the reigning AL MVP after his AL-record 62 homers. Baseball-Reference (https://www.baseball-reference.com/players/j/judgeaa01.shtml) lists 62 HR and the AL MVP in 2022.",
+        "suggested_fix": "That season he set the American League record for home runs in a season and was named AL MVP."
+      },
+      {
+        "field": "cross-day (g2), informational",
+        "problem": "Other collisions, none needing a fix: (1) Choice “Giancarlo Stanton” is the answer to Feb 4, two days later. A wrong choice gives nothing away, but if you want him out of view before his own day, swap him for Josh Donaldson, the 2022 Yankees third baseman and former AL MVP, who wasn’t re-signed or named captain. (2) The story names Lou Gehrig (Jun 29) and Derek Jeter (Jun 21). topics.md allows big names in stories. (3) Munson, Guidry and Mattingly were answers on Jan 13, 28 and 19, which are earlier days, so they give nothing away. (4) “16th captain” prints 16, which is Mar 26’s answer (Whitey Ford’s number), but in an unrelated context. (5) This answer appears again after Feb 2: the Feb 4 story, and Jun 14 in topics.md (Judge, 52 homers as a rookie). Nothing in content/season/ or any earlier draft mentions Judge.",
+        "evidence": "node search of content/season/*.json and content/drafts/*.json; content/topics.md.",
+        "suggested_fix": "Optional: \"choices\": [\"Aaron Judge\", \"Josh Donaldson\", \"Anthony Rizzo\", \"Gleyber Torres\"]. Otherwise no change needed."
+      }
+    ],
+    "checked_claims": 29
+  },
+  {
+    "date": "2027-02-03",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "cross-day (g2), informational",
+        "problem": "No give-aways. Gerrit Cole is the answer again on May 18 in topics.md (unanimous 2023 Cy Young), a new angle more than four weeks later. Cole isn’t mentioned in content/season/ or any other draft. The hints and story name the Astros, UCLA, Stephen Strasburg and the 2001 World Series, and none of those is a later answer in topics.md.",
+        "evidence": "node search of content/season/*.json and content/drafts/*.json; content/topics.md (“2027-05-18 | Tue | Easy | Gerrit Cole | Unanimous 2023 AL Cy Young”). The facts check out. ESPN (https://www.espn.com/mlb/story/_/id/28326087/gerrit-cole-was-my-dream-pitch-yankees): drafted 28th overall by the Yankees in 2008 and chose UCLA; $324M was a record for a pitcher in total and in its $36M AAV; the sign read “Yankee Fan Today Tomorrow Forever” when he was 11, at the 2001 World Series in Phoenix. CBS Sports (https://www.cbssports.com/mlb/news/gerrit-cole-signs-with-yankees-for-record-breaking-324-million-deal/): Strasburg re-signed Monday for seven years and $245M and held the pitcher records “for less than 48 hours”; Cole went 20–5 with 326 strikeouts in 2019. AP via KSL (https://www.ksl.com/article/sports/national/future-sign-cole-arrives-with-old-placard-of-yankees-fealty/46692669) and Yahoo Sports (https://sports.yahoo.com/new-yankees-ace-gerrit-cole-weaves-a-classic-new-york-story-in-detail-225919789.html): Cole didn’t make the sign; another family of Yankees fans on his floor of the Phoenix hotel made it and gave it to him. YouTube oEmbed for vwKQWtkBKH8 returns HTTP 200 with the title matching exactly.",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 24
+  },
+  {
+    "date": "2027-02-04",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "story[0]",
+        "problem": "Cross-day give-away (g2): the story prints “Aaron Judge, who hit 52 as a rookie.” The answer to Jun 14 in topics.md is Aaron Judge for exactly that angle, 52 homers as a rookie in 2017. “Both of 2017’s 50-homer men” also points straight at it. The facts themselves are correct.",
+        "evidence": "content/topics.md: “2027-06-14 | Mon | Easy | Aaron Judge | 52 homers as a rookie in 2017”. MLB Trade Rumors, Dec 11, 2017 (https://www.mlbtraderumors.com/2017/12/yankees-to-acquire-giancarlo-stanton.html): Stanton joins “the only other player to finish this past season with more than 50 homers: Rookie of the Year Aaron Judge.” Baseball-Reference (https://www.baseball-reference.com/players/s/stantmi03.shtml): 59 HR and 132 RBI in 2017, both leading MLB.",
+        "suggested_fix": "He had led the majors with 59 homers and 132 RBIs, and he arrived in New York to team up with Aaron Judge."
+      },
+      {
+        "field": "story[1]",
+        "problem": "“In his first game as a Yankee” is loose. He played Grapefruit League games for the Yankees in spring 2018 before Opening Day. The video and every news source call the Toronto game his “Yankees debut.” The facts of the game are correct.",
+        "evidence": "Retrosheet (https://www.retrosheet.org/boxesetc/2018/B03290TOR2018.htm): March 29, 2018 at Rogers Centre, Yankees 6, Blue Jays 1; Stanton 3-for-5, homers in the 1st off Happ and the 9th off Clippard, 4 RBI. ESPN (https://www.espn.com/mlb/story/_/id/22958353): “Giancarlo Stanton homers twice in Yankees debut.” CBS Sports (https://www.cbssports.com/mlb/news/giancarlo-stanton-begins-his-yankees-career-with-two-homer-game-on-opening-day/) reports the same. ESPN, Feb 15, 2004 (https://www.espn.com/mlb/news/story?id=1735937): A-Rod was the reigning AL MVP when traded.",
+        "suggested_fix": "In his Yankees debut, on Opening Day 2018 in Toronto, he homered twice in a 6–1 win. The deal echoed another Yankees blockbuster: in 2004 they had traded for reigning MVP Alex Rodriguez."
+      },
+      {
+        "field": "cross-day (g2), informational",
+        "problem": "Other collisions, none needing a fix here: (1) Giancarlo Stanton is a wrong choice on Feb 2, two days earlier. A wrong choice gives nothing away, and the Feb 2 entry offers an optional swap. (2) story[1] names Alex Rodriguez, the answer on Feb 1. That day comes earlier, so nothing is given away. A-Rod is also Jun 8’s answer (500th homer), which this doesn’t touch. (3) Stanton appears nowhere in content/season/ and in no later draft. The hints (Giants, Cardinals, “Mike”) don’t touch any topics.md answer.",
+        "evidence": "node search of content/season/*.json and content/drafts/*.json: drafts/2027-02-a.json 2027-02-02 choices[1] = “Giancarlo Stanton”. content/topics.md.",
+        "suggested_fix": "No change needed on this day."
+      }
+    ],
+    "checked_claims": 25
+  },
+  {
+    "date": "2027-02-05",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "choices",
+        "problem": "Hint 1 rules out one of the choices before the choices appear. It says the Yankees trained in St. Petersburg before 1962, so “St. Petersburg” is no longer plausible for 1962–95 and the last step becomes a pick from three. SPEC requires 3 real, plausible wrong choices. Swap in another East Coast spring-training city of that era. Miami Stadium was the Orioles’ spring home from 1959 to 1990, and the Yankees never trained there.",
+        "evidence": "Hint 1 text: “For most of the four decades before that, they had trained on the other coast, in St. Petersburg.” Florida Grapefruit League (https://floridagrapefruitleague.com/teams/new-york-yankees/) and Spring Training Online (https://www.springtrainingonline.com/teams/ny-yankees.htm) give the Yankees’ sites as St. Petersburg before 1962, Fort Lauderdale 1962–95 and Tampa from 1996, so Miami is definitely wrong.",
+        "suggested_fix": "\"choices\": [\"Fort Lauderdale\", \"Miami\", \"Pompano Beach\", \"West Palm Beach\"]"
+      },
+      {
+        "field": "cross-day (g2), informational",
+        "problem": "Other collisions, none needing a fix here: (1) “Fort Lauderdale” is a wrong choice on Feb 21 (drafts/2027-02-c.json), which comes later. That gives nothing away for Feb 5, though this day’s reveal makes Fort Lauderdale easy to rule out for Feb 21’s 1920 question. That’s for the Feb 21 checker. (2) The story and image alt name Mickey Mantle (Apr 16) and Roger Maris (Jun 1), and together they are Jun 28’s M&M Boys. They appear only as people in a photo, with no angle printed, and topics.md allows big names in stories. (3) Fort Lauderdale isn’t in content/season/ or any earlier draft. Feb 6’s “Legends Field” isn’t printed here.",
+        "evidence": "node search of content/season/*.json and content/drafts/*.json: drafts/2027-02-c.json 2027-02-21 choices[3] = “Fort Lauderdale”. content/topics.md.",
+        "suggested_fix": "No change needed on this day."
+      }
+    ],
+    "checked_claims": 29
+  },
+  {
+    "date": "2027-02-06",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "g2 (hints[1])",
+        "problem": "Collision, but not a give-away. Hint 2 names Babe Ruth, Lou Gehrig, Joe DiMaggio and Mickey Mantle, who are later answers in topics.md (Ruth Apr 12 and Jun 7, Mantle Apr 16, DiMaggio Apr 26, Gehrig Jun 29). It only lists them as legends and says nothing about those days’ angles (first Stadium homer, Mantle’s 1951 debut, the DiMaggio quote by the dugout, the Sultan of Swat, Gehrig’s grand slams). topics.md says big names can appear in stories any time. ‘Legends Field’ and ‘Steinbrenner Field’ appear in no other season or draft file. The Feb 5 draft says the camp moved to Tampa in 1996 but never names the ballpark.",
+        "evidence": "content/topics.md rows 2027-04-12, 04-16, 04-26, 06-07, 06-29; searched content/season/*.json and content/drafts/*.json for ‘Legends’ and ‘Steinbrenner Field’: found only in this day.",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "story[0]",
+        "problem": "None. Verified: opened March 1996 (first game March 1, 1996). Steinbrenner lived in Tampa. The Tampa City Council and the Hillsborough County Commission passed unanimous resolutions backing the rename. The park became George M. Steinbrenner Field in 2008, with the ceremony on March 27, 2008.",
+        "evidence": "https://floridagrapefruitleague.com/teams/new-york-yankees/ (‘Built in 1996… renamed for the Yankees’ longtime Principal Owner in 2008… following two unanimous resolutions supporting the change issued by the Hillsborough County Commission and the Tampa City Council’); AP via Newsday, Feb 7, 2008 (search excerpt: ‘The city council voted unanimously Thursday to encourage the New York Yankees to rename their spring training home after team owner George Steinbrenner’; the county ‘also passed unanimously this week’); https://www.ballparksofbaseball.com/ballparks/steinbrenner-field/ (‘originally known as Legends Field’, ‘Opened: March 1, 1996’, renamed March 2008); https://sabr.org/bioproj/person/george-steinbrenner/ (AmShip moved ‘to Tampa, which Steinbrenner now called home’; his home in Tampa was near the spring training facility; died in Tampa).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "story[1]",
+        "problem": "None. Verified: Hurricane Milton shredded Tropicana Field’s roof in October 2024, and the Rays played their entire 81-game 2025 home schedule at Steinbrenner Field.",
+        "evidence": "https://www.espn.com/mlb/story/_/id/44416191/mlb-2025-tampa-bay-rays-new-york-yankees-steinbrenner-field-transformation (‘Winds that reached 120 mph shredded chunks of the building’s fiberglass roof’; ‘The Rays will play their entire 81-game home schedule at Steinbrenner Field this season’); https://www.baseball-reference.com/teams/TBR/2025-schedule-scores.shtml (81 home games, park Steinbrenner Field); https://www.wusf.org/sports/2025-09-22/rays-wrap-up-outdoor-play-steinbrenner-field-no-rainouts (forced out of the Trop ‘after Hurricane Milton tore through the roof last October’).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "media",
+        "problem": "None. Both files exist and show the right subject. Image 1 is a ballpark with ‘YANKEES’ letters on the upper deck and a tarp on the infield. Commons dates it 3/22/08 (five days before the March 27 renaming) and licenses it CC BY-SA 3.0 by Oughgh. Image 2 shows the Rays’ ‘Opening Week’ game at Steinbrenner Field. Commons lists it as public domain, a U.S. Air Force photo by Senior Airman Sterling Sutton dated March 28, 2025. The Rays did open 2025 at home against Colorado on March 28. Both credits are present.",
+        "evidence": "Commons API for File:Legends_field.JPG (Artist Oughgh, CC BY-SA 3.0, ‘with tarp on field after a rainstorm’, DateTimeOriginal 3/22/08) and for the MacDill file (Public domain, Senior Airman Sterling Sutton, ‘opening day game on March 28, 2025, at the George M. Steinbrenner Field’); https://www.baseball-reference.com/teams/TBR/2025-schedule-scores.shtml (Fri, Mar 28: home vs. COL).",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 21
+  },
+  {
+    "date": "2027-02-07",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "g2 (question, hints[0], story)",
+        "problem": "Collisions, none of them give-aways. (1) Feb 20 (2027-02-b) story names LaMarr Hoyt. That comes after this day and is a different man, so no change is needed. Note that if Feb 20 ever moved before Feb 7, the bare ‘hoyt’ on this day’s accept list would be printed earlier. (2) Wally Schang was a wrong choice on Jan 23 (season). That is harmless. (3) Hint 1 prints ‘New York Giants’, which is also the Apr 30 answer in topics.md, the NFL team that played at Yankee Stadium. Here it means the baseball Giants and says nothing about the NFL team or the Stadium. (4) The story names Babe Ruth (Apr 12, Jun 7) and prints ‘27 innings’ (Mar 11’s answer is 27 titles). These are name and number mentions in unrelated contexts. (5) Harry Frazee is Jan 2’s answer, an earlier day.",
+        "evidence": "content/drafts/2027-02-b.json 2027-02-20 story (‘One, LaMarr Hoyt, won the AL Cy Young Award…’); content/season/2027-01-c.json 2027-01-23 choices; content/topics.md rows 2027-04-30, 04-12, 06-07, 03-11.",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "question",
+        "problem": "None. Verified: the Dec 15, 1920 deal sent Hoyt, Schang, Harry Harper and Mike McNally to the Yankees for Muddy Ruel, Del Pratt, Sammy Vick and Hank Thormahlen. No cash is listed. Hoyt was born Sept 9, 1899 in Brooklyn (age 21), threw right-handed and was elected to the Hall in 1969. Only one man fits: Harper was a left-hander and McNally an infielder, and neither is in the Hall.",
+        "evidence": "https://www.retrosheet.org/boxesetc/H/Phoytw101.htm (Dec 15, 1920: ‘Traded by Boston Red Sox with Harry Harper, Wally Schang and Mike McNally to New York Yankees in exchange for Muddy Ruel, Del Pratt, Sammy Vick and Hank Thormahlen’; born Sept 9, 1899, Brooklyn; throws R); https://sabr.org/bioproj/person/waite-hoyt/ (same eight players, ‘starting catcher Wally Schang’); https://www.baseball-reference.com/teams/BOS/1920.shtml (Harper L, age 25); https://www.baseball-reference.com/players/h/hoytwa01.shtml (Inducted 1969, Veterans Committee).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "hints",
+        "problem": "None. Hint 1: he signed an option contract with the Giants as a 15-year-old in 1915 and went back to Erasmus Hall that fall. Hint 2: Reds radio voice for 24 years, 1942–65. Hint 2 is the more famous fact, so it helps more. Neither hint contains ‘hoyt’.",
+        "evidence": "https://sabr.org/bioproj/person/waite-hoyt/ (‘signed an option contract with the New York Giants as a 15-year-old in 1915… Hoyt returned to Erasmus Hall in the fall’; ‘radio voice for the Cincinnati Reds for 24 years, from 1942 to 1965’); https://baseballhall.org/hall-of-famers/hoyt-waite (signed with the Giants ‘as a 15-year-old at Erasmus High School in Brooklyn’; Reds play-by-play ‘for 24 years’).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "choices",
+        "problem": "None. All three wrong choices pitched for the 1920 Red Sox, so they were real Red Sox pitchers at the time of the deal, and each is definitely wrong. Pennock was a 26-year-old left-hander from Kennett Square, Pa., and came to New York on Jan 30, 1923. Jones (born 1892 in Woodsfield, Ohio) and Bush (born 1892 in Minnesota) were 27, and both still pitched for Boston in 1921 before joining the Yankees in 1922.",
+        "evidence": "https://www.baseball-reference.com/teams/BOS/1920.shtml (Jones 27 R, Bush 27 R, Pennock 26 L, Hoyt 20 R); https://www.retrosheet.org/boxesetc/P/Ppennh101.htm (born Feb 10, 1894, Kennett Square; throws L; traded Boston to Yankees Jan 30, 1923); https://www.baseball-reference.com/players/j/jonessa01.shtml and https://www.baseball-reference.com/players/b/bushjo01.shtml (BOS through 1921, NYY from 1922).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "story",
+        "problem": "None. Verified: Frazee had been ‘systematically dismantling the club’ and had sold Ruth to the Yankees. Hoyt went 19–13 in 1921 and 19–12 in 1922. In the 1921 Series he pitched three complete games: Game 2 (9 IP, 0 R), Game 5 (9 IP, 1 unearned run) and Game 8 (9 IP, 1 unearned run), so 27 IP and 0 ER. Game 8 was the clincher of a best-of-nine Series the Giants won 5–3, and it ended 1–0. The run scored in the 1st when ‘Kelly reached on an error by Peckinpaugh [Bancroft scored (unearned)]’. He won three World Series titles in the 1920s and was elected in 1969.",
+        "evidence": "https://www.retrosheet.org/boxesetc/1921/B10060NYA1921.htm, https://www.retrosheet.org/boxesetc/1921/B10100NY11921.htm and https://www.retrosheet.org/boxesetc/1921/B10130NYA1921.htm (Hoyt’s three 9-inning lines with 0 ER; Game 8 play-by-play); https://www.baseball-reference.com/postseason/1921_WS.shtml (Giants over Yankees 5–3; Game 8 Giants 1, Yankees 0, L Hoyt); https://sabr.org/bioproj/person/waite-hoyt/ (no earned run in 27 innings; lost 1–0 on Peckinpaugh’s error; three World Series titles; Frazee quote); https://baseballhall.org/hall-of-famers/hoyt-waite (19 wins in each of his first two Bronx seasons; three titles in the 1920s; elected 1969).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "media[0]",
+        "problem": "None. The file exists and shows a young pitcher in a cap with the interlocking ‘NY’. It matches the Library of Congress title ‘Hoyt, N.Y., 1921’. Commons lists it as public domain from the National Photo Company Collection at the Library of Congress, and the credit is present.",
+        "evidence": "Commons API for File:Hoyt,_N.Y.,_1921_LOC_npcc.04930.jpg (Public domain; National Photo Company Collection; Title ‘Hoyt, N.Y., 1921’; https://www.loc.gov/pictures/item/2016831272).",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 29
+  },
+  {
+    "date": "2027-02-08",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "choices[2]",
+        "problem": "Juan Guzmán wasn’t a Blue Jay in February 1999, so he isn’t a plausible pick for that exact moment. Toronto traded him to Baltimore in July 1998. He finished 1998 and opened 1999 with the Orioles, and Baltimore traded him to Cincinnati in mid-1999. The draft’s notes admit the July 1998 trade, but the brief requires each wrong choice to be on that team at the time. Kelvim Escobar fits: he started for Toronto in both 1998 and 1999 and wasn’t part of the deal.",
+        "evidence": "https://www.baseball-reference.com/players/g/guzmaju01.shtml (1998: TOR 22 GS, BAL 11 GS; 1999: BAL 21 GS, CIN 12 GS); https://www.baseball-reference.com/teams/TOR/1999.shtml (no Guzmán; Escobar 30 GS, 14–11; Hentgen 34 GS; Carpenter 24 GS); https://www.baseball-reference.com/teams/TOR/1998.shtml (Escobar 10 GS, 7–3).",
+        "suggested_fix": "\"choices\": [\"Roger Clemens\", \"Pat Hentgen\", \"Kelvim Escobar\", \"Chris Carpenter\"]  (and in notes, replace ‘Guzmán was traded to Baltimore in July 1998’ with ‘all three were on the Blue Jays in both 1998 and 1999’)"
+      },
+      {
+        "field": "hints",
+        "problem": "Hint 1 helps more than hint 2, so the order is backwards. ‘His first 13 big-league seasons with the Boston Red Sox’ points to Clemens alone. ‘Rings with the Yankees in 1999 and 2000’ fits a whole roster (Cone, Pettitte, El Duque, Mendoza and others). Both facts are correct.",
+        "evidence": "https://www.retrosheet.org/boxesetc/C/Pclemr001.htm (Boston 1984–1996, 13 seasons; debut May 15, 1984); https://www.baseball-reference.com/players/c/clemero02.shtml (BOS 13 Yrs; 2x World Series; WS appearances 1999 and 2000); https://www.baseball-reference.com/postseason/1999_WS.shtml and https://www.baseball-reference.com/postseason/2000_WS.shtml (Yankees won both).",
+        "suggested_fix": "\"hints\": [\"He went on to win World Series rings with the Yankees in 1999 and 2000.\", \"He had spent his first 13 big-league seasons with the Boston Red Sox.\"]"
+      },
+      {
+        "field": "question / story",
+        "problem": "None. Verified: on Feb 18, 1999, Toronto traded Clemens to the Yankees for Homer Bush, Graeme Lloyd and David Wells. He had five Cy Youngs by then (1986, 1987, 1991, 1997, 1998). He won the AL pitching Triple Crown in both Toronto seasons: 21 wins, 2.05 ERA and 292 strikeouts in 1997, and 20 wins, 2.65 ERA and 271 strikeouts in 1998. Wells threw his perfect game on May 17, 1998. On Friday night, June 13, 2003, at Yankee Stadium, Clemens beat the Cardinals 5–2 for his 300th win and struck out Edgar Renteria in the 2nd inning for No. 4,000.",
+        "evidence": "https://www.retrosheet.org/boxesetc/C/Pclemr001.htm (Feb 18, 1999 trade, players as stated); https://www.washingtonpost.com/archive/sports/1999/02/19/clemens-traded-to-yankees-for-wells/7d0c7ebb-43b4-49ab-8e02-dbc660783e6a/ (headline ‘Clemens traded to Yankees for Wells’); https://www.baseball-reference.com/players/c/clemero02.shtml (Cy Young 1986, 87, 91, 97, 98…; 1997 and 1998 league-leading W, ERA and SO; ‘2x Triple Crown’); https://www.baseball-almanac.com/awards/pitrip.shtml (AL Triple Crown: Clemens 1997 TOR 21/2.05/292, 1998 TOR 20/2.65/271); https://www.retrosheet.org/boxesetc/1998/B05170NYA1998.htm (Wells, May 17, 1998: 9 IP, 0 H, 0 BB, 27 BF); https://www.retrosheet.org/boxesetc/2003/B06130NYA2003.htm (Fri June 13, 2003, night, Yankee Stadium I, NYY 5 STL 2, Clemens W, 10 K, ‘4000th strikeout’ after Renteria); https://sabr.org/gamesproj/game/june-13-2003-300-wins-and-4000-ks-at-night-fans-delight/ (300th win and 4,000th K in the same 5–2 game).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "media[0]",
+        "problem": "None. oEmbed returns HTTP 200 from the MLB Vault channel, and the title matches the draft exactly. It shows the 300th-win, 4,000th-strikeout night the story describes. The question is about a trade, which has no ‘moment’ to show, so a video of the story’s highlight is reasonable.",
+        "evidence": "curl oEmbed for 0EsGlYUQkqA: 200, {\"title\":\"6/13/03: Roger Clemens' 300th Win & 4,000th Strikeout\",\"author_name\":\"MLB Vault\"}.",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "g2",
+        "problem": "Collisions, none of them give-aways. Roger Clemens is a wrong choice on Feb 19 (2027-02-b, the Mussina question), which comes after this day. David Wells was the Dec 29 answer, an earlier day. The story prints ‘1998’ (Mar 29’s answer is 1998, the 114-win year) only as a Triple Crown season. Hint 1 prints ‘Boston Red Sox’, the Apr 2 answer for the 1923 Stadium opener, only as his first team. Neither reveals those days’ facts.",
+        "evidence": "content/drafts/2027-02-b.json 2027-02-19 choices; content/season/2026-12.json 2026-12-29; content/topics.md rows 2027-03-29, 2027-04-02.",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 21
+  },
+  {
+    "date": "2027-02-09",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "choices",
+        "problem": "The question says ‘a big left-hander’, but A.J. Burnett and Joba Chamberlain are right-handers, so the question itself rules them out. The January check replaced right-handers in a lefty question for the same reason. That leaves only Pettitte as a real alternative. Better choices: Andy Pettitte (2009 Yankees lefty, won the ALCS clincher), Johan Santana (lefty whose six-year, $137.5 million Mets deal was the record Sabathia broke) and Cliff Lee (lefty, 2008 AL Cy Young with Cleveland; the Yankees later chased him). All three are definitely wrong: none signed with the Yankees in December 2008, and none was the 2009 ALCS MVP. If you’d rather keep to 2009 Yankees teammates, Dámaso Marte and Phil Coke were the lefties in that ALCS bullpen.",
+        "evidence": "https://www.baseball-reference.com/postseason/2009_ALCS.shtml (MVP CC Sabathia; Yankees pitchers included Pettitte, Marte, Coke, Burnett, Chamberlain); https://www.espn.com/mlb/news/story?id=3759182 (‘the 28-year-old left-hander’; prior record ‘a $137.5 million, six-year contract agreed to by Johan Santana’ with the Mets); https://www.baseball-reference.com/awards/cya.shtml (2008 AL Cy Young Cliff Lee, CLE).",
+        "suggested_fix": "\"choices\": [\"CC Sabathia\", \"Andy Pettitte\", \"Johan Santana\", \"Cliff Lee\"]  (and in notes, replace ‘Wrong choices are 2009 Yankees starters and Chamberlain; Burnett also signed that December.’ with ‘Wrong choices are left-handers: Pettitte (2009 Yankees), Santana (the record contract Sabathia passed) and Lee (2008 AL Cy Young with Cleveland).’)"
+      },
+      {
+        "field": "hints[1]",
+        "problem": "Hint 2 gives away an accepted answer. ‘He goes by his initials, which stand for Carsten Charles’ tells the player his name is ‘C.C.’ The accept list takes ‘cc’ and ‘c c’, so he can score a double just by reading the hint, without knowing the player. The fact itself is true, but it breaks rule (e): a hint must not give away the answer or anything on the accept list. A replacement that helps a lot without spelling the answer is his 2008 run in Milwaukee.",
+        "evidence": "https://www.baseball-reference.com/players/s/sabatc.01.shtml (2008: CLE 6–8; MIL 11–2, 1.65 ERA, 17 GS, 7 CG, 3 SHO); https://www.si.com/mlb/2018/08/02/cc-sabathia-brewers-trade-indians-2008 and https://www.mlb.com/cut4/cc-sabathia-pitches-brewers-to-2008-postseason-c286551606 (traded by Cleveland to Milwaukee July 7, 2008; 11–2, 1.65 ERA; pitched the Brewers into the postseason on the final day). site/app.js norm() turns ‘C.C.’ into ‘c c’, which the accept list matches.",
+        "suggested_fix": "\"He spent the second half of 2008 with the Milwaukee Brewers, going 11–2 after a midseason trade from Cleveland.\""
+      },
+      {
+        "field": "question / hints[0] / story",
+        "problem": "None. Verified: he agreed on Dec 10, 2008 to seven years and $161 million ($23 million a year), ‘by far the biggest contract for any pitcher in history’, passing Santana. He won the 2007 AL Cy Young with Cleveland (19–7). In the 2009 ALCS he started Game 1 (8 IP, 1 ER) and Game 4 (8 IP, 1 ER), so 2–0 with a 1.13 ERA over 16 IP. He was ALCS MVP, and the Yankees beat the Angels 4–2 and then the Phillies 4–2. He struck out No. 3,000 on April 30, 2019 at Arizona, the third lefty after Carlton and Randy Johnson, and retired after 2019. He was elected by the BBWAA in 2025 on 342 of 394 ballots.",
+        "evidence": "https://www.espn.com/mlb/news/story?id=3759182 (Dec 10, 2008; seven years, $161M; 2007 Cy Young 19–7); https://www.foxnews.com/story/cc-sabathia-yankees-reportedly-agree-on-record-161m-deal (AP, Dec 10, 2008: ‘a $161 million, seven-year contract’, ‘the richest for a pitcher in baseball history’, topping Santana’s $137.5 million); https://www.retrosheet.org/boxesetc/2009/B10160NYA2009.htm and https://www.retrosheet.org/boxesetc/2009/B10200ANA2009.htm (8 IP, 1 ER in each); https://www.baseball-reference.com/postseason/2009_ALCS.shtml (Yankees 4–2, MVP Sabathia); https://baseballhall.org/discover/sabathia-3000th-strikeout-cements-hall-of-fame-legacy (April 30, 2019 vs. Arizona; joined Carlton and Johnson); https://baseballhall.org/hall-of-famers/sabathia-cc (third left-hander to 3,000; retired after 2019; Class of 2025); https://www.baseball-reference.com/players/s/sabatc.01.shtml (BBWAA 2025, 342/394; last game Sept 24, 2019).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "media[0]",
+        "problem": "None. oEmbed returns HTTP 200 from MLB Vault, and the title matches the draft exactly. A 2009 season highlight reel fits the question.",
+        "evidence": "curl oEmbed for c4TuyUWQKOE: 200, {\"title\":\"CC Sabathia's 2009 season highlights (Ace leads Yankees to World Series title!)\",\"author_name\":\"MLB Vault\"}.",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "g2",
+        "problem": "Collisions, none of them give-aways. CC Sabathia was a wrong choice on Jan 25 (season, the Pettitte question), an earlier day, which is harmless. The story and video title print ‘2009’, the Apr 5 answer in topics.md (the year the new Stadium opened), but only as the ALCS and title season, never with the ballpark. Joba Chamberlain, a wrong choice here, is the May 24 answer. topics.md allows that, and the choices fix above removes him anyway.",
+        "evidence": "content/season/2027-01-c.json 2027-01-25 choices; content/topics.md rows 2027-04-05, 2027-05-24.",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 22
+  },
+  {
+    "date": "2027-02-10",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "story[0]",
+        "problem": "‘with family and friends in the crowd’: only half of this has two sources. That his family was there is confirmed twice. The SABR Games Project says his parents and two sisters attended, and the SABR bio quotes Kubek recalling ‘relatives and friends’. But ‘friends’ rests only on Kubek’s own recollection in that one SABR bio, and the Games Project account mentions family only. The spec wants two sources per fact, so say ‘family’ only.",
+        "evidence": "https://sabr.org/gamesproj/game/october-5-1957-yankees-tony-kubek-comes-home-hits-two-world-series-home-runs-in-milwaukee/ (‘In attendance were his parents and two sisters’; no friends mentioned); https://sabr.org/bioproj/person/tony-kubek/ (Kubek: ‘the stands were filled with relatives and friends who had known me all my life’).",
+        "suggested_fix": "\"His two homers came in Game 3 against the Braves, a 12–3 Yankees win, with his family in the crowd. He had hit only three home runs all season.\""
+      },
+      {
+        "field": "g2 (story[1])",
+        "problem": "Collision with a later answer. The story prints ‘Ford C. Frick’, and topics.md has ‘Ford Frick’ as the Jun 3 answer (the commissioner behind the Maris ‘asterisk’). Here it is only the award’s name and doesn’t tie Frick to the asterisk, so it is a mild risk, not a direct give-away. Still, the brief asks for this kind of print to be caught, and the fix costs nothing. If you’d rather keep the award’s proper name, leave it and accept the small risk for Jun 3.",
+        "evidence": "content/topics.md row 2027-06-03 (‘Ford Frick | Commissioner behind the \"asterisk\"’); https://baseballhall.org/discover-more/awards/frick/tony-kubek (2009 Ford C. Frick Award winner).",
+        "suggested_fix": "\"He later called games for the Blue Jays from 1977 to 1989 and for the Yankees from 1990 to 1994. In 2009 he received the Hall of Fame’s annual award for broadcasters.\""
+      },
+      {
+        "field": "g2 (other files)",
+        "problem": "Collisions, none of them give-aways for this day. Tony Kubek is a wrong choice on Dec 27 (season, the Richardson question), an earlier day, which reveals nothing about his rookie award. Feb 18 (2027-02-b, the Tresh question) prints ‘Tony Kubek’ in its question and story, but it comes after this day. If Feb 18 ever moved before Feb 10, it would give this answer away. The story’s ‘2009’ (the Apr 5 answer) is just the year of the award.",
+        "evidence": "content/season/2026-12.json 2026-12-27 choices; content/drafts/2027-02-b.json 2027-02-18 question (‘…while Tony Kubek was on military duty…’); content/topics.md row 2027-04-05.",
+        "suggested_fix": "No change, as long as Feb 18 stays after Feb 10."
+      },
+      {
+        "field": "question / hints / choices",
+        "problem": "None. Verified: Kubek was born Oct 12, 1935 in Milwaukee. In 1957 he hit .297 with 3 homers, played SS 41, 3B 38, LF 31 and CF 22 games, and was AL Rookie of the Year. Hint 1: Game 3 on Oct 5, 1957 at County Stadium, homers in the 1st (off Buhl) and 7th (off Trowbridge). Hint 2: NBC Game of the Week analyst (backup games 1966–68, the main game from 1969), 11 World Series for NBC. Hint 2 is the more famous fact for a fan his age. The wrong choices were all 1957 Yankees infielders, and each is definitely wrong. Richardson hit .256 and McDougald .289 (McDougald was the 1951 ROY). Lumpe hit .340 in 40 games but didn’t win the award. Only Kubek is marked as a rookie on the team page.",
+        "evidence": "https://www.baseball-reference.com/players/k/kubekto01.shtml (born Milwaukee; 1957: 127 G, .297, 3 HR; SS 41, 3B 38, LF 31, CF 22; ROY-1); https://sabr.org/bioproj/person/tony-kubek/ (31 LF, 22 CF, 41 SS, 38 3B; .297; ROY; ‘11 World Series’; Blue Jays 1977–1989; Yankees 1990–1994; 2009 Frick); https://www.retrosheet.org/boxesetc/1957/B10050MLN1957.htm (Sat Oct 5, 1957, County Stadium, NYY 12 MLN 3; Kubek 5 AB, 3 R, 3 H, 4 RBI, HRs off Buhl and Trowbridge); https://baseballhall.org/discover-more/awards/frick/tony-kubek (NBC backup games 1966–68, primary 1969; ‘11 World Series and 14 American League Championship Series for NBC’; Blue Jays on TSN and CTV 1977–89; Yankees and MSG 1990–94); https://www.baseball-reference.com/teams/NYY/1957.shtml (Richardson .256, McDougald .289, Lumpe .340 in 40 G; only Kubek marked rookie).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "media[0]",
+        "problem": "No problem with the image. The file exists and shows a smiling young player in a Yankees cap. Commons sources it to the Baseball Digest cover of April 1961 and tags it PD-US-not renewed (Baseball Digest pre-1964). A retail listing confirms that issue’s cover was Kubek. The credit is present. Optional: the draft’s notes say no video exists, but YouTube id KeSnY1hF3Zc returns HTTP 200 with the title ‘1957 World Series Game 3 New York Yankees vs. Milwaukee Braves’. It is on the third-party ThisDayInBaseball channel, not an official one, and I couldn’t watch it, so it isn’t ready to add as is. MLB.com also hosts ‘1957 WS Gm3: Tony Kubek’s two home runs’, but that isn’t a YouTube embed.",
+        "evidence": "Commons wikitext for File:Tony_Kubek_1961.png (Source: Baseball Digest, front cover, April 1961; Permission {{PD-US-not renewed, Baseball Digest pre-1964}}); https://www.amazon.com/Baseball-Digest-April-1961-Yankees/dp/B00P470TEQ (listing ‘Baseball Digest April 1961: Tony Kubek’); oEmbed for KeSnY1hF3Zc: 200, author ThisDayInBaseball; https://www.mlb.com/video/kubek-s-two-home-runs.",
+        "suggested_fix": "Keep the image as is. Optionally, after a person watches it and confirms it shows Kubek’s two homers, add {\"type\": \"youtube\", \"id\": \"KeSnY1hF3Zc\", \"title\": \"1957 World Series Game 3 New York Yankees vs. Milwaukee Braves\"} before the image."
+      }
+    ],
+    "checked_claims": 26
+  }
+]

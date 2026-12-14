@@ -7,7 +7,6 @@
     "answer": "Tino Martinez",
     "accept": [
       "tino martinez",
-      "martinez",
       "tino",
       "constantino martinez"
     ],
@@ -181,8 +180,8 @@
       "fred peterson"
     ],
     "hints": [
-      "He won 20 games for the Yankees in 1970 and made the All-Star team that year.",
-      "He started the Yankees’ final game at Yankee Stadium before it closed for renovation, on September 30, 1973."
+      "He started the Yankees’ final game at Yankee Stadium before it closed for renovation, on September 30, 1973.",
+      "He won 20 games for the Yankees in 1970 and made the All-Star team that year."
     ],
     "choices": [
       "Fritz Peterson",
@@ -266,7 +265,7 @@
     ],
     "hints": [
       "He was a left-handed slugger who had been born in Seattle.",
-      "His first name was Ken. Years later on Seinfeld, Frank Costanza screamed at George Steinbrenner about this trade."
+      "Years later on Seinfeld, Frank Costanza screamed at George Steinbrenner about this trade. He had hit 27 home runs as Seattle’s designated hitter in 1987."
     ],
     "choices": [
       "Ken Phelps",
@@ -343,7 +342,7 @@
       "John Flaherty"
     ],
     "story": [
-      "Posada wasn’t always a catcher. The Yankees drafted him as a second baseman in the 24th round in 1990 and moved him behind the plate after the 1991 season. He went on to make five All-Star teams and win five Silver Slugger awards.",
+      "Posada wasn’t always a catcher. The Yankees drafted him in the 24th round in 1990, played him at second base in his first pro season and moved him behind the plate after it. He went on to make five All-Star teams and win five Silver Slugger awards.",
       "The Yankees had first drafted him in the 43rd round in 1989, but he stayed in school. His father, Jorge Sr., had left Cuba for Puerto Rico and spent about four decades as a big league scout."
     ],
     "media": [
@@ -351,7 +350,7 @@
         "type": "image",
         "src": "media/2027-02-15-jorge-posada.jpg",
         "alt": "Jorge Posada in a Yankees warmup jacket before a game in Baltimore",
-        "credit": "Photo: Keith Allison, CC BY-SA 2.0, via Wikimedia Commons",
+        "credit": "Photo: Keith Allison, CC BY-SA 2.0, via Wikimedia Commons (cropped)",
         "page": "https://commons.wikimedia.org/wiki/File:Jorge_Posada_2009.jpg"
       }
     ],
@@ -389,7 +388,7 @@
         "supports": "wrong choice: John Flaherty caught for the Yankees 2003–05"
       }
     ],
-    "notes": "Later-day check: Posada’s No. 20 is the Mar 24 answer, so the number is left out of the hints and story, and the photo was picked so the number isn’t prominent (only a tiny “20” on his mitt). The new-Stadium first homer was dropped because 2009 is the Apr 5 answer; Jim Leyritz (Jun 18) and José Molina (Apr 22) avoided as wrong choices. Heads-up: the approved Jan 30 story already lists “Derek Jeter, Mariano Rivera, Jorge Posada and Andy Pettitte” together. This is an Easy question most fans know anyway, but the checker may want a different angle. Unused image site/media/2027-02-15-posada-rivera-jeter.jpg (already committed) can be deleted; it shows No. 20."
+    "notes": "Later-day check: Posada’s No. 20 is the Mar 24 answer, so the number is left out of the hints and story, and the photo is cropped above his mitt, which showed a small “20”. The new-Stadium first homer was dropped because 2009 is the Apr 5 answer; Jim Leyritz (Jun 18) and José Molina (Apr 22) avoided as wrong choices. The approved Jan 30 story listed Posada with Jeter, Rivera and Pettitte; his name was taken out of it on Dec 14."
   },
   {
     "date": "2027-02-16",
@@ -399,9 +398,7 @@
     "answer": "Hideki Matsui",
     "accept": [
       "hideki matsui",
-      "matsui",
-      "godzilla",
-      "hideki"
+      "matsui"
     ],
     "hints": [
       "In his first game at Yankee Stadium, on April 8, 2003, he hit a grand slam.",
@@ -488,8 +485,7 @@
     "answer": "5",
     "accept": [
       "5",
-      "five",
-      "five years"
+      "five"
     ],
     "hints": [
       "The deal covered every season Reggie played in pinstripes.",
@@ -503,18 +499,13 @@
     ],
     "story": [
       "Reggie chose New York even though another team offered him more money. In his five Yankees seasons he hit 144 home runs, and the Yankees won the World Series in 1977 and 1978.",
-      "When the deal ran out, he signed with the California Angels. In his first game back at Yankee Stadium, on April 27, 1982, he homered off Ron Guidry in a 3–1 Angels win."
+      "He made the All-Star team in all five of his Yankees seasons. When the deal ran out after the 1981 World Series, he signed with the California Angels."
     ],
     "media": [
       {
         "type": "youtube",
         "id": "NPS-gCKwNyQ",
         "title": "Reggie Jackson Interview on Signing with the New York Yankees (November 29, 1976)"
-      },
-      {
-        "type": "youtube",
-        "id": "F1M9tniZ7mc",
-        "title": "CAL@NYY: Reggie homers in Yankee Stadium return"
       }
     ],
     "sources": [
@@ -524,7 +515,7 @@
       },
       {
         "url": "https://baseballhall.org/discover/inside-pitch/jackson-signs-free-agent-contract",
-        "supports": "Nov. 29, 1976: five-year contract with the Yankees; he turned down more money from the Expos"
+        "supports": "Nov. 29, 1976: five-year contract with the Yankees; he turned down more money from the Expos; an All-Star in each of his five Yankees seasons"
       },
       {
         "url": "https://www.mlb.com/cut4/reggie-jackson-signs-with-yankees-in-1976/c-158356318",
@@ -536,23 +527,11 @@
       },
       {
         "url": "https://www.baseball-reference.com/players/j/jacksre01.shtml",
-        "supports": "Yankees 1977–1981; HR by season 32, 27, 29, 41, 15 = 144; Angels from 1982"
+        "supports": "Yankees 1977–1981; HR by season 32, 27, 29, 41, 15 = 144; Angels from 1982; All-Star in 1977, 1978, 1979, 1980 and 1981"
       },
       {
         "url": "https://www.baseball-reference.com/postseason/1981_WS.shtml",
         "supports": "Dodgers beat the Yankees in the 1981 World Series"
-      },
-      {
-        "url": "https://www.retrosheet.org/boxesetc/1982/B04270NYA1982.htm",
-        "supports": "April 27, 1982 at Yankee Stadium: Reggie Jackson HR off Guidry in the 7th; Angels 3, Yankees 1"
-      },
-      {
-        "url": "https://www.mlb.com/news/reggie-jackson-top-moments",
-        "supports": "returning to Yankee Stadium with the Angels, he homered in the 7th off Guidry to clinch a 3–1 win"
-      },
-      {
-        "url": "https://www.baseball-reference.com/teams/CAL/1982-schedule-scores.shtml",
-        "supports": "April 27 was the Angels’ first 1982 game at Yankee Stadium"
       }
     ],
     "notes": "Years verified: SABR, the Hall of Fame, MLB.com and CBS all say five years. Dollar figure left out because sources disagree ($2.96M SABR, $3M MLB.com, $3.5M Hall/CBS). Accept list leaves out “5 years” on purpose: the app’s fuzzy matcher (1 edit allowed for strings of 5+ characters) would then also accept “3 years,” “4 years” and “6 years.” “five years” is safe (allows 2 edits; “four years” is 3 away). Signing video is from a non-official channel (Foggy Melson Sports); the 1982 clip is MLB’s. Story doesn’t name the Expos because Montreal is the May 5 answer."
@@ -587,7 +566,7 @@
       {
         "type": "image",
         "src": "media/2027-02-18-tom-tresh.jpg",
-        "alt": "Tom Tresh in Yankees pinstripes, posing with a bat at Yankee Stadium",
+        "alt": "Tom Tresh in Yankees pinstripes, posing with a bat",
         "credit": "Photo: Requena Pan American Photos, public domain (published without copyright notice), via Wikimedia Commons",
         "page": "https://commons.wikimedia.org/wiki/File:Tom_Tresh_-_New_York_Yankees.jpg"
       }
@@ -666,9 +645,9 @@
     ],
     "choices": [
       "Mike Mussina",
-      "Roger Clemens",
-      "Andy Pettitte",
-      "Chien-Ming Wang"
+      "Chien-Ming Wang",
+      "Carl Pavano",
+      "Sidney Ponson"
     ],
     "story": [
       "Mussina signed a six-year, $88.5 million deal and finally won No. 20 in his last start, on September 28, 2008, with six shutout innings at Fenway. He was the oldest first-time 20-game winner, and he joined Sandy Koufax on the short list of pitchers who retired right after a 20-win season.",
@@ -713,11 +692,7 @@
       },
       {
         "url": "https://www.baseball-reference.com/teams/NYY/2008.shtml",
-        "supports": "wrong choices: in 2008 Mussina went 20–9, Pettitte 14–14 and Wang 8–2; Clemens is not on the 2008 roster"
-      },
-      {
-        "url": "https://www.baseball-reference.com/players/c/clemero02.shtml",
-        "supports": "wrong choice: Clemens’s last season was 2007; he won 20 several times earlier"
+        "supports": "wrong choices: in 2008 Mussina (R) went 20–9; Wang (R) 8–2, Pavano (R) 4–2 and Ponson (R) 4–4, none of them ever a 20-game winner"
       },
       {
         "url": "https://www.baseball-reference.com/postseason/2009_WS.shtml",
@@ -748,7 +723,7 @@
       "Roy White"
     ],
     "story": [
-      "The Yankees also sent $200,000 and two minor league pitchers. One, LaMarr Hoyt, won the AL Cy Young Award for the White Sox in 1983. Gamble hit 31 homers for Chicago in 1977, while Dent played shortstop for the Yankees’ 1977 and 1978 champions.",
+      "The Yankees also sent cash and two minor league pitchers. One, LaMarr Hoyt, won the AL Cy Young Award for the White Sox in 1983. Gamble hit 31 homers for Chicago in 1977, while Dent played shortstop for the Yankees’ 1977 and 1978 champions.",
       "Gamble came back to New York in a July 1979 trade with Texas and stayed through 1984. His Topps Traded card from that first Yankees season shows him in a Yankees cap, airbrushed onto an older photo, so the big Afro is still there."
     ],
     "media": [
@@ -761,7 +736,7 @@
     "sources": [
       {
         "url": "https://www.baseball-reference.com/players/g/gamblos01.shtml",
-        "supports": "Nov. 22, 1975 trade from Cleveland; April 5, 1977 trade with Polinsky, Hoyt and $200,000 for Dent; 31 HR for Chicago in 1977; July 30, 1979 trade back to the Yankees; Yankees through 1984"
+        "supports": "Nov. 22, 1975 trade from Cleveland; April 5, 1977 trade with Polinsky, Hoyt and cash for Dent; 31 HR for Chicago in 1977; July 30, 1979 trade back to the Yankees; Yankees through 1984"
       },
       {
         "url": "https://sabr.org/bioproj/person/oscar-gamble/",

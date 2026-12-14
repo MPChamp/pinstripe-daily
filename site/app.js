@@ -51,16 +51,22 @@ function lev(a, b) {
   }
   return prev[b.length];
 }
+// Anything with a number in it gets no typo allowance: "12 rings" is not "10 rings".
+const NUMBERISH = /\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b/;
 function match(guess, accept) {
   const g = norm(guess);
   if (!g) return false;
+  const nums = g.match(/\d+/g) || [];
   return accept.some(x => {
     const a = norm(x);
     if (!a) return false;
     if (g === a) return true;
-    const tol = /^\d+$/.test(a) ? 0 : a.length >= 8 ? 2 : a.length >= 5 ? 1 : 0;
+    const tol = NUMBERISH.test(a) ? 0 : a.length >= 8 ? 2 : a.length >= 5 ? 1 : 0;
     if (tol && lev(g, a) <= tol) return true;
-    return a.length >= 3 && (" " + g + " ").includes(" " + a + " ");
+    if (!(" " + g + " ").includes(" " + a + " ")) return false;
+    // A bare number counts inside a longer guess ("5 years") only if the guess names no other number.
+    if (/^\d+$/.test(a)) return nums.every(n => n === a);
+    return a.length >= 3;
   });
 }
 

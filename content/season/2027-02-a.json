@@ -9,12 +9,11 @@
       "alex rodriguez",
       "rodriguez",
       "a-rod",
-      "arod",
-      "alex"
+      "arod"
     ],
     "hints": [
       "That winter, a deal that would have sent him to the Red Sox fell apart.",
-      "He had worn No. 3 with Texas, but the Yankees had retired that number for Babe Ruth, so he switched to No. 13."
+      "He had worn a different number with Texas, but the Yankees had long since retired it, so he switched to No. 13."
     ],
     "choices": [
       "Alex Rodriguez",
@@ -23,7 +22,7 @@
       "Edgar Rentería"
     ],
     "story": [
-      "The Yankees needed a third baseman because Aaron Boone, their 2003 ALCS hero, had torn up his knee playing pickup basketball. Texas also agreed to pay $67 million of the $179 million left on A-Rod’s record 10-year, $252 million contract.",
+      "The Yankees needed a third baseman because their starter there had torn up his knee playing pickup basketball that January. Texas also agreed to pay $67 million of the $179 million left on A-Rod’s record 10-year, $252 million contract.",
       "Texas got to pick the player to be named from a pool of Yankees prospects that included Robinson Canó. The Rangers chose shortstop Joaquín Árias. A-Rod went on to win AL MVP awards as a Yankee in 2005 and 2007."
     ],
     "media": [
@@ -100,17 +99,17 @@
     ],
     "hints": [
       "He grew up in Linden, California, and the Giants and Padres both tried to sign him that winter.",
-      "That season he hit 62 home runs, breaking Roger Maris’s American League record."
+      "That season he set the American League record for home runs in a season and was named AL MVP."
     ],
     "choices": [
       "Aaron Judge",
-      "Giancarlo Stanton",
+      "Josh Donaldson",
       "Anthony Rizzo",
       "Gleyber Torres"
     ],
     "story": [
       "Hal Steinbrenner closed the deal while on vacation in Italy. He pulled over at a highway rest area to call Judge and offer the ninth year he wanted.",
-      "Derek Jeter sat beside Judge at the Yankee Stadium press conference. The captains before him include Lou Gehrig, Thurman Munson, Ron Guidry, Don Mattingly and Jeter."
+      "Derek Jeter joined Judge on the dais at the Yankee Stadium press conference. The captains before him include Lou Gehrig, Thurman Munson, Ron Guidry, Don Mattingly and Jeter."
     ],
     "media": [
       {
@@ -144,7 +143,7 @@
         "supports": "Linden HS (Linden, CA); 62 HR in 2022; 2022 AL MVP"
       }
     ],
-    "notes": "Question says 'slugger' rather than 'right fielder' because Judge played mostly center field in 2022. Steinbrenner first texted Judge, then called; the story says only that he called, which every source agrees on. Image is the Commons file described as Aaron Judge in May 2023; no jersey number is visible, so the checker may prefer to drop it and keep only the video."
+    "notes": "Question says 'slugger' rather than 'right fielder' because Judge played mostly center field in 2022. Steinbrenner first texted Judge, then called; the story says only that he called, which every source agrees on. Image is the Commons file described as Aaron Judge in May 2023; no jersey number is visible, so the checker may prefer to drop it and keep only the video. Giancarlo Stanton (Feb 4 answer) swapped out as a wrong choice for Josh Donaldson, a 2022 Yankee."
   },
   {
     "date": "2027-02-03",
@@ -228,8 +227,8 @@
       "Dee Gordon"
     ],
     "story": [
-      "He had led the majors with 59 homers and 132 RBIs. With Aaron Judge, who hit 52 as a rookie, the Yankees now had both of 2017’s 50-homer men.",
-      "In his first game as a Yankee, on Opening Day 2018 in Toronto, he homered twice in a 6–1 win. The deal echoed another Yankees blockbuster: in 2004 they had traded for reigning MVP Alex Rodriguez."
+      "He had led the majors with 59 homers and 132 RBIs, and he arrived in New York to team up with Aaron Judge.",
+      "In his Yankees debut, on Opening Day 2018 in Toronto, he homered twice in a 6–1 win. The deal echoed another Yankees blockbuster: in 2004 they had traded for reigning MVP Alex Rodriguez."
     ],
     "media": [
       {
@@ -295,7 +294,7 @@
     ],
     "choices": [
       "Fort Lauderdale",
-      "St. Petersburg",
+      "Miami",
       "Pompano Beach",
       "West Palm Beach"
     ],
@@ -346,7 +345,7 @@
         "supports": "Yankees won the 1961 World Series, so the 1962 camp was the defending champions"
       }
     ],
-    "notes": "Years 1962–95 come from the Florida Grapefruit League and Spring Training Online, which agree; I couldn't reach a newspaper archive for a third. Some web pages say the Yankees 'moved to Tampa in 1995' loosely; every source agrees the first Tampa spring was 1996. St. Petersburg is a deliberate wrong choice: the Yankees trained there before 1962, so it is definitely wrong for 1962–95. Pompano Beach and West Palm Beach were nearby East Coast spring sites of the era. I left out the stadium's 2019 demolition because I could only date it from Wikipedia."
+    "notes": "Years 1962–95 come from the Florida Grapefruit League and Spring Training Online, which agree; I couldn't reach a newspaper archive for a third. Some web pages say the Yankees 'moved to Tampa in 1995' loosely; every source agrees the first Tampa spring was 1996. St. Petersburg was dropped as a wrong choice because hint 1 already names it as the earlier camp; Miami (the Orioles’ spring home of the era), Pompano Beach and West Palm Beach were nearby East Coast spring sites of the era. I left out the stadium's 2019 demolition because I could only date it from Wikipedia."
   },
   {
     "date": "2027-02-06",
@@ -506,13 +505,13 @@
       "rocket"
     ],
     "hints": [
-      "He had spent his first 13 big-league seasons with the Boston Red Sox.",
-      "He went on to win World Series rings with the Yankees in 1999 and 2000."
+      "He went on to win World Series rings with the Yankees in 1999 and 2000.",
+      "He had spent his first 13 big-league seasons with the Boston Red Sox."
     ],
     "choices": [
       "Roger Clemens",
       "Pat Hentgen",
-      "Juan Guzmán",
+      "Kelvim Escobar",
       "Chris Carpenter"
     ],
     "story": [
@@ -565,10 +564,14 @@
       },
       {
         "url": "https://www.baseball-reference.com/teams/TOR/1998.shtml",
-        "supports": "wrong choices Hentgen, Guzmán and Carpenter all pitched for the 1998 Blue Jays; none went to the Yankees in this deal"
+        "supports": "wrong choices Hentgen, Escobar and Carpenter all pitched for the 1998 Blue Jays; none went to the Yankees in this deal"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/TOR/1999.shtml",
+        "supports": "wrong choices Hentgen, Escobar and Carpenter were still Blue Jays starters in 1999"
       }
     ],
-    "notes": "Wrong choices are Clemens's Toronto rotation-mates (Guzmán was traded to Baltimore in July 1998). Skipped a uniform-number detail: Baseball-Reference shows him in No. 12 and then No. 22 in 1999, and I couldn't confirm the reason with a second source. No image: the Commons API was rate-limiting me at the time; the MLB Vault video covers the 300th-win night."
+    "notes": "Wrong choices are Clemens's Toronto rotation-mates (all three were on the Blue Jays in both 1998 and 1999). Skipped a uniform-number detail: Baseball-Reference shows him in No. 12 and then No. 22 in 1999, and I couldn't confirm the reason with a second source. No image: the Commons API was rate-limiting me at the time; the MLB Vault video covers the 300th-win night."
   },
   {
     "date": "2027-02-09",
@@ -584,13 +587,13 @@
     ],
     "hints": [
       "He had won the 2007 AL Cy Young Award with Cleveland.",
-      "He goes by his initials, which stand for Carsten Charles."
+      "He spent the second half of 2008 with the Milwaukee Brewers, going 11–2 after a midseason trade from Cleveland."
     ],
     "choices": [
       "CC Sabathia",
-      "A.J. Burnett",
       "Andy Pettitte",
-      "Joba Chamberlain"
+      "Johan Santana",
+      "Cliff Lee"
     ],
     "story": [
       "In the 2009 ALCS, Sabathia went 2–0 with a 1.13 ERA in two starts as the Yankees beat the Angels in six games. Then they beat the Phillies in the World Series.",
@@ -639,9 +642,21 @@
       {
         "url": "https://www.espn.com/mlb/story/_/id/26586208/cc-3k-stories-sabathia-most-significant-strikeouts",
         "supports": "April 30, 2019 in Phoenix; only the third lefty to reach 3,000"
+      },
+      {
+        "url": "https://www.espn.com/mlb/news/story?id=3759182",
+        "supports": "Sabathia a left-hander; the previous record for a pitcher was Johan Santana’s six-year, $137.5 million deal with the Mets (wrong choice)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/awards/cya.shtml",
+        "supports": "wrong choice: Cliff Lee won the 2008 AL Cy Young with Cleveland, Sabathia the 2007 award"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/s/sabatc.01.shtml",
+        "supports": "2008: Cleveland 6–8, then Milwaukee 11–2 with a 1.65 ERA after the July trade"
       }
     ],
-    "notes": "The HOF bio says he 'signed a nine-year deal with the Yankees', which conflicts with every contemporary report (seven years, $161M; he later added years in 2011), so it isn't cited for the contract. 'Then a record for a pitcher' is worded historically. Wrong choices are 2009 Yankees starters and Chamberlain; Burnett also signed that December. Accept includes 'c c' so 'C.C.' works. No image: the Commons search returned nothing at the time; the MLB Vault video covers his 2009 season."
+    "notes": "The HOF bio says he 'signed a nine-year deal with the Yankees', which conflicts with every contemporary report (seven years, $161M; he later added years in 2011), so it isn't cited for the contract. 'Then a record for a pitcher' is worded historically. Wrong choices are left-handers: Pettitte (2009 Yankees), Santana (the record contract Sabathia passed) and Lee (2008 AL Cy Young with Cleveland). Accept includes 'c c' so 'C.C.' works. No image: the Commons search returned nothing at the time; the MLB Vault video covers his 2009 season."
   },
   {
     "date": "2027-02-10",
@@ -664,8 +679,8 @@
       "Jerry Lumpe"
     ],
     "story": [
-      "His two homers came in Game 3 against the Braves, a 12–3 Yankees win, with family and friends in the crowd. He had hit only three home runs all season.",
-      "He later called games for the Blue Jays from 1977 to 1989 and for the Yankees from 1990 to 1994. In 2009 he received the Hall of Fame’s Ford C. Frick Award for broadcasting."
+      "His two homers came in Game 3 against the Braves, a 12–3 Yankees win, with his family in the crowd. He had hit only three home runs all season.",
+      "He later called games for the Blue Jays from 1977 to 1989 and for the Yankees from 1990 to 1994. In 2009 he received the Hall of Fame’s annual award for broadcasters."
     ],
     "media": [
       {

@@ -3,7 +3,7 @@
     "date": "2027-02-21",
     "level": "Stumper",
     "category": "Name the city",
-    "question": "Babe Ruth’s first spring training as a Yankee came in 1920, a few weeks after his sale from the Red Sox. In which Florida city did the Yankees train that spring?",
+    "question": "Babe Ruth’s first spring training as a Yankee came in 1920, soon after his sale from the Red Sox. In which Florida city did the Yankees train that spring?",
     "answer": "Jacksonville",
     "accept": [
       "jacksonville",
@@ -29,7 +29,7 @@
       {
         "type": "image",
         "src": "media/2027-02-21-babe-ruth-1920.jpg",
-        "alt": "Babe Ruth in Yankees pinstripes holding a bat in 1920, his first season with the team",
+        "alt": "Babe Ruth in Yankees pinstripes, holding a bat in front of the grandstand netting, early in his Yankees career",
         "credit": "Photo: Bain News Service, public domain, via Wikimedia Commons",
         "page": "https://commons.wikimedia.org/wiki/File:1920_Babe_Ruth_by_Bain.jpg"
       }
@@ -183,7 +183,7 @@
       "Bill Mueller"
     ],
     "story": [
-      "Damon got the haircut at a Manhattan salon the day before he was introduced at Yankee Stadium. “He looks like a Yankee, he sounds like a Yankee and he is a Yankee,” Steinbrenner said in a statement.",
+      "Damon got the haircut the day before he was introduced at Yankee Stadium. “He looks like a Yankee, he sounds like a Yankee and he is a Yankee,” Steinbrenner said in a statement.",
       "His best pinstriped moment came in Game 4 of the 2009 World Series in Philadelphia. With two outs in the 9th of a 4–4 game, he singled, then stole second and third on one play because the shift left third uncovered. Alex Rodriguez doubled him home in a 7–4 win.",
       "The Yankees finished off the Phillies in six games."
     ],
@@ -196,7 +196,7 @@
       {
         "type": "image",
         "src": "media/2027-02-23-johnny-damon.jpg",
-        "alt": "A smiling, clean-shaven Johnny Damon in a Yankees cap with sunglasses on the brim, 2009",
+        "alt": "A smiling, short-haired, beardless Johnny Damon in a Yankees cap with sunglasses perched on it, 2009",
         "credit": "Photo: Keith Allison (cropped by Muboshgu), CC BY-SA 2.0, via Wikimedia Commons",
         "page": "https://commons.wikimedia.org/wiki/File:Damon_crop.jpg"
       }
@@ -341,7 +341,7 @@
     ],
     "story": [
       "In Rivers’ first season, the Yankees won their first pennant since 1964. He hit .326 the next year and played center field for the 1977 and 1978 champions.",
-      "It was a busy day for GM Gabe Paul. The same day, he also sent pitcher Doc Medich to Pittsburgh for second baseman Willie Randolph and pitchers Dock Ellis and Ken Brett.",
+      "It was a busy day for Gabe Paul, who ran the Yankees’ front office. The same day, he also sent pitcher Doc Medich to Pittsburgh for second baseman Willie Randolph and pitchers Dock Ellis and Ken Brett.",
       "In the deciding Game 5 of the 1977 ALCS at Kansas City, Rivers singled home the tying run in the 9th, and the Yankees went on to win 5–3 and reach the World Series."
     ],
     "media": [
@@ -418,7 +418,7 @@
     "date": "2027-02-26",
     "level": "Medium",
     "category": "Name the player",
-    "question": "In December 1973, the Yankees traded veteran reliever Lindy McDaniel to Kansas City for an outfielder who would play 11 seasons in pinstripes and later manage the team. Who was he?",
+    "question": "In December 1973, the Yankees traded veteran reliever Lindy McDaniel to Kansas City for pitcher Ken Wright and an outfielder who would play 11 seasons in pinstripes and later manage the team. Who was the outfielder?",
     "answer": "Lou Piniella",
     "accept": [
       "lou piniella",
@@ -504,7 +504,7 @@
     "date": "2027-02-27",
     "level": "Hard",
     "category": "Name the pitcher",
-    "question": "Less than a month after this Yankees reliever won the 1977 AL Cy Young Award, the team signed another star reliever. Graig Nettles quipped that he had gone “from Cy Young to Sayonara.” Who was he?",
+    "question": "Less than a month after this Yankees reliever won the 1977 AL Cy Young Award, the team signed another star reliever. Graig Nettles quipped that he had gone “from Cy Young to Sayonara.” Who was the Cy Young winner?",
     "answer": "Sparky Lyle",
     "accept": [
       "sparky lyle",
@@ -590,7 +590,7 @@
         "supports": "Gossage with Pittsburgh in 1977, Yankees in 1978"
       }
     ],
-    "notes": "Nettles quote checked as the brief asked: Sports Illustrated (1979, via the Wayback Machine copy of the SI Vault page) and the Hall of Fame’s Card Corner both attribute it to Nettles with the same words (only the capital S on Sayonara differs; the question follows SI). Goose Gossage is May 10’s answer, so the question says ‘another star reliever’ and the story doesn’t name him. Gossage’s contract is given as $2.75 million (SI) vs. $2.7 million (Hall), so it’s left out. Catfish Hunter (1974 Cy Young with Oakland) and Ron Guidry (1978 Cy Young) are deliberate traps; Guidry hadn’t won his yet when the quip was made. Lyle appears alive as of Dec 2026 (a Somerset Patriots release that month plans a 50th-anniversary night for him); the story makes no claim either way. Lyle was a wrong choice on Jan 28 and Feb 13; that names him but doesn’t answer this question."
+    "notes": "Nettles quote checked as the brief asked: Sports Illustrated (1979, via the Wayback Machine copy of the SI Vault page) and the Hall of Fame’s Card Corner both attribute it to Nettles with the same words (only the capital S on Sayonara differs; the question follows SI). Goose Gossage is May 10’s answer, so the question says ‘another star reliever’ and the story doesn’t name him. Gossage’s contract is given as $2.75 million (SI) vs. $2.7 million (Hall), so it’s left out. Catfish Hunter (1974 Cy Young with Oakland) and Ron Guidry (1978 Cy Young) are deliberate traps; Guidry hadn’t won his yet when the quip was made. Lyle appears alive as of Dec 2026 (a Somerset Patriots release that month plans a 50th-anniversary night for him); the story makes no claim either way. Lyle was a wrong choice on Jan 28; that names him but doesn’t answer this question."
   },
   {
     "date": "2027-02-28",

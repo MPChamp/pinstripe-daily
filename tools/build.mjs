@@ -15,7 +15,20 @@ const LEVEL_OVERRIDES = new Set(["2026-12-25"]);
 const norm = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
   .replace(/[’']/g, "").replace(/[^a-z0-9 ]/g, " ").replace(/\b(the|a|an)\b/g, " ").replace(/\s+/g, " ").trim();
 function lev(a, b) { let p = Array.from({ length: b.length + 1 }, (_, j) => j); for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; } return p[b.length]; }
-function match(guess, accept) { const g = norm(guess); if (!g) return false; return accept.some(x => { const a = norm(x); if (!a) return false; if (g === a) return true; const tol = /^\d+$/.test(a) ? 0 : a.length >= 8 ? 2 : a.length >= 5 ? 1 : 0; if (tol && lev(g, a) <= tol) return true; return a.length >= 3 && (" " + g + " ").includes(" " + a + " "); }); }
+const NUMBERISH = /\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b/;
+function match(guess, accept) {
+  const g = norm(guess); if (!g) return false;
+  const nums = g.match(/\d+/g) || [];
+  return accept.some(x => {
+    const a = norm(x); if (!a) return false;
+    if (g === a) return true;
+    const tol = NUMBERISH.test(a) ? 0 : a.length >= 8 ? 2 : a.length >= 5 ? 1 : 0;
+    if (tol && lev(g, a) <= tol) return true;
+    if (!(" " + g + " ").includes(" " + a + " ")) return false;
+    if (/^\d+$/.test(a)) return nums.every(n => n === a);
+    return a.length >= 3;
+  });
+}
 
 const dirs = ["content/season", ...(withDrafts ? ["content/drafts"] : [])];
 const days = new Map(), errors = [], warnings = [];
@@ -46,7 +59,12 @@ for (const [date, q] of days) {
   else {
     if (new Set(q.choices.map(norm)).size !== 4) E("choices repeat");
     if (q.accept && !match(q.choices[0], q.accept)) E(`first choice "${q.choices[0]}" isn't accepted as the answer`);
-    q.choices.slice(1).forEach(c => { if (q.accept && match(c, q.accept)) E(`wrong choice "${c}" would be accepted as correct`); });
+    q.choices.slice(1).forEach(c => {
+      // Also try the ways he might type a wrong number: "number 9", "9 years".
+      const forms = /^\d+$/.test(c) ? [c, `number ${c}`, `no. ${c}`, `#${c}`, `${c} years`, `${c} titles`] : [c];
+      const hit = q.accept && forms.find(f => match(f, q.accept));
+      if (hit) E(`wrong choice "${c}" would be accepted as correct (as "${hit}")`);
+    });
   }
   if (q.accept && !match(q.answer, q.accept)) W(`answer "${q.answer}" isn't matched by its own accept list`);
   (q.hints || []).forEach((h, i) => { if (q.accept && q.accept.some(a => norm(a).length >= 4 && (" " + norm(h) + " ").includes(" " + norm(a) + " "))) W(`hint ${i + 1} may give away the answer`); });

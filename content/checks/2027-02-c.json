@@ -1,0 +1,208 @@
+[
+  {
+    "date": "2027-02-21",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "media[0].alt",
+        "problem": "The alt text dates the photo to 1920, but the Library of Congress dates this exact negative to [1921]. Its record says the date was corrected after research by SABR’s Pictorial History Committee in 2006. The Commons page’s ‘1920’ comes only from a museum file name. Sources disagree, so leave the year out. Good news: the alt text correctly makes no claim that the photo was taken in Jacksonville. The grandstand and netting behind him look like a big-league park, not a spring camp. The image itself is correct: the handwritten ‘RUTH’ and negative number ‘5252-7’ on the print match LOC negative LC-B2-5252-7. It is public domain, and the credit is fine.",
+        "evidence": "https://www.loc.gov/pictures/collection/ggbain/item/2014711063/ (‘[Babe Ruth, New York AL (baseball)]’, date ‘[1921]’, call number LC-B2-5252-7; note: ‘Corrected title and date based on research by the Pictorial History Committee, Society for American Baseball Research, 2006’; ‘No known restrictions on publication’). https://commons.wikimedia.org/wiki/File:1920_Babe_Ruth_by_Bain.jpg (Date=1920; Source=thenationalpastimemuseum.com/…/Slide-Bain_1920_Babe_Ruth.jpg). I compared the LOC scan with site/media/2027-02-21-babe-ruth-1920.jpg: same pose, same netting, same ‘5252-7’ marking.",
+        "suggested_fix": "\"alt\": \"Babe Ruth in Yankees pinstripes, holding a bat in front of the grandstand netting, early in his Yankees career\""
+      },
+      {
+        "field": "question",
+        "problem": "Minor. ‘A few weeks after his sale’ understates the gap. The sale was announced January 5, 1920 (the Jan 2 question gives that date), and Ruth left Boston for Florida on February 28. That is about eight weeks, closer to two months than ‘a few weeks’. Nothing else in the question needs to change.",
+        "evidence": "https://sabr.org/bioproj/person/babe-ruth/ (‘on February 28, 1920, Babe Ruth left Boston and boarded a train for New York … on his way to spring training in Florida’); content/season/2027-01-a.json Jan 2 (‘On January 5, 1920, the Yankees announced they had bought Babe Ruth’).",
+        "suggested_fix": "\"question\": \"Babe Ruth’s first spring training as a Yankee came in 1920, soon after his sale from the Red Sox. In which Florida city did the Yankees train that spring?\""
+      },
+      {
+        "field": "answer / hint 1 / story[0]",
+        "problem": "None. Verified: Jacksonville in 1919 and 1920, Shreveport in 1921, New Orleans from 1922, and St. Petersburg ‘a few years later’ (1924 or 1925, true either way). Each has two sources. The wrong choices are definitely wrong. Tampa was the Washington Senators’ camp from 1920, which makes it a natural trap. St. Petersburg and Fort Lauderdale are the Yankees’ own later sites.",
+        "evidence": "https://www.baseball-almanac.com/teams/springtrainingsites-al.shtml (Yankees: 1919–20 Jacksonville, 1921 Shreveport, 1922–24 New Orleans, 1925–42 St. Petersburg, 1962–95 Ft. Lauderdale; Senators at Tampa 1920–29). https://sabr.org/journal/article/babe-ruth-and-ownership-not-a-match-made-in-heaven/ (‘Ruth’s first spring training with the Yankees was a party. Jacksonville, Florida, the Yankees’ spring-training site…’). https://sabr.org/journal/article/phil-schenck-yankee-stadiums-first-groundskeeper/ (cites NY Tribune, Mar. 25, 1919, ‘Hannah and Schneider Join at Jacksonville’; NY Sun, Feb. 4, 1925, Schenck ‘dispatched to St. Petersburg’). https://sabr.org/bioproj/person/ernie-shore/ (1919 ‘spring training in Jacksonville’). https://sabr.org/bioproj/person/john-vann/ (1921 Yankees camp at Shreveport). https://sabr.org/bioproj/park/pelican-stadium-new-orleans/ (Yankees trained at Heinemann Park/Pelican Stadium 1922–24).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "story[1]",
+        "problem": "None. The heckler story is told only to the level both sources support: an exhibition against Brooklyn, Ruth went into the stands, the fan pulled a knife, Shore stepped in, and nobody was hurt. Leaving out Huston, the date and the palm tree was right. SABR’s Ruth bio puts the palm-tree crash at an exhibition in Miami, against the SABR Journal’s Jacksonville.",
+        "evidence": "https://sabr.org/bioproj/person/ernie-shore/ (‘exhibition game with the Dodgers … when Ruth went into the stands after a heckler … The man pulled a knife … “There was no blood shed,” the Brooklyn Eagle reported … “Pitcher Ernie Shore, of the Yankees, who was close by in his street clothes, stepped between as peacemaker”’). https://thebaseballchronologyhome.wordpress.com/2018/11/02/1920-1929/ (Charlton’s Chronology, Mar. 23, 1920: ‘In a spring training game in Jacksonville between the Dodgers and Yankees, Babe Ruth goes into the stands … The fan pulls a knife and before things can get ugly, Ernie Shore drags the Babe away’). https://sabr.org/bioproj/person/babe-ruth/ (‘jumped into the stands to fight a fan’; palm tree ‘in an exhibition game in Miami’).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "story[2] / hint 2 / accept",
+        "problem": "None. Ruth’s 29 homers in 1919 were the major league record, and he hit 54 in 1920. The 54 is rightly left out because it is the Mar 5 answer. The Jaguars still play in Jacksonville. The app’s whole-word match also accepts ‘Jacksonville, FL’. Cross-day: no other day prints Jacksonville. Feb 5’s hint names St. Petersburg as the old camp, which only makes that choice less tempting; it gives nothing away.",
+        "evidence": "https://sabr.org/bioproj/person/babe-ruth/ (‘belted a record 29 home runs’ in 1919; ‘finished the year with the unfathomable total of 54 home runs’); https://www.baseball-reference.com/players/r/ruthba01.shtml (1919 BOS 29 HR; 1920 NYY 54 HR).",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 19
+  },
+  {
+    "date": "2027-02-22",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "story[1]",
+        "problem": "None. The flagged transplant date holds up. Game 5 was Thursday, Oct. 24 in Atlanta, Friday Oct. 25 was an off day, and Game 6 was Saturday, Oct. 26. Two same-week reports and the AP obituary all put the transplant on Friday, the day before the clincher. The Washington Post called it ‘a World Series day off’. The only outlier is Bob Klapisch’s December 1996 feature in the Bergen Record (via the Spokesman-Review), which says Oct. 26. The CBS ‘hours after Game 5’ line describes when a heart became available, not when the surgery happened. ‘The day before the Yankees clinched in Game 6’ is safe. ‘Older brother’ and the 1957 Braves are also confirmed.",
+        "evidence": "https://www.upi.com/Archives/1996/10/25/Heart-transplant-for-ex-ballplayer-Torre/8848846216000/ (dateline Oct. 25: ‘the older brother of New York Yankees manager Joe Torre, successfully underwent a life-saving heart transplant Friday’). https://www.baltimoresun.com/1996/10/27/those-darn-yankees-played-won-with-one-heartbeat-2/ (‘Frank Torre’s 72-day wait for a heart transplant ended the day before the team won the World Series’). https://www.espn.com/mlb/story/_/id/11520028/frank-torre-dies-82 (AP: recovering from a heart transplant the day before the clincher; ‘homered twice in 10 at-bats during the 1957 World Series as Milwaukee beat the New York Yankees’). Retrosheet: https://www.retrosheet.org/boxesetc/1996/B10240ATL1996.htm (Game 5, Oct. 24, NYY 1–0) and https://www.retrosheet.org/boxesetc/1996/B10260NYA1996.htm (Game 6, Oct. 26, NYY 3–2).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "question / hints / story[0] / story[2]",
+        "problem": "None. Verified: 1996–2007, playoffs in all 12 seasons, four titles, 1,173–767, the 0–2 comeback in 1996 (first title since 1978), three straight titles 1998–2000, managed the Mets, Braves and Cardinals before New York, 1971 NL MVP, born in Brooklyn, No. 6 retired in 2014, Hall of Fame as a manager in 2014. The wrong choices are definitely wrong: Showalter managed 1992–95, Girardi 2008–17, and Mattingly never managed the Yankees.",
+        "evidence": "https://www.baseball-reference.com/managers/torrejo01.shtml (NYY 12 years, 1173–767, .605; 6 pennants, 4 WS titles; a postseason entry every year 1996–2007). https://baseballhall.org/hall-of-famers/torre-joe (born Brooklyn; 1971 NL MVP; Mets 1977–81, Braves 1982–84, Cardinals 1990–95; ‘12 playoff trips in 12 seasons’; rallied from ‘an 0-2 deficit to beat the Braves’; inducted 2014 as manager). https://www.mlb.com/news/yankees-to-retire-joe-torres-number/c-74780086 (1,173–767, playoffs every year, No. 6 to be retired).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "media",
+        "problem": "None. Both oEmbeds return HTTP 200 from MLB, and the titles match exactly: ‘1996 WS Gm6: The Yankees win the World Series’ and ‘Yanks honor Torre, retire his No. 6’. The photo shows Torre in a Yankees cap and pullover. Commons dates it March 17, 2007 (spring training), with a CC BY-SA 3.0 license and the credit present.",
+        "evidence": "YouTube oEmbed sJe2dNJ3q48 and cyhIzvArQ2E: 200, author MLB. https://commons.wikimedia.org/wiki/File:Joe_Torre_by_GoogieMan.JPG (DateTimeOriginal 2007-03-17; CC BY-SA 3.0).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "cross-day",
+        "problem": "Low risk, for awareness. Jan 31’s story already ties No. 6 to Torre, so hint 2 points straight at him. That’s fine for hint 2 on an Easy day. Story[0] prints ‘1998’, the Mar 29 answer (the 114-win year), but only as one of three title years; with ‘114’ left out it doesn’t answer that question. Joe Girardi and Don Mattingly as wrong choices collide with nothing.",
+        "evidence": "content/season/2027-01-c.json Jan 31 story; content/topics.md Mar 29.",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 20
+  },
+  {
+    "date": "2027-02-23",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "story[0]",
+        "problem": "‘at a Manhattan salon’ has only one source. The AP story is the only report that names a place (Salon Ishi on Manhattan’s East Side). The Lawrence Journal-World item is the same AP copy. The NYT News Service account confirms the haircut came the day before the Yankee Stadium introduction but gives no place. SPEC needs two sources per fact. Everything else in the paragraph is double-sourced: the haircut the day before, the lectern at Yankee Stadium on Friday, Dec. 23, and the Steinbrenner statement word for word.",
+        "evidence": "https://www.espn.com/mlb/news/story?id=2269963 (AP, Dec. 23, 2005): ‘His long locks and facial hair were shorn a day earlier at Salon Ishi on Manhattan’s East Side.’ https://www.taipeitimes.com/News/sport/archives/2005/12/25/2003286035 (NYT News Service): ‘With a shave and a haircut, Johnny Damon approached a lectern at Yankee Stadium on Friday … a day after a stylist lopped off much of his hair’, with the same Steinbrenner quote in a statement issued through Howard Rubenstein. Searches for ‘Salon Ishi’ Damon and ‘Chantal Gouy’ Damon find only the AP story and its reprint.",
+        "suggested_fix": "Damon got the haircut the day before he was introduced at Yankee Stadium. “He looks like a Yankee, he sounds like a Yankee and he is a Yankee,” Steinbrenner said in a statement."
+      },
+      {
+        "field": "media[1].alt",
+        "problem": "Small point: the photo shows clear stubble, so ‘clean-shaven’ overstates it. The sunglasses sit on the front of the cap, above the brim, not on the brim. The license and credit are right: Commons lists Keith Allison’s A-Rod_Damon.jpg, cropped by Muboshgu, CC BY-SA 2.0, taken Aug. 31, 2009. The image clearly shows Damon in a Yankees cap.",
+        "evidence": "Opened site/media/2027-02-23-johnny-damon.jpg. Commons API for File:Damon_crop.jpg gives Artist Keith Allison, with a derivative work by Muboshgu, License CC BY-SA 2.0 and DateTimeOriginal 2009-08-31.",
+        "suggested_fix": "A smiling, short-haired, beardless Johnny Damon in a Yankees cap with sunglasses perched on it, 2009"
+      },
+      {
+        "field": "cross-day (g2)",
+        "problem": "Collisions found, none of which gives anything away. (1) story[1] prints ‘2009 World Series’, and 2009 is Apr 5’s answer (the new Stadium’s opening year). The story doesn’t link the year to the ballpark. The video title (‘2009 WS Gm 4…’) can’t be changed anyway, and 2009 is already printed on Jan 25 (published), Jan 26, Feb 5, Feb 9 and Feb 10. (2) story[1] names Alex Rodriguez, the answer on Feb 1 (earlier) and June 8 (500th homer). topics.md lets big names appear in stories any time, and nothing here touches the 500th homer. (3) The question and hint 1 name the Red Sox/Boston. Apr 2’s answer is ‘Boston Red Sox’, but that question is about the 1923 Stadium opener, so this doesn’t help. No other file in content/season/ or content/drafts/ mentions Damon.",
+        "evidence": "Searched every day in content/season/*.json and content/drafts/*.json for ‘Damon’ (no hits), and checked this day’s text against every later answer in content/topics.md.",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 25
+  },
+  {
+    "date": "2027-02-24",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "cross-day (g2)",
+        "problem": "None of these gives anything away. (1) Feb 27’s story (Sparky Lyle) ends ‘…a 10-player deal that brought a young Dave Righetti to New York.’ That prints this answer, but three days later, so it can’t spoil Feb 24. Hint 1 here describes the same trade without naming Lyle, so it doesn’t spoil Feb 27, whose question is about the 1977 Cy Young and ‘Cy Young to Sayonara.’ (2) Hint 2 and the story set up May 8’s question (the strikeout that ended the July 4, 1983 no-hitter) but don’t name Wade Boggs. The story doesn’t name Don Larsen (May 3) or Goose Gossage (May 10) either. (3) Hint 2 names the Red Sox, Apr 2’s answer, but that question is about the 1923 Stadium opener. No other file in content/season/ or content/drafts/ mentions Righetti or ‘Rags’.",
+        "evidence": "Searched content/season/*.json and content/drafts/*.json for ‘Righetti’ and ‘Rags’: the only hit is the 2027-02-27 story. Checked this day’s text against every later answer in content/topics.md.",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "media",
+        "problem": "None. The photo shows the back of a Giants coach, No. 46, with ‘…GHETTI’ legible, at a mound visit with Matt Cain (No. 43). That matches the Commons title and date (July 27, 2006). Credit and license are right: ‘David from Washington, DC’, CC BY 2.0. Leaving out MLB’s no-hitter clip (W2Xn2ftOneY, oEmbed 200, ‘Righetti no-hits the Red Sox’) is right, because it would show May 8’s answer. Commons has two face-on CC BY 2.0 photos from the 2012 Giants parade (Michael Marconi, ‘Righetti and Gardner’), but neither caption says which man is Righetti, so I don’t recommend swapping. The ‘1981’ Yankees photo on Commons is a team photo, which SPEC rules out.",
+        "evidence": "Opened site/media/2027-02-24-dave-righetti.jpg. Commons API for File:Dave_Righetti_and_Matt_Cain_July_27,_2006_(199913374).jpg gives Artist ‘David from Washington, DC’ and CC BY 2.0. Category:Dave_Righetti lists 6 files.",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 23
+  },
+  {
+    "date": "2027-02-25",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "story[1]",
+        "problem": "Sources disagree on Gabe Paul’s title in December 1975, so ‘GM’ shouldn’t be stated flatly. SABR’s Gabe Paul bio says he ran the club ‘as president and, in effect, general manager.’ SABR’s Bobby Bonds bio calls him ‘Yankees general manager’ in the 1975 passage and ‘team president’ in a 1978 one. B-Ref lists Tal Smith as 1975 GM (resigned by Aug. 7, 1975) and Paul as 1976 GM. A fan who remembers him as ‘Yankees president Gabe Paul’ will balk. SPEC rule 2 says to word it so it’s true either way. The rest of the sentence checks out: on Dec. 11, 1975, Medich went to Pittsburgh for Randolph, Ken Brett and Dock Ellis.",
+        "evidence": "https://sabr.org/bioproj/person/gabe-paul/ : ‘That left Paul to run the show as president and, in effect, general manager.’ https://sabr.org/bioproj/person/bobby-bonds/ : ‘Yankees general manager’ Gabe Paul, and ‘team president’ in 1978. https://www.baseball-reference.com/teams/NYY/1975.shtml : ‘General Manager: Tal Smith (Resigned no later than 8/7/1975)’. https://www.baseball-reference.com/teams/NYY/1976.shtml : ‘General Manager: Gabe Paul’. The same-day trade is confirmed by https://sabr.org/bioproj/person/willie-randolph/ and https://www.baseball-reference.com/players/r/randowi01.shtml (Dec. 11, 1975: Randolph, Ken Brett and Dock Ellis to the Yankees for Doc Medich).",
+        "suggested_fix": "It was a busy day for Gabe Paul, who ran the Yankees’ front office. The same day, he also sent pitcher Doc Medich to Pittsburgh for second baseman Willie Randolph and pitchers Dock Ellis and Ken Brett."
+      },
+      {
+        "field": "choices",
+        "problem": "None, but here is the reasoning for Paul Blair. He wasn’t on the Yankees or the Angels in Dec. 1975: he was Baltimore’s regular center fielder (140 games, 17 SB in 1975). He reached New York on Jan. 20, 1977 (for Maddox and Rick Bladt) and shared center field with Rivers in 1977–79. That makes him a real, plausible ‘speedy Yankees center fielder of that era’ and definitely wrong. Maddox (Yankee since March 1974; 18 games in 1976) and Gamble (from Cleveland for Pat Dobson, Nov. 1975; 1976 RF) were both 1976 Yankees outfielders who didn’t come from the Angels.",
+        "evidence": "https://www.baseball-reference.com/players/b/blairpa01.shtml (1975 BAL, *8; traded Jan. 20, 1977 by Baltimore to the Yankees for Rick Bladt and Elliott Maddox). https://www.baseball-reference.com/teams/NYY/1976.shtml (Gamble RF, 110 G; Maddox OF, 18 G; Rivers CF).",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "cross-day (g2)",
+        "problem": "None of these gives anything away. The only other mention of Rivers in content/season/ or content/drafts/ is as a wrong choice on Dec 31, 2026 (Paul Blair, already published). Feb 20’s story no longer names Rivers, so the draft note about it is out of date. This day’s text doesn’t name Ed Figueroa (May 22) or any later answer in topics.md. Hint 2 names Thurman Munson (Jan 13, earlier) but not his number (Mar 25’s ‘15’). Oscar Gamble (Feb 20) and Elliott Maddox (wrong choice on Feb 20 and Feb 26 too) are repeated wrong choices. That’s allowed, though the same outfielders turning up three times in a week is worth knowing.",
+        "evidence": "Searched content/season/*.json and content/drafts/*.json for ‘Rivers’, ‘Mick the Quick’, ‘Figueroa’ and ‘Bobby Bonds’. Checked this day’s text against every later answer in content/topics.md.",
+        "suggested_fix": "No change."
+      },
+      {
+        "field": "media",
+        "problem": "None. The photo is clearly a smiling Rivers in pinstripes. Commons gives John Rice, CC BY 2.0, 2010-01-30, which matches the credit. The video (oEmbed 200, title matches exactly, MLB channel) is described by MLB as ‘10/7/78: Yankees center fielder Mickey Rivers makes a great running catch on Freddie Patek’s fly to deep center.’ Retrosheet’s 1978 ALCS Game 4 shows Rivers in center and ‘Patek flied out to center’ in the 2nd. The clip isn’t a moment from the story, but it’s a genuine Rivers highlight from the 1978 title run that the story mentions.",
+        "evidence": "Opened site/media/2027-02-25-mickey-rivers.jpg. Commons API for File:Mickey_Rivers_2010.jpeg. YouTube page description for qsvCo5Ras0c. https://www.retrosheet.org/boxesetc/1978/B10070NYA1978.htm",
+        "suggested_fix": "No change."
+      }
+    ],
+    "checked_claims": 23
+  },
+  {
+    "date": "2027-02-26",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "question",
+        "problem": "Optional, low priority. Not wrong, but incomplete: the Yankees got two players for McDaniel, Piniella and pitcher Ken Wright. ‘For an outfielder’ reads like a one-for-one swap, and a fan who remembers the deal could say so.",
+        "evidence": "https://www.baseball-almanac.com/players/trades.php?p=pinielo01 (12-07-1973: traded by Kansas City with Ken Wright to the Yankees for Lindy McDaniel); https://sabr.org/bioproj/person/lindy-mcdaniel/ (‘The Yankees engineered a swap with Kansas City on December 7 for pitcher Ken Wright and outfielder Lou Piniella.’)",
+        "suggested_fix": "In December 1973, the Yankees traded veteran reliever Lindy McDaniel to Kansas City for pitcher Ken Wright and an outfielder who would play 11 seasons in pinstripes and later manage the team. Who was the outfielder?"
+      },
+      {
+        "field": "story / hints (g2 cross-day check)",
+        "problem": "No change needed. Piniella’s name appears elsewhere only as a wrong choice on Dec. 31, 2026 (Paul Blair day), which comes earlier and doesn’t touch this angle. No other draft or season file uses Piniella, ‘Sweet Lou’ or the McDaniel trade, apart from Feb. 13, which lists McDaniel as a wrong choice and gives nothing away. Nothing here prints a later answer from topics.md except bare small numbers (‘9th-inning’, ‘Game 4’), which don’t give away the Mar. 2, Mar. 17 or May 25 questions.",
+        "evidence": "Searched every string in content/season/*.json and content/drafts/*.json for piniella, sweet lou, mcdaniel, remy, Ken Wright; compared question, hints, choices, story and media text with every later answer in content/topics.md.",
+        "suggested_fix": "None."
+      }
+    ],
+    "checked_claims": 29
+  },
+  {
+    "date": "2027-02-27",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "question",
+        "problem": "Optional, low priority. ‘Who was he?’ comes right after a sentence about the newly signed reliever, so a quick reader could take ‘he’ to mean the signing and type Gossage. Naming the Cy Young winner removes any doubt. Every fact in the question checks out: the award was announced Oct. 26, 1977 and Gossage signed Nov. 22, 1977 (27 days), and two reliable sources give Nettles the same words.",
+        "evidence": "https://web.archive.org/web/20100604084146/http://sportsillustrated.cnn.com/vault/article/magazine/MAG1094851/index.htm (Sports Illustrated, Jonathan Yardley, Apr. 23, 1979): ‘his joy lasted less than a month. Before November was out, George Steinbrenner … had signed … Rich Gossage … As Lyle’s teammate Graig Nettles put it, overnight Lyle went “from Cy Young to Sayonara.”’; https://baseballhall.org/discover/card-corner/1978-topps-sparky-lyle (Nettles said Lyle went ‘from Cy Young to sayonara’); https://www.baseball-almanac.com/players/trades.php?p=gossari01 (11-22-1977: signed by the Yankees); https://thisdayinbaseball.com/sparky-lyle-page/ (Oct. 26, 1977: first AL reliever to win the Cy Young)",
+        "suggested_fix": "Less than a month after this Yankees reliever won the 1977 AL Cy Young Award, the team signed another star reliever. Graig Nettles quipped that he had gone “from Cy Young to Sayonara.” Who was the Cy Young winner?"
+      },
+      {
+        "field": "notes",
+        "problem": "No change for the player, since notes aren’t shown. The notes say Lyle was a wrong choice on Feb. 13, but Feb. 13’s choices are now Peterson, Kline, Medich and McDaniel. Its notes say Lyle was taken out. He is still a wrong choice on Jan. 28 (Guidry), which comes earlier and doesn’t answer this question.",
+        "evidence": "content/drafts/2027-02-b.json, Feb. 13 choices and notes; content/season/2027-01-c.json, Jan. 28 choices",
+        "suggested_fix": "Lyle was a wrong choice on Jan 28; that names him but doesn’t answer this question."
+      },
+      {
+        "field": "hints[1] (g2 cross-day check)",
+        "problem": "For your information; no change needed. ‘The Bronx Zoo’ prints ‘The Bronx’, the answer for Apr. 19 (the borough Yankee Stadium is in). It’s a book title, and nobody needs it to answer an Easy question about the Stadium’s borough, so it gives nothing away. No other later answer from topics.md appears beyond bare small numbers in stats (13–5, Games 4 and 5, Game 1, 9–3). Lyle’s name appears elsewhere only as a wrong choice on Jan. 28. Righetti (Feb. 24, earlier) is named in the story; Feb. 24’s hint mentions the 10-player trade but not Lyle.",
+        "evidence": "Searched every string in content/season/*.json and content/drafts/*.json for lyle, sparky, bronx zoo, golenbock, sayonara, danny cater; compared question, hints, choices, story and media text with every later answer in content/topics.md.",
+        "suggested_fix": "None."
+      }
+    ],
+    "checked_claims": 38
+  },
+  {
+    "date": "2027-02-28",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "question / story (g2 cross-day check)",
+        "problem": "For your information; no change needed. Two later answers from topics.md are printed, and neither gives anything away. (1) The question names ‘Dale Murray’, which contains Jun. 20’s answer ‘Dale’ (Yogi managing his son Dale Berra). A pitcher’s first name in a February trade question doesn’t point to Yogi’s son. (2) The story says McGriff’s 493 homers ‘tied Lou Gehrig’; Gehrig is Jun. 29’s answer, but that question is about 23 grand slams and is four months later. Gehrig’s HR total doesn’t answer it. McGriff, ‘Crime Dog’ and the Toronto trade appear in no other season or draft file. The story keeps out 16 (Mar. 26’s answer) by saying ‘unanimously’ and ‘half the votes’.",
+        "evidence": "Searched every string in content/season/*.json and content/drafts/*.json for mcgriff, crime, 493, dave collins, dale murray, tom dodd (only hits: an unrelated TCM URL and a Commons file name on Feb 5 and Feb 7); compared question, hints, choices, story and media text with every later answer in content/topics.md.",
+        "suggested_fix": "None."
+      },
+      {
+        "field": "hints[1]",
+        "problem": "None, but noting a judgment call. ‘A cartoon crime-fighting dog’ points to McGruff, which sounds like McGriff, so hint 2 nearly hands over the name to anyone who catches the pun. It doesn’t contain anything on the accept list (no ‘crime dog’ phrase, no ‘mcgriff’), and SPEC wants a Stumper’s hint 2 to make it gettable, so I’d keep it. The facts check out: SABR says Berman named him ‘Crime Dog’ ‘after the cartoon public service announcement dog McGruff’, and SI says Berman coined it ‘as a play on words with McGruff’.",
+        "evidence": "https://sabr.org/bioproj/person/fred-mcgriff/ (‘ESPN’s Chris Berman gave Fred McGriff … “Crime Dog,” after the cartoon public service announcement dog McGruff’; ‘In 1995 he led the Braves to their first world championship in Atlanta’); https://www.si.com/mlb/bluejays/onsi/fire-hydrant-joins-top-ten-list-of-all-time-blue-jays-nicknames (‘ESPN’s Chris Berman coined McGriff “The Crime Dog” … as a play on words with McGruff’); https://baseballhall.org/news/fred-mcgriff-unanimously-elected-to-hall-of-fame (1995 World Series champion Braves)",
+        "suggested_fix": "None."
+      }
+    ],
+    "checked_claims": 32
+  }
+]
