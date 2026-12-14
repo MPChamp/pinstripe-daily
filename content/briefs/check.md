@@ -31,6 +31,8 @@ The project folder is `/Users/michaelspirk/Documents/Dad Yankee Trivia Game`.
 
 Give exact replacement wording in `suggested_fix`, so the fix can be applied directly. Don't edit the draft. Check that your report parses with node.
 
+**Save as you go.** After you finish each day, rewrite the report with every day completed so far, and check that it parses. Write only days you have actually finished, never placeholders, so an interruption loses at most one day's work.
+
 ## Final reply
 
 End with a one-line verdict per date, followed by every issue, one line each.
