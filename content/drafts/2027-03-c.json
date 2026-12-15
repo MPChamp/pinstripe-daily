@@ -1,0 +1,222 @@
+[
+ {
+  "date": "2027-03-17",
+  "level": "Medium",
+  "category": "Name the number",
+  "question": "Roger Maris wore the same uniform number in all seven of his seasons with the Yankees, 1960 through 1966, and the team retired it in 1984. What number was it?",
+  "answer": "9",
+  "accept": [
+   "9",
+   "nine"
+  ],
+  "hints": [
+   "Graig Nettles wore the same number for the Yankees from 1973 through 1983.",
+   "It’s the highest single-digit number."
+  ],
+  "choices": [
+   "9",
+   "6",
+   "8",
+   "10"
+  ],
+  "story": [
+   "Maris took over the number, and right field, from Hank Bauer, who had worn it since 1952. Bauer was one of the four players the Yankees sent to Kansas City to get Maris.",
+   "After the Yankees traded him to St. Louis, Maris hit .385 with seven RBIs in the 1967 World Series as the Cardinals beat the Red Sox.",
+   "The Yankees retired his number in 1984, about a year and a half before he died of cancer at 51."
+  ],
+  "media": [
+   {
+    "type": "youtube",
+    "id": "vvDhKzOElP8",
+    "title": "New York Yankees Retired Numbers: Roger Maris"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.baseball-reference.com/players/m/marisro01.shtml",
+    "supports": "uniform numbers: 9 for the 1960–1966 Yankees (also 32, 5, 35 and 3 with Cleveland and KC before; 9 with the Cardinals); Dec. 8, 1966 trade to St. Louis"
+   },
+   {
+    "url": "https://www.yankeenumbers.com/retired.asp",
+    "supports": "No. 9 retired for Maris (dated July 22, 1984, after a rainout); No. 10 Rizzuto, No. 8 Berra/Dickey, No. 6 Torre are other retired numbers"
+   },
+   {
+    "url": "https://www.yankeenumbers.com/playerslist.asp?x_Number=9&z_Number==,,&order=Year",
+    "supports": "No. 9 year by year: Hank Bauer 1952–59, Maris 1960–66, Graig Nettles 1973–83"
+   },
+   {
+    "url": "https://www.mlb.com/yankees/history/retired-numbers",
+    "supports": "Maris No. 9, number retired in 1984; born Sept. 10, 1934, died Dec. 14, 1985"
+   },
+   {
+    "url": "https://www.mlb.com/news/yankees-retired-numbers-c300027600",
+    "supports": "Maris No. 9 retired (dated July 21, 1984)"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/n/nettlgr01.shtml",
+    "supports": "hint 1: Nettles wore 9 for the 1973–1983 Yankees"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/b/bauerha01.shtml",
+    "supports": "Bauer wore 25 (1948–51) and 9 (1952–59) for the Yankees"
+   },
+   {
+    "url": "https://sabr.org/bioproj/person/roger-maris/",
+    "supports": "Dec. 1959 trade: Yankees got Maris, Hadley and DeMaestri for Throneberry, Siebern, Bauer and Larsen; Maris ‘slotted to replace Bauer in right field’; 1967 World Series: .385, seven RBIs; diagnosed with lymphoma; died Dec. 14, 1985"
+   },
+   {
+    "url": "https://www.baseball-reference.com/postseason/1967_WS.shtml",
+    "supports": "1967 WS: Cardinals beat Red Sox in 7; Maris 10-for-26 (.385), 1 HR, 7 RBI"
+   },
+   {
+    "url": "https://www.rogermaris.com/biography.html",
+    "supports": "Yankees retired No. 9 in 1984; Maris died Dec. 14, 1985, of lymphoma at age 51; 7 RBIs in the 1967 WS"
+   },
+   {
+    "url": "https://www.baseball-almanac.com/deaths/roger_maris_obituary.shtml",
+    "supports": "NYT obituary: died in Houston after a two-year bout with cancer; No. 9 retired at Yankee Stadium in July 1984; traded to the Cardinals Dec. 8, 1966"
+   }
+  ],
+  "notes": "Sources disagree on the exact 1984 date (MLB.com and Baseball Almanac: July 21; yankeenumbers and rogermaris.com: July 22, saying rain moved it a day), so the question and story say only ‘1984’. Wrong choices 6, 8 and 10 are other retired Yankees numbers that Maris never wore (B-R lists every number he wore: 32, 5, 35, 3, 9). I avoided 3, 5 and 7 as choices because they are other March answers. No 61, no 54: the story leaves out the 1961 season entirely (Mar 5 and Jun 1). The YES video is 32 seconds; its description reads ‘There will never be another No. 9 in pinstripes.’ I couldn’t watch it, so the checker may want to confirm what it shows."
+ },
+ {
+  "date": "2027-03-18",
+  "level": "Medium",
+  "category": "By the numbers",
+  "question": "Through the 2026 season, how many American League pennants have the Yankees won?",
+  "answer": "41",
+  "accept": [
+   "41",
+   "forty-one",
+   "forty one"
+  ],
+  "hints": [
+   "Their most recent came in 2024, when Juan Soto’s three-run homer in the 10th inning won Game 5 of the ALCS in Cleveland.",
+   "Before 2024, their last pennant had come in 2009, and that one was their 40th."
+  ],
+  "choices": [
+   "41",
+   "39",
+   "40",
+   "43"
+  ],
+  "story": [
+   "The first came in 1921, Babe Ruth’s second season in New York, and the Yankees lost that World Series to the Giants. From 1949 through 1964 they won 14 pennants in 16 seasons, including five in a row twice: 1949–53 and 1960–64.",
+   "The 2024 pennant ended a 15-year wait. Giancarlo Stanton homered four times against Cleveland and was named ALCS MVP, but the Dodgers beat the Yankees in the World Series in five games."
+  ],
+  "media": [
+   {
+    "type": "youtube",
+    "id": "BJXjR1Wx5f4",
+    "title": "HUGE 3-RUN HOMER IN EXTRAS FOR JUAN SOTO! (Key hit for the Yankees to advance to the World Series!)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.baseball-reference.com/teams/NYY/",
+    "supports": "franchise summary ‘Pennants: 41’; WS appearances 1921, 1922, 1923, 1926–28, 1932, 1936–39, 1941–43, 1947, 1949–53, 1955–58, 1960–64, 1976–78, 1981, 1996, 1998–2001, 2003, 2009, 2024; 2025 and 2026 seasons ended in the ALDS"
+   },
+   {
+    "url": "https://www.baseball-almanac.com/teams/yank.shtml",
+    "supports": "list of all 41 Yankees AL pennants, from 1921 (Huggins) to 2024 (Boone); first three pennants 1921–23, losing the first two Series to the Giants"
+   },
+   {
+    "url": "https://www.mlb.com/news/yankees-win-alcs-2024",
+    "supports": "Oct. 19, 2024: Soto’s go-ahead three-run homer in the 10th, Yankees win Game 5 5–2 at Progressive Field, ‘their 41st pennant’; Stanton’s fourth homer of the series earned him ALCS MVP"
+   },
+   {
+    "url": "https://www.espn.com/mlb/story/_/id/41895403/yankees-top-guardians-win-al-pennant-soto-plays-hero",
+    "supports": "Yankees ‘advanced to their 41st World Series -- and first in 15 years’; Soto three-run homer with two outs in the 10th off Hunter Gaddis; ALCS MVP Stanton"
+   },
+   {
+    "url": "https://www.baseball-reference.com/postseason/",
+    "supports": "2024 WS: Dodgers beat Yankees 4–1; 2024 ALCS Yankees over Cleveland 4–1; 2025 ALCS Toronto over Seattle 4–3; 2026 ALCS Tampa Bay over Cleveland 4–2"
+   },
+   {
+    "url": "https://www.cbsnews.com/news/blue-jays-dodgers-world-series-2025/",
+    "supports": "2025: Blue Jays beat the Mariners in Game 7 of the ALCS (AL pennant), then met the Dodgers"
+   },
+   {
+    "url": "https://www.espn.com/mlb/story/_/id/50224233/rays-clinch-alcs-game-6-face-brewers-world-series",
+    "supports": "Oct. 19, 2026: Rays clinch the ALCS with a 7–3 Game 6 win over Cleveland, face the Brewers in the World Series"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/r/ruthba01.shtml",
+    "supports": "Ruth’s first Yankees season was 1920, so 1921 was his second"
+   }
+  ],
+  "notes": "Verified with current sources: 2024 AL pennant = Yankees (their 41st, per MLB.com, ESPN, B-R and Baseball Almanac); 2025 = Toronto (beat Seattle in 7); 2026 = Tampa Bay (beat Cleveland in 6). The Yankees lost in the ALDS in both 2025 and 2026 (B-R). So the count through 2026 is 41, and the answer stays 41. ‘Through the 2026 season’ keeps the question true all through 2027. The 27 titles (Mar 11) are kept out: hint 2 uses 40 for the 2009 pennant, and the story names no title count. ‘14 pennants in 16 seasons’ and the two five-pennant runs come from the year lists on B-R and Baseball Almanac (1949–53, 1955–58, 1960–64)."
+ },
+ {
+  "date": "2027-03-20",
+  "level": "Hard",
+  "category": "By the numbers",
+  "question": "Hideki Matsui played in every Yankees game from the start of his big league career in 2003 until he broke his wrist in May 2006. How many consecutive games did his streak reach?",
+  "answer": "518",
+  "accept": [
+   "518",
+   "five hundred eighteen",
+   "five hundred and eighteen"
+  ],
+  "hints": [
+   "It broke Ernie Banks’s record of 424 straight games to start a big league career.",
+   "He played all 163 games in 2003, all 162 in both 2004 and 2005, and the first 31 of 2006."
+  ],
+  "choices": [
+   "518",
+   "502",
+   "527",
+   "541"
+  ],
+  "story": [
+   "The streak ended on May 11, 2006, when Matsui broke his left wrist diving for Mark Loretta’s blooper in the first inning against the Red Sox. He had started that night, but it didn’t count: a game extends a streak only if the player plays a half inning in the field or finishes a plate appearance.",
+   "It was really one long run. Before he left Japan, Matsui had played 1,250 straight games for the Yomiuri Giants. After the injury, he put out a statement apologizing to his teammates for letting them down."
+  ],
+  "media": [
+   {
+    "type": "youtube",
+    "id": "2vYv64InfBo",
+    "title": "Matsui breaks wrist while diving for ball"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.taipeitimes.com/News/sport/archives/2006/05/13/2003308064",
+    "supports": "AP: streak ended at 518; broke left wrist diving in the first inning vs. Boston, on Mark Loretta’s broken-bat blooper; rule 10.24(c): streak extended only by a half inning on defense or a completed time at bat; holds the record to start a career, passing Ernie Banks’ 424 (Cubs, 1953–56); 1,250 straight games with Yomiuri"
+   },
+   {
+    "url": "https://www.spokesman.com/stories/2006/may/12/matsuis-consecutive-games-streak-ends-at-518/",
+    "supports": "AP: streak ends at 518 even though he started; did not play a full half inning; passed Banks’ 424 to start a career; Loretta blooper in the first"
+   },
+   {
+    "url": "https://www.cnn.com/2006/SPORT/05/12/baseball.matsui/",
+    "supports": "blooper by Loretta in the top of the first; must play at least a half inning; streak of 518; 1,250 straight games for the Yomiuri Giants; Red Sox won 5–3"
+   },
+   {
+    "url": "https://www.spokesman.com/stories/2006/may/13/matsui-apologizes-for-getting-hurt/",
+    "supports": "AP: broken radius; streak included 1,250 games with Yomiuri and 518 with the Yankees; Matsui’s statement said he felt very sorry and disappointed to have let his teammates down"
+   },
+   {
+    "url": "https://www.washingtonpost.com/archive/sports/2006/05/13/matsui-apologizes-for-breaking-his-wrist/172f31bd-d5d5-45b6-891c-f9d49f2fc90c/",
+    "supports": "headline: ‘Matsui Apologizes for Breaking His Wrist’ (page itself blocked to my fetcher)"
+   },
+   {
+    "url": "https://www.retrosheet.org/boxesetc/2006/B05110NYA2006.htm",
+    "supports": "May 11, 2006 at Yankee Stadium: Red Sox 5, Yankees 3; Matsui started in left, replaced by Bernie Williams with 0 AB"
+   },
+   {
+    "url": "https://www.guinnessworldrecords.com/world-records/85817-most-matches-consecutively-played-to-begin-a-major-league-baseball-career",
+    "supports": "MLB record for most consecutive games from the beginning of a career: 518, Hideki Matsui, Yankees, 2003–2006"
+   },
+   {
+    "url": "https://sabr.org/bioproj/person/ernie-banks/",
+    "supports": "Banks played 424 straight games from the start of his career (1953 to Aug. 1956)"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/m/matsuhi01.shtml",
+    "supports": "games: 163 in 2003, 162 in 2004, 162 in 2005 (163+162+162+31 = 518)"
+   }
+  ],
+  "notes": "518 vs. 519: Matsui started the May 11 game (B-R counts it as a game played, and Wikipedia says 519), but by rule the streak needs a half inning on defense or a completed plate appearance, so the streak is 518 in every contemporary report (AP, CNN) and in Guinness. The question asks how many games the streak reached, so 518. Hint 1 is framed historically (‘broke Banks’s record’) because I couldn’t fully confirm no one has passed 518 since; Guinness still lists Matsui. Gehrig’s 2,130 (Mar 3) is kept out of the story even though the AP story mentions it. Hint 2 is deliberately arithmetic (163+162+162+31). The statement is paraphrased, not quoted, since I could only read one copy of its wording."
+ }
+]
