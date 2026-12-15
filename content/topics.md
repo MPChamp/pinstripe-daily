@@ -152,7 +152,7 @@ Number answers repeat across the year (for example "5"); that's fine as long as 
 | 2027-03-22 | Mon | Easy | 99 | Judge's number |
 | 2027-03-23 | Tue | Easy | 5 | DiMaggio's number |
 | 2027-03-24 | Wed | Medium | 20 | Posada's number |
-| 2027-03-25 | Thu | Medium | 15 | Munson's number |
+| 2027-03-25 | Thu | Medium | Boston Red Sox | Opening Day 2027 is Mar 25 (Yankees host Toronto), so this day gets an Opening Day question: the opponent on Yankee Stadium's Opening Day, Apr 18, 1923. Don't mention Ruth's homer that day (Apr 12), and don't say the 2027 opener is "today" in case the date moves |
 | 2027-03-26 | Fri | Medium | 16 | Whitey Ford's number |
 | 2027-03-27 | Sat | Hard | 3,465 | Jeter's career hits |
 | 2027-03-28 | Sun | Stumper | 110 | Wins by the 1927 Yankees (verify) |
@@ -165,7 +165,7 @@ Number answers repeat across the year (for example "5"); that's fine as long as 
 | Date | Day | Level | Answer | Angle |
 |---|---|---|---|---|
 | 2027-04-01 | Thu | Medium | Polo Grounds | Home before Yankee Stadium (shared with the Giants) |
-| 2027-04-02 | Fri | Medium | Boston Red Sox | Opponent on Yankee Stadium's Opening Day, Apr 18, 1923 |
+| 2027-04-02 | Fri | Medium | 15 | Munson's number (already written and checked as Mar 25; moves here when April is approved) |
 | 2027-04-03 | Sat | Hard | Hilltop Park | The Highlanders' home, 1903–1912 |
 | 2027-04-04 | Sun | Stumper | Yogi Berra | Threw the ceremonial first pitch at the new Stadium's opener, 2009 (verify) |
 | 2027-04-05 | Mon | Easy | 2009 | The year the new Yankee Stadium opened |
@@ -179,7 +179,7 @@ Number answers repeat across the year (for example "5"); that's fine as long as 
 | 2027-04-13 | Tue | Easy | New York, New York | The Sinatra song played after games |
 | 2027-04-14 | Wed | Medium | 161st Street | The subway stop and street at Yankee Stadium |
 | 2027-04-15 | Thu | Medium | Death Valley | The deep left-center field at the old Stadium |
-| 2027-04-16 | Fri | Medium | Mickey Mantle | Needs a new angle: Jan 31's story already prints his April 17, 1951 debut against the Red Sox |
+| 2027-04-16 | Fri | Medium | (drafter's choice) | Mantle's debut is already in Jan 31's story, and he's been an answer five times since January. Pick an Opening Day or ballpark topic whose answer isn't anywhere in this file |
 | 2027-04-17 | Sat | Hard | Eddie Layton | Longtime Yankee Stadium organist |
 | 2027-04-18 | Sun | Stumper | Bob Sheppard | PA announcer starting in 1951, "the Voice of God" (verify who coined it) |
 | 2027-04-19 | Mon | Easy | The Bronx | The borough Yankee Stadium is in |

@@ -93,7 +93,7 @@
     ],
     "hints": [
       "Ford was back with the Yankees that season as their pitching coach.",
-      "It’s one higher than Thurman Munson’s retired number."
+      "It’s four times Lou Gehrig’s number."
     ],
     "choices": [
       "16",
@@ -152,7 +152,7 @@
         "supports": "hint 2: Munson wore No. 15 (his retired number), one lower than 16"
       }
     ],
-    "notes": "Jan 8 no longer prints 16 (reworded in commit e741063). Hint 2 leans on the day before (Mar 25, answer 15) on purpose; it doesn’t print 15. The retirement date Aug. 3, 1974 comes only from yankeenumbers.com (a Pinstripe Alley blog says the same), so the story gives just the year. I didn’t say where the ceremony was: Yankee Stadium was closed for renovation in 1974 (they played at Shea), and one MLB.com piece wrongly says his number went up in Monument Park in August 1974. Yankeenumbers lists both 18 and 19 for Ford in 1950, and B-Ref shows 19 and 16 ‘+1,’ so the story now says only that he wore No. 19 as a rookie (fact-check fix); 19 is a wrong choice because the question asks for the retired number. SABR calls Ford ‘the first Yankees pitcher to have his number retired,’ but Babe Ruth pitched in a few games as a Yankee, so I left the claim out. Image is a CC BY-SA graphic of the retired-number disc; the Ford photos on Commons are mostly newspaper (Los Angeles Daily News) prints."
+    "notes": "Jan 8 no longer prints 16 (reworded in commit e741063). Hint 2 leans on Gehrig’s 4 (Mar 2). It used to lean on Munson’s 15, but Munson’s day moved to Apr 2 so Mar 25 could be an Opening Day question. The retirement date Aug. 3, 1974 comes only from yankeenumbers.com (a Pinstripe Alley blog says the same), so the story gives just the year. I didn’t say where the ceremony was: Yankee Stadium was closed for renovation in 1974 (they played at Shea), and one MLB.com piece wrongly says his number went up in Monument Park in August 1974. Yankeenumbers lists both 18 and 19 for Ford in 1950, and B-Ref shows 19 and 16 ‘+1,’ so the story now says only that he wore No. 19 as a rookie (fact-check fix); 19 is a wrong choice because the question asks for the retired number. SABR calls Ford ‘the first Yankees pitcher to have his number retired,’ but Babe Ruth pitched in a few games as a Yankee, so I left the claim out. Image is a CC BY-SA graphic of the retired-number disc; the Ford photos on Commons are mostly newspaper (Los Angeles Daily News) prints."
   },
   {
     "date": "2027-03-27",
