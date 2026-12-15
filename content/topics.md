@@ -200,14 +200,14 @@ Number answers repeat across the year (for example "5"); that's fine as long as 
 | Date | Day | Level | Answer | Angle |
 |---|---|---|---|---|
 | 2027-05-01 | Sat | Hard | Allie Reynolds | Threw two no-hitters in 1951 |
-| 2027-05-02 | Sun | Stumper | Dale Mitchell | Final out of Larsen's perfect game (called strike three) |
+| 2027-05-02 | Sun | Stumper | Domingo Germán | Perfect game against Oakland, June 28, 2023 (swapped with May 9, so Dale Mitchell comes after the Larsen day) |
 | 2027-05-03 | Mon | Easy | Don Larsen | Perfect game, 1956 World Series |
 | 2027-05-04 | Tue | Easy | David Cone | Perfect game on Yogi Berra Day, July 18, 1999 |
 | 2027-05-05 | Wed | Medium | Montreal Expos | Cone's perfect-game opponent |
 | 2027-05-06 | Thu | Medium | Jim Abbott | No-hitter against Cleveland, Sept 4, 1993 |
 | 2027-05-07 | Fri | Medium | Dwight Gooden | No-hitter against Seattle, May 14, 1996 |
 | 2027-05-08 | Sat | Hard | Wade Boggs | Struck out to end Righetti's July 4, 1983 no-hitter (verify) |
-| 2027-05-09 | Sun | Stumper | Domingo Germán | Perfect game against Oakland, June 28, 2023 |
+| 2027-05-09 | Sun | Stumper | Dale Mitchell | Final out of Larsen's perfect game (called strike three); moved from May 2 so it doesn't give away May 3 |
 | 2027-05-10 | Mon | Easy | Goose Gossage | Hall of Fame closer of the '78 champions |
 | 2027-05-11 | Tue | Easy | Enter Sandman | Rivera's entrance song |
 | 2027-05-12 | Wed | Medium | Cutter | Rivera's signature pitch |
