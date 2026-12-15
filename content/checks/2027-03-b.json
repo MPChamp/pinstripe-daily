@@ -1,0 +1,166 @@
+[
+  {
+    "date": "2027-03-09",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "story[0]",
+        "problem": "Minor wording. “It was the last single digit the Yankees had left to retire” is loosely true: 0 is a single digit and is still not retired (Adam Ottavino wore it in 2019–20). The draft’s own note says hint 1 avoided “every single digit” for exactly this reason, so the story should match. MLB.com, ESPN and AP all use the looser wording, so this is optional polish, not a factual error.",
+        "evidence": "https://www.yankeenumbers.com/retired.asp lists 1–10, 15, 16, 20, 21, 23, 32, 37, 42, 44, 46, 49, 51, 52; no 0. https://www.mlb.com/news/yankees-retire-derek-jeter-s-no-2-c230236718: ‘the last of the team’s single-digit uniform numbers’.",
+        "suggested_fix": "Jeter chose Mother’s Day so he could honor his mother and family, and they stood beside him as he unveiled his number. It was the last of the numbers 1 through 9 for the Yankees to retire."
+      },
+      {
+        "field": "notes",
+        "problem": "Out-of-date note. It says Jan 11’s approved hint 2 already says Jeter ‘wore No. 2.’ The approved file no longer says that, so there is no give-away and nobody needs to edit Jan 11.",
+        "evidence": "content/season/2027-01-b.json, 2027-01-11 hints: [‘He was elected in his first year on the ballot, along with Larry Walker.’, ‘He played 20 seasons at shortstop, all with the Yankees.’]. A search of content/season/ and all March drafts finds ‘No. 2’ only in this day’s video title.",
+        "suggested_fix": "Delete the sentence that starts “GIVE-AWAY FROM AN EARLIER DAY” and replace it with: “Checked: no approved day prints Jeter’s number (Jan 11’s hints were reworded).”"
+      },
+      {
+        "field": "g2 (for the record, no change needed)",
+        "problem": "Overlaps with later answers, none of them a give-away: hint 1 prints ‘1’ and ‘9’ (the Mar 12 and Mar 17 answers), but only as the range of retired numbers, with no player attached. The story names David Cone (the May 4 answer) and the question names Derek Jeter (the Jun 21 answer), neither with its later angle (perfect game, ‘Mr. November’). topics.md allows names in stories. No earlier day prints this answer.",
+        "evidence": "content/topics.md rows 2027-03-12, 03-17, 05-04, 06-21; searched content/season/*.json and content/drafts/*.json.",
+        "suggested_fix": "None needed."
+      }
+    ],
+    "checked_claims": 19
+  },
+  {
+    "date": "2027-03-10",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "accept",
+        "problem": "A common spoken form is missing. People say saves totals like this aloud (“six fifty-two”), and the matcher rejects “six fifty-two” and “six fifty two” (I tested them against site/app.js match()). Adding them is safe: no wrong choice (655, 663, 671) contains either phrase.",
+        "evidence": "Ran site/app.js match() on the draft accept list: ‘six fifty-two’ → false, ‘six fifty two’ → false; ‘652’, ‘652 saves’ and ‘six hundred fifty-two’ → true; ‘655’ and ‘652 or 655’ → false.",
+        "suggested_fix": "\"accept\": [\"652\", \"six hundred fifty-two\", \"six hundred fifty two\", \"six hundred and fifty-two\", \"six hundred and fifty two\", \"six fifty-two\", \"six fifty two\"]"
+      },
+      {
+        "field": "notes",
+        "problem": "Out-of-date note. It says Jan 12’s approved hint 2 reads ‘He retired with a record 652 saves.’ The approved file now says only ‘all-time saves leader’, and no approved or draft day prints 652, so there is no give-away and nobody needs to edit Jan 12.",
+        "evidence": "content/season/2027-01-b.json, 2027-01-12 hint 2: ‘He retired as baseball’s all-time saves leader.’ Searching for ‘652’ and ‘six hundred fifty’ across content/season/ and content/drafts/ finds only this day.",
+        "suggested_fix": "Delete the sentence that starts “GIVE-AWAY FROM AN EARLIER DAY” and replace it with: “Checked: no approved day prints 652 (Jan 12’s hint now says only ‘all-time saves leader’).”"
+      }
+    ],
+    "checked_claims": 17
+  },
+  {
+    "date": "2027-03-11",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "g2 (for the record, no change needed)",
+        "problem": "Story paragraph 1 prints ‘2009’, the Apr 5 answer (the year the new Stadium opened), but only as the year of the last title, with no Stadium context. Approved Jan 25 already prints 2009 the same way, so this adds no new spoiler. Hint 2 prints ‘20’ (the Mar 24 answer, Posada’s number) only as a count of titles. No earlier day prints the title count of 27.",
+        "evidence": "content/season/2027-01-c.json, 2027-01-25 story[1]: ‘He won five World Series rings in New York: 1996, 1998, 1999, 2000 and 2009.’ content/topics.md rows 2027-04-05 and 2027-03-24.",
+        "suggested_fix": "None needed."
+      }
+    ],
+    "checked_claims": 17
+  },
+  {
+    "date": "2027-03-12",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "Hint 2 gives the answer away. ‘The lowest number on the Yankees’ list of retired numbers’ can only mean 1, because nobody retires 0. Mar 9’s hint 1, three days earlier, has just told him that every number from 1 through 9 is retired. The hint is in effect “it’s No. 1”, and it leaves the choices pointless, since 1 is plainly the lowest of 1, 12, 6 and 10. A single-digit hint still helps a lot (he has to rule out Ruth, Gehrig, DiMaggio, Torre, Mantle, Berra, Maris and Jeter) without stating the answer, and it keeps choice 6 alive.",
+        "evidence": "https://www.yankeenumbers.com/retired.asp: the list starts at 1 (Martin, Aug. 10, 1986), and 1 through 9 are all retired. content/drafts/2027-03-b.json, 2027-03-09 hint 1: ‘…no Yankee could ever again wear any number from 1 through 9.’",
+        "suggested_fix": "It’s a single-digit number."
+      },
+      {
+        "field": "g2 (for the record, no change needed)",
+        "problem": "Mar 14’s question (a later day) prints ‘No. 1’ for its 1929 leadoff-hitter angle. That comes after this day, so it spoils nothing. No earlier approved or draft day links Martin to No. 1. Jan 31’s hint 1, ‘a single-digit number that the Yankees later retired for a manager’, refers to Torre’s 6 and doesn’t point to 1. Hint 1’s Bobby Richardson was the Dec 27 answer, which is earlier, so that is fine.",
+        "evidence": "content/drafts/2027-03-b.json, 2027-03-14 question; content/season/2027-01-c.json, 2027-01-31 hint 1.",
+        "suggested_fix": "None needed."
+      }
+    ],
+    "checked_claims": 16
+  },
+  {
+    "date": "2027-03-13",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "story",
+        "problem": "The story repeats Jan 19, which he will already have read. Jan 19’s approved story says Mattingly ‘played all 14 of his big-league seasons with the Yankees’ and ‘In 1987 he set a single-season record with six grand slams.’ This draft says the same two things in nearly the same words. The facts are right, but the story should give him something new. The replacement keeps the new material (Mattingly Day, the 1995 ALDS, the eight-game streak) and adds the 10 homers he hit during the streak.",
+        "evidence": "content/season/2027-01-b.json, 2027-01-19 story. New facts: https://www.baseball-reference.com/postseason/1995_ALDS2.shtml (Mattingly 10-for-24, .417, 1 HR, 6 RBI); https://sabr.org/bioproj/person/don-mattingly/ (10 hits in 24 at-bats, a home run, six RBIs; ‘In eight games, he hit 10 home runs’); https://www.mlb.com/yankees/history/retired-numbers (‘most home runs in … eight consecutive games (10)’).",
+        "suggested_fix": "[\"The Yankees retired it on Don Mattingly Day, August 31, 1997. He never reached a World Series, but in his only postseason, the 1995 Division Series against Seattle, he hit .417 with a home run and 6 RBIs.\", \"In 1987 he homered in eight straight games, tying Dale Long’s major league record. He hit 10 home runs in those eight games.\"]"
+      },
+      {
+        "field": "notes",
+        "problem": "Out-of-date note. It says Jan 19’s approved hint 2 says Mattingly ‘wore No. 23.’ It doesn’t any more, and no earlier day prints 23 next to Mattingly, so there is no give-away and nobody needs to edit Jan 19.",
+        "evidence": "content/season/2027-01-b.json, 2027-01-19 hint 2: ‘He was named Yankees captain in 1991.’ Searching for ‘No. 23’ and ‘23’ across content/season/ and content/drafts/ finds no Mattingly link outside this day.",
+        "suggested_fix": "Delete the sentence that starts “GIVE-AWAY FROM AN EARLIER DAY” and replace it with: “Checked: no approved day prints Mattingly’s number (Jan 19’s hint now says ‘named Yankees captain in 1991’).”"
+      },
+      {
+        "field": "g2 (for the record, no change needed)",
+        "problem": "Hint 1 prints ‘20’ (the Mar 24 answer, Posada’s number), but only as the bottom of a range. The story’s ‘Dale Long’ contains ‘Dale’ (the Jun 20 answer, Dale Berra), with no link to Yogi. Neither is a give-away.",
+        "evidence": "content/topics.md rows 2027-03-24 and 2027-06-20.",
+        "suggested_fix": "None needed."
+      }
+    ],
+    "checked_claims": 16
+  },
+  {
+    "date": "2027-03-14",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "story[2] (optional, minor)",
+        "problem": "The two sources for the Hall of Fame remark tie it to different moments. SABR places it at his induction, and Marty Appel says he said it when he was elected. Both happened in 1970: elected by the Veterans Committee on Feb. 1, inducted that summer. ‘When he was elected’ picks one side. SPEC accuracy rule 2 says to word it so it’s true either way. The paraphrase itself is fine, because both versions say he didn’t think the Hall was for average players like him.",
+        "evidence": "https://sabr.org/bioproj/person/earle-combs/ (‘Combs said upon his induction into the Hall of Fame in 1970, he said, “I thought the Hall of Fame was for superstars, not just average players like me.”’); https://baseballhall.org/discover/inside-pitch/combs-frick-haines-elected-by-veterans-committee (elected by the Veterans Committee on Feb. 1, 1970); Appel’s National Pastime Museum piece, as quoted in search results: ‘when he finally got elected… “I didn’t think the Hall of Fame was for average players like me.”’",
+        "suggested_fix": "\"When he went into the Hall of Fame in 1970, the modest Combs said he hadn’t thought the Hall was meant for average players like him.\""
+      },
+      {
+        "field": "accept (app-wide match() behavior, low priority)",
+        "problem": "A hedged guess that names two players is accepted. match() lets any accept entry of 3 or more letters count inside a longer guess, so “Combs or Koenig” gets a home run. Bare “Koenig”, “Meusel” and “Durocher” are correctly rejected, and no wrong choice contains an accept entry. This isn’t a problem with this list. It applies to every name answer in the game, and it isn’t either of the two known number quirks. Everything else on the list works: “Earl Combs” (the card’s spelling) gets in through typo tolerance, “the Kentucky Colonel” works because the leading ‘the’ is stripped, and bare “Kentucky” (from hint 1) is not accepted.",
+        "evidence": "Ran the current site/app.js match() against this accept list. ‘Combs or Koenig’ → true. ‘Earle Combs’, ‘Earl Combs’, ‘combs’, ‘Kentucky Colonel’, ‘the kentucky colonel’ → true. ‘Kentucky’, ‘Koenig’, ‘Mark Koenig’, ‘Bob Meusel’, ‘Leo Durocher’, ‘Tony Lazzeri’, ‘Earle’ → false.",
+        "suggested_fix": "No change to this day. Optional app fix: in match(), for non-number accept entries, reject a guess when the text left after removing the entry contains ‘ or ’ or ‘/’."
+      },
+      {
+        "field": "hints[1] (give-away check, informational)",
+        "problem": "Hint 2 prints “Joe DiMaggio,” the answer listed in topics.md for Apr 26 (his ‘thank the Good Lord for making me a Yankee’ quote). It only mentions him as a player Combs coached and says nothing about the quote, so it gives nothing away. Reported because the brief asks for every collision. No other later answer appears in the hints or story. “Combs” appears nowhere in content/season/ or in any other draft day. Mar 1 and Mar 2 mention the batting-order numbering but never name the leadoff man.",
+        "evidence": "content/topics.md row 2027-04-26 (Joe DiMaggio); grep of content/season/*.json and content/drafts/*.json for ‘Combs’ / ‘Kentucky Colonel’ finds only this day.",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 23
+  },
+  {
+    "date": "2027-03-15",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "notes (informational, not shown to the player)",
+        "problem": "The notes’ give-away warning is out of date. Commit e741063 (‘Keep approved days from printing March answers’) reworded both earlier days. The approved Dec 25 hint 2 now reads ‘He hit five home runs in that Series and was named its MVP,’ and the Dec 30 image alt now reads ‘Reggie Jackson swings at Yankee Stadium in 1979.’ I searched every question, hint, choice, story, intro and media alt or title in content/season/ and content/drafts/. ‘44’ appears only in unrelated roles: Jan 25 (Pettitte’s 44 postseason starts), Feb 11 (Tino’s 44 homers), Mar 4 (Rose’s 44-game streak) and Mar 28 (lost 44 games). Nothing else ties 44 to Reggie, so this day has no collision to fix.",
+        "evidence": "content/season/2026-12.json (current Dec 25 hints and Dec 30 media alt); git show --stat e741063.",
+        "suggested_fix": "No change to the question. Optionally replace the notes’ first two sentences with: \"Dec 25 and Dec 30 no longer print 44 (reworded in commit e741063).\""
+      },
+      {
+        "field": "story[0], question (give-away check, informational)",
+        "problem": "The story says the game was ‘against the Orioles.’ topics.md lists ‘Baltimore Orioles’ as the Apr 21 answer (opponent in the old Stadium’s final game, 2008). The question and story also name Reggie Jackson, the Jun 15 answer (‘Mr. October’). Neither gives anything away: a 1993 opponent says nothing about 2008, and the day never prints ‘Mr. October’ (the approved Dec 25 video title already does). Reported because the brief asks for every collision.",
+        "evidence": "content/topics.md rows 2027-04-21 and 2027-06-15.",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 18
+  },
+  {
+    "date": "2027-03-16",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "notes (informational, not shown to the player)",
+        "problem": "The notes’ give-away warning is out of date. Commit e741063 reworded both approved days. Jan 4’s hint 2 now reads ‘That year he hit 52 home runs, the most in the majors.’ Jan 31’s question now says ‘the number he made famous,’ and its story says ‘The Yankees retired the number he made famous in 1969.’ Neither prints 7. My search of content/season/ and content/drafts/ found no ‘No. 7’ and nothing else that ties 7 to Mantle. Jan 31’s hint 1 points to 6 (Torre), not 7. The assigned angle can stay.",
+        "evidence": "content/season/2027-01-a.json (Jan 4 hints) and content/season/2027-01-c.json (Jan 31 question, hints and story) as they stand now; git show --stat e741063.",
+        "suggested_fix": "No change to the question. Optionally replace the notes’ first two sentences with: \"Jan 4 and Jan 31 no longer print 7 (reworded in commit e741063).\""
+      },
+      {
+        "field": "story, hints[0] (give-away check, informational)",
+        "problem": "The story names Joe DiMaggio (Apr 26 answer) and Lou Gehrig (Jun 29 answer, 23 grand slams). Neither touches those days’ angles. Hint 1’s ‘his rookie season of 1951’ brushes Apr 16 (Mantle, debut on Opening Day 1951), but approved Jan 31 already goes much further: ‘Mickey Mantle broke in with the Yankees in 1951’ and ‘Mantle debuted on April 17 against the Red Sox at Yankee Stadium.’ So this day adds nothing. Out of scope but worth passing on: Jan 31 already prints the Apr 16 answer and angle, so whoever drafts April should give Apr 16 a new angle. The ‘9’ among the choices (Mar 17’s answer) is only a wrong option here and gives nothing away.",
+        "evidence": "content/topics.md rows 2027-04-16, 2027-04-26 and 2027-06-29; content/season/2027-01-c.json, Jan 31 question and story[0].",
+        "suggested_fix": "No change needed for Mar 16."
+      }
+    ],
+    "checked_claims": 18
+  }
+]

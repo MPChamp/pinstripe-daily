@@ -1,0 +1,166 @@
+[
+  {
+    "date": "2027-03-01",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "Hint 2 gives the answer away. It says the first numbers matched the batting-order spot and that ‘Ruth batted third’, which is the answer in ordinal form. Nothing is left to work out, so the choices step never matters. SPEC: neither hint may contain the answer or an obvious piece of it. A smaller point: ‘each player’s spot’ is a bit too strong. The eight position players in the April 18, 1929 lineup wore 1 through 8 (Combs, Koenig, Ruth, Gehrig, Meusel, Lazzeri, Durocher, Grabowski), but the pitcher batting ninth, George Pipgras, wore 14. No. 9 was Benny Bengough. The facts otherwise check out. April 18 was the Yankees’ first game of 1929 (the April 16 opener was rained out), and Ruth batted third. Any batting-order hint here also points toward Mar 2 (Gehrig batted cleanup), but Mar 2’s own hint 1 uses the same fact and that answer is famous, so this is acceptable.",
+        "evidence": "https://www.retrosheet.org/boxesetc/1929/B04180NYA1929.htm (Yankees lineup Combs, Koenig, Ruth, Gehrig, Meusel, Lazzeri, Durocher, Grabowski, Pipgras; ‘Yankees introduced their new uniform numbers today’). https://www.baseball-reference.com/teams/NYY/1929-schedule-scores.shtml (game 1 is Thu, Apr 18 vs BOS; the Apr 16 date was rained out and made up May 18). https://www.baseball-reference.com/friv/numbers.cgi?number=9&year=1929 and ?number=14&year=1929 (Bengough No. 9, Pipgras No. 14; Durocher No. 7, Grabowski No. 8). https://baseballhall.org/discover/retired-numbers-date-back-to-lou-gehrig-day (numbers ‘marked the wearer’s spot in the batting order (thus Ruth 3 and Gehrig 4)’).",
+        "suggested_fix": "\"The first numbers followed the Opening Day batting order, and Ruth hit right in front of the cleanup man.\""
+      },
+      {
+        "field": "g2 (informational)",
+        "problem": "No give-aways. No approved day and no other draft prints Ruth’s number. The notes are out of date. Jan 31’s hint 2 no longer prints ‘Babe Ruth (3), Lou Gehrig (4) and Joe DiMaggio (5)’. It now reads ‘Many saw the number as putting him next in line after Babe Ruth, Lou Gehrig and Joe DiMaggio’, with no numbers. Feb 1’s hint 2 no longer names Ruth’s number either. Other collisions, none of them give-aways: the wrong choices ‘4’ and ‘5’ are later answers (Mar 2, Mar 23), but a wrong choice reveals nothing. Babe Ruth is a later answer on Apr 12 and Jun 7, but topics.md allows big names to repeat. ‘August 16’ is a date that happens to contain Mar 26’s answer (16), which is meaningless.",
+        "evidence": "content/season/2027-01-c.json, 2027-01-31 hints[1]; content/season/2027-02-a.json, 2027-02-01 hints[1] (‘…the Yankees had long since retired it, so he switched to No. 13’). A grep of content/season and content/drafts for ‘No. 3’, ‘(3)’, ‘number 3’, ‘#3’ and ‘three’ near ‘Ruth’ finds nothing outside this day except Dec 25 (‘hit three homers in a World Series game’) and Dec 28 (‘No. 3,000’).",
+        "suggested_fix": "None needed. Optionally delete the first sentence of the notes (the Jan 31 give-away), which no longer applies."
+      }
+    ],
+    "checked_claims": 26
+  },
+  {
+    "date": "2027-03-02",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "Hint 2 gives the answer away. Hint 1 already says the number matched his batting-order spot, and ‘cleanup’ is baseball shorthand for the No. 4 spot, so the hint states the answer in baseball terms. Every fan knows cleanup means fourth, so nothing is left to work out. The fact itself is right: Gehrig batted fourth, right after Ruth, on April 18, 1929. Dropping ‘cleanup’ keeps the hint strong, since Ruth’s 3 was the day-before answer, but he has to supply that himself.",
+        "evidence": "https://www.retrosheet.org/boxesetc/1929/B04180NYA1929.htm (lineup Combs, Koenig, Ruth, Gehrig…; ‘Yankees introduced their new uniform numbers today’; Ruth HR 1st inning, Gehrig HR 6th, Yankees 7, Red Sox 3). https://baseballhall.org/discover/retired-numbers-date-back-to-lou-gehrig-day (‘thus Ruth 3 and Gehrig 4’).",
+        "suggested_fix": "\"That day he batted right behind Babe Ruth.\""
+      },
+      {
+        "field": "g2 (informational)",
+        "problem": "No give-aways. No approved day and no other draft prints Gehrig’s number. The notes are out of date. Jan 5 no longer says he ‘wore No. 4’ or that it was retired ‘in 1939’. Its hint 2 is now about taking himself out of the lineup, and its story says only ‘The Yankees retired his uniform number, the first number they ever retired’. Jan 31 no longer prints ‘Lou Gehrig (4)’. Other collisions: Mar 1 lists ‘4’ as a wrong choice, which reveals nothing. Mar 1’s hint 2 (numbers followed the batting order) points at Gehrig’s spot for anyone who knows he batted cleanup, but that is built into putting these two days back to back, and this day’s hint 1 uses the same fact. Gehrig is a later answer (Jun 29) and the story’s ‘No. 4’ matches May 25’s answer (4 perfect games), but neither is a give-away.",
+        "evidence": "content/season/2027-01-a.json, 2027-01-05 hints and story[1]; content/season/2027-01-c.json, 2027-01-31 hints[1]. A grep of content/season and content/drafts for ‘No. 4’, ‘(4)’, ‘number 4’, ‘#4’, ‘cleanup’ and ‘four’ near ‘Gehrig’ finds nothing outside this day.",
+        "suggested_fix": "None needed. Optionally delete the first two sentences of the notes (the Jan 5 and Jan 31 give-aways), which no longer apply."
+      }
+    ],
+    "checked_claims": 16
+  },
+  {
+    "date": "2027-03-03",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "Hint 2 gives the answer away by subtraction. If Ripken’s record-breaking game was his 2,131st, Gehrig’s total was 2,130, so there is nothing left to know and the choices step never matters. This is the same problem the Mar 6 and Mar 7 checks found. The fact is correct. The replacement keeps the idea but makes him remember Ripken’s famous 2,131 himself.",
+        "evidence": "https://www.mlb.com/news/most-consecutive-games-played-in-mlb-history-c282212708 (Ripken’s ‘record-breaking 2,131st consecutive game’ on Sept. 6, 1995; Gehrig 2,130). YouTube XLXyn1PBFd4 description (MLB channel): ‘9/6/95: Cal Ripken Jr. plays in his 2,131st consecutive game, breaking Lou Gehrig’s … record’.",
+        "suggested_fix": "\"Ripken’s record-breaking game, on September 6, 1995, was just one more than this total.\""
+      },
+      {
+        "field": "story[2]",
+        "problem": "‘Ripken played 501 more in a row’ is misleading. The story never mentions Ripken’s 2,131st game (only hint 2 does, and he may never see it), so after the answer 2,130, ‘501 more’ reads as 501 beyond Gehrig. But 2,632 − 2,130 = 502. The 501 counts from the record-breaking game, which is correct but invisible here. Dad will do the subtraction. The rest is right: Ripken finished at 2,632 and ended the streak himself on Sept. 20, 1998, against the Yankees at Camden Yards.",
+        "evidence": "https://www.mlb.com/news/most-consecutive-games-played-in-mlb-history-c282212708 (Ripken 2,632; ended by sitting out ‘a late September game against the Yankees at Camden Yards in 1998’). https://www.retrosheet.org/boxesetc/1998/B09200BAL1998.htm (Sept. 20, 1998: Ripken not in the lineup).",
+        "suggested_fix": "\"Ripken kept going until his streak reached 2,632, then ended it by sitting himself out of a game against the Yankees.\""
+      },
+      {
+        "field": "hints[0] (g2)",
+        "problem": "Collision with a later answer. ‘Cal Ripken Jr. of the Orioles’ prints ‘Orioles’, and topics.md has ‘Baltimore Orioles’ as the Apr 21 answer (the opponent in the final game at the old Stadium). It gives nothing away about that angle, so the risk is small, but the draft drops ‘Red Sox’ and ‘Washington’ elsewhere for the same reason. Nobody needs to be told Ripken was an Oriole.",
+        "evidence": "content/topics.md, 2027-04-21: ‘Baltimore Orioles | Opponent in the final game at the old Stadium, Sept 21, 2008’.",
+        "suggested_fix": "\"The record stood until Cal Ripken Jr. broke it in September 1995.\""
+      },
+      {
+        "field": "accept",
+        "problem": "A common spoken form is missing. ‘Twenty-one hundred thirty’ and ‘twenty-one hundred and thirty’ are both rejected by the current match() in site/app.js, which gives number words no typo allowance. I tested both entries below: they don’t let through 2,131 (‘twenty one hundred thirty one’), hedged guesses like ‘twenty one hundred thirty or 2131’, or any wrong choice. Everything else on the list works. ‘2130’, ‘2,130’, ‘2,130 games’, ‘two thousand, one hundred and thirty’ and ‘twenty-one thirty’ all match, and ‘2,131’, ‘2,632’, ‘1,307’ and ‘1,207’ don’t.",
+        "evidence": "Ran site/app.js match() (version of Dec 15, 09:28, with the comma and number-word fixes) against the draft accept list and the proposed one.",
+        "suggested_fix": "[\"2130\", \"2,130\", \"two thousand one hundred thirty\", \"two thousand one hundred and thirty\", \"twenty-one thirty\", \"twenty-one hundred thirty\", \"twenty-one hundred and thirty\"]"
+      },
+      {
+        "field": "g2 (informational)",
+        "problem": "No give-aways. No approved day and no other draft prints 2,130 or 2,131. The notes are out of date: Jan 5’s hint 1 and Jan 17’s question no longer print ‘2,130 consecutive games’. One thing to know: the YouTube page for XLXyn1PBFd4 describes the record as Gehrig’s ‘56-year record’, and 56 is the next day’s answer. The embed doesn’t show the description, and I couldn’t watch the 59-second clip (YouTube serves no captions for it) to hear whether the narration says ‘56’. It would be a different stat in any case, so it wouldn’t really give anything away. Everett Scott, Wally Pipp and Walter Johnson aren’t later answers. Lou Gehrig is a later answer (Jun 29), but repeats are allowed.",
+        "evidence": "content/season/2027-01-a.json, 2027-01-05 hints[0]; content/season/2027-01-b.json, 2027-01-17 question. https://www.youtube.com/watch?v=XLXyn1PBFd4 (description quoted above; oEmbed HTTP 200, author MLB, title ‘Ripken sets consecutive-games record’ matches exactly).",
+        "suggested_fix": "None needed. Optionally delete the first sentence of the notes (the Jan 5 and Jan 17 give-aways), which no longer applies."
+      }
+    ],
+    "checked_claims": 23
+  },
+  {
+    "date": "2027-03-04",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "Hint 2 gives the answer away by subtraction: 61 straight games, ‘five more than this streak’, makes 56. The facts are correct. DiMaggio, born Nov. 25, 1914, was 18 during the 1933 Seals streak. The replacement keeps the 61 as an upper limit. With hint 1’s 44 as the lower limit, he still has to know the number, and all three wrong choices (53, 57, 59) stay in play.",
+        "evidence": "https://www.milb.com/news/gcs-212550244 (DiMaggio, 18, hit in 61 straight PCL games in 1933 for the Seals). https://sabr.org/gamesproj/game/july-23-1933-seals-joe-dimaggio-extends-hitting-streak-to-60-games/. https://sabr.org/bioproj/person/joe-dimaggio/ (PCL record 61 straight games).",
+        "suggested_fix": "\"As an 18-year-old with the San Francisco Seals in 1933, DiMaggio had hit in 61 straight games, an even longer streak.\""
+      },
+      {
+        "field": "story[0] (g2)",
+        "problem": "Collision with a later answer. ‘Boston’s Dick Newsome’ prints ‘Boston’, and topics.md has ‘Boston Red Sox’ as the Apr 2 answer (Opening Day opponent, 1923). It doesn’t give that angle away, but the draft keeps ‘Red Sox’ out of Mar 1 and Mar 2 for exactly this reason, and the team adds nothing here. The facts are verified: on July 2, 1941, at Yankee Stadium, he hit a two-run homer in the 5th off Dick Newsome in his 45th straight game, passing Keeler. The streak began May 15 with a 1st-inning single off Eddie Smith in a 13–1 loss to Chicago. He hit .408 with 15 HR and 55 RBI in the streak, and the Yankees went from fourth place to first.",
+        "evidence": "https://www.retrosheet.org/boxesetc/1941/B07020NYA1941.htm (‘DiMaggio homered to left [Rolfe scored]’, 5th inning off D. Newsome, Yankees 8, Red Sox 4). https://baseballhall.org/discover/inside-pitch/dimaggio-breaks-keelers-hit-streak-record (45 straight games, ‘breaking Willie Keeler’s 44-year-old record’). https://www.retrosheet.org/boxesetc/1941/B05150NYA1941.htm (White Sox 13, Yankees 1; Smith CG; ‘DiMaggio singled to left’). https://baseballhall.org/discover/inside-pitch/dimaggio-begins-hitting-streak-with-single (.408, 15 HR, 55 RBI; ‘from fourth to first’). https://sabr.org/bioproj/person/joe-dimaggio/ (‘from fourth place, 5 1/2 games back, to first’).",
+        "suggested_fix": "\"The streak began with a single off the White Sox’s Eddie Smith in a 13–1 loss. Over the 56 games DiMaggio hit .408 with 15 homers and 55 RBIs, and the Yankees climbed from fourth place to first. On July 2 he passed Willie Keeler’s old record with a homer off Dick Newsome.\""
+      },
+      {
+        "field": "g2 (informational)",
+        "problem": "No give-aways of 56. The notes are out of date: Jan 6 no longer prints ‘56-game’ (its story now says ‘The streak had begun on May 15…’), and Jan 14’s hint 2 now reads ‘In 1941 he set the major-league record for the longest hitting streak’. No other draft prints 56. Other collisions, none needing a fix: hint 1’s ‘44’ (Rose’s streak) matches Mar 15’s answer (Reggie’s No. 44) and the story’s ‘15 homers’ matches Mar 25’s (Munson’s No. 15), but neither is tied to those players. Joe DiMaggio is a later answer (Apr 26), but repeats are allowed. Hint 2’s ‘61’ is the Seals streak and doesn’t name Maris (Jun 1).",
+        "evidence": "content/season/2027-01-a.json, 2027-01-06 question and story[1]; content/season/2027-01-b.json, 2027-01-14 hints[1]. A grep for ‘56’, ‘fifty-six’ and ‘fifty six’ across content/season and content/drafts finds nothing outside this day.",
+        "suggested_fix": "None needed. Optionally delete the first sentence of the notes (the Jan 6 and Jan 14 give-aways), which no longer applies."
+      }
+    ],
+    "checked_claims": 22
+  },
+  {
+    "date": "2027-03-05",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "Hint 2 gives the answer away by addition: ‘two more than his 1956 Triple Crown total of 52’ makes 54. Once he reads it, nothing is left to work out. The facts are correct: 52 in 1956, 54 in 1961, and no other Mantle season above 42. The replacement makes him supply the number from memory instead. Ruth hit exactly 54 in 1920, and the approved Jan 2 story already told him so (‘In his first year as a Yankee, he hit 54’), so it is gettable and fits the Ruth-chase theme of the question.",
+        "evidence": "https://www.baseball-reference.com/players/m/mantlmi01.shtml (season HR: 1956 52, 1961 54; next highest 42 in 1958). https://www.baseball-reference.com/players/r/ruthba01.shtml (1920 NYY 54 HR; also 54 in 1928). https://sabr.org/bioproj/person/babe-ruth/ (1920: ‘He finished the year with the unfathomable total of 54 home runs’).",
+        "suggested_fix": "\"It matched Babe Ruth’s total in 1920, his first season as a Yankee.\""
+      },
+      {
+        "field": "g2 (informational)",
+        "problem": "No give-aways. The only other place 54 is printed is the approved Jan 2 story (Ruth’s 1920 total), which is a different player and stat, and the hint replacement above uses it on purpose. No other approved day or draft prints Mantle’s 1961 total. Mickey Mantle and Babe Ruth are later answers (Apr 16; Apr 12 and Jun 7), but repeats are allowed. Maris, 61, the M&M Boys and Frick stay out, as the notes say. Everything else checks out. His 54th came Sept. 23 at Fenway, in his first at-bat back from a cold. He was injected after the Sept. 24 game (Grantland says Monday, Sept. 25), and the abscess was lanced and drained at Lenox Hill. B-Ref’s log shows him in only 4 of the last 12 games, and he played two World Series games. Raleigh’s 55th, on Sept. 16, 2025, at Kansas City, passed Mantle. The MLB video (oEmbed 200, title matches exactly, emoji included) is of Raleigh, not Mantle, but it illustrates story[1], and the 1954 Bowman card (PD-US-not renewed) is the Mantle media.",
+        "evidence": "content/season/2027-01-a.json, 2027-01-02 story[0]. https://www.baseball-reference.com/players/gl.fcgi?id=mantlmi01&t=b&year=1961 (Sept. 23 at BOS, 1 HR; then Sept. 24 at BOS and Sept. 26 vs BAL, nothing after). https://sabr.org/bioproj/person/mickey-mantle/ (returned in Boston Sept. 23 and hit No. 54 in his first at-bat off Schwall; doctor’s injection; Lenox Hill, ‘lanced and drained’; ‘played in only two games in the World Series’). https://grantland.com/features/the-last-boy/. https://www.mlb.com/news/cal-raleigh-passes-mickey-mantle-for-most-homers-by-switch-hitter and https://www.foxsports.com/stories/mlb/cal-raleigh-breaks-switch-hitter-home-run-record-ties-mariners-record (55th on Sept. 16, 2025, breaking Mantle’s switch-hitter record). https://commons.wikimedia.org/wiki/File:1954_Bowman_Mickey_Mantle.jpg ({{PD-US-not renewed, Bowman}}).",
+        "suggested_fix": "None needed."
+      }
+    ],
+    "checked_claims": 21
+  },
+  {
+    "date": "2027-03-06",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "Hint 2 gives the answer away by simple arithmetic. It says the first of his last two homers broke a tie at 534, so the second one makes 536. Once he has read this hint, nothing is left to work out, and the choices stage never matters. SPEC: neither hint may contain the answer or an obvious piece of it. The facts in the hint are correct: tied with Foxx at 534, HR 535 on Sept. 19 and HR 536 on Sept. 20, 1968. The replacement keeps the helpful idea but makes him supply Foxx’s 534 himself, which is fair on a Hard day.",
+        "evidence": "https://www.retrosheet.org/boxesetc/1968/B09190DET1968.htm (8th inning: ‘Mantle hit the ball into the upper deck for home run number 535’); https://www.retrosheet.org/boxesetc/1968/B09200NYA1968.htm (‘HR: Mantle (18, 3rd inning off Lonborg)’, his 18th and last of 1968); https://www.baseball-reference.com/players/f/foxxji01.shtml (Foxx 534 career).",
+        "suggested_fix": "\"He passed Foxx with the next-to-last home run of his career, off Denny McLain in Detroit.\""
+      }
+    ],
+    "checked_claims": 21
+  },
+  {
+    "date": "2027-03-07",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "The question gives 714, and hint 2 gives 49 (Red Sox) and 6 (Braves), so the hint hands over the answer by subtraction: 714 − 49 − 6 = 659. A Stumper’s hints should make it gettable, but this one leaves nothing to know or guess. The facts are right. The replacement still points him at the subtraction but leaves out the Braves number, so he has to know or estimate it. The choices then settle it, since 665 and 708 are ruled out once both teams count.",
+        "evidence": "https://www.baseball-reference.com/players/r/ruthba01.shtml (team totals: NYY (15 Yrs) 659 HR, BOS (6 Yrs) 49, BSN (1 Yr) 6, career 714); https://sabr.org/gamesproj/game/july-13-1934-the-babe-bashes-700th-career-home-run/ (659 as a Yankee).",
+        "suggested_fix": "\"Before the Yankees bought him, he hit 49 for the Red Sox. He added a handful more for the 1935 Boston Braves.\""
+      },
+      {
+        "field": "story[0]",
+        "problem": "Minor wording. ‘The 49 he hit for Boston and the 6 for the Braves’ is ambiguous, because the Braves were also a Boston team. Name the Red Sox. Every fact in the paragraph checks out: 700th HR July 13, 1934, at Navin Field, Detroit, off Tommy Bridges, in his last Yankees season.",
+        "evidence": "https://www.retrosheet.org/boxesetc/1934/B07130DET1934.htm (‘Ruth homered to right [Combs scored]; Ruth’s 700th HR’, off Bridges, at Navin Field, Friday, July 13, 1934); https://sabr.org/bioproj/person/babe-ruth/.",
+        "suggested_fix": "\"Take away the 49 he hit for the Red Sox and the 6 for the Braves, and you get 659. His 700th career homer came in his last Yankees season, at Detroit on July 13, 1934, off Tommy Bridges.\""
+      }
+    ],
+    "checked_claims": 16
+  },
+  {
+    "date": "2027-03-08",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "media[0]",
+        "problem": "Possible give-away of later days in the video. YouTube 6nXM65bMHAg is a 12-minute (724-second) cut of the whole Sept. 22, 2013 ceremony (MLB’s description: ‘The Yankees honor Mariano Rivera with a special ceremony prior to their game against the Giants’). By MLB.com’s and SI’s accounts, that ceremony included the unveiling in Monument Park (the Apr 6 answer), Metallica playing “Enter Sandman” live, with Rivera walking in from the bullpen to it (the May 11 answer), and the announcers running through his career. MLB.com’s recap of the day cites ‘652 regular-season saves’, the Mar 10 answer, just two days later. The draft’s own notes say it skipped another MLB video only to keep Monument Park out, and they also list Enter Sandman and 652 as kept out, so this clip works against the draft’s own plan. I couldn’t watch it: oEmbed returns 200 with the exact title, but YouTube serves its captions empty. The second video (CWjoLO87nyE, 60 seconds, ‘Mariano Rivera is presented a rocking chair made out of baseball bats from the Yankees’) shows exactly what the story describes, so the day still has its media without the long clip.",
+        "evidence": "https://www.youtube.com/watch?v=6nXM65bMHAg (lengthSeconds 724; description above). https://www.mlb.com/news/new-york-yankees-retire-mariano-riveras-no-42-on-special-day-in-bronx/c-61380690 (‘sun-splashed Monument Park’; ‘a man who has collected 652 regular-season saves’; ‘the members of Metallica took to the stage in center field and played a live version of Rivera’s entry song, “Enter Sandman”’). https://www.si.com/mlb/strike-zone/2013/09/22/yankees-honor-mariano-rivera (the Monument Park plaques, the video tribute, then ‘Metallica performed “Enter Sandman”’, all in the same ceremony).",
+        "suggested_fix": "Delete media[0] ({\"type\": \"youtube\", \"id\": \"6nXM65bMHAg\", \"title\": \"Yankees celebrate the career of Mariano Rivera\"}) and keep only {\"type\": \"youtube\", \"id\": \"CWjoLO87nyE\", \"title\": \"Mariano receives rocking chair from Yankees\"}. If you’d rather keep the long clip, watch all 12 minutes first and keep it only if nobody says “652”, “Monument Park” or “Enter Sandman” and Metallica isn’t shown."
+      }
+    ],
+    "checked_claims": 17
+  }
+]

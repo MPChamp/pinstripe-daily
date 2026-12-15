@@ -11,7 +11,7 @@
     ],
     "hints": [
       "He wore it in all 11 of his seasons, from his 1969 debut through 1979.",
-      "It’s an odd number in the teens."
+      "It’s a number in the teens."
     ],
     "choices": [
       "15",
@@ -79,7 +79,7 @@
         "supports": "wore No. 15; a plaque with his image was mounted in Monument Park at Yankee Stadium"
       }
     ],
-    "notes": "Give-away from an earlier day: the approved Jan 13 hint already says Munson ‘wore No. 15,’ so the dad saw this number in that role in January. Nothing I can change here, but flagging it. Retirement date: sources disagree (MLB.com and Kent State say the Yankees retired No. 15 immediately/Aug. 3, 1979; yankeenumbers.com dates it Sept. 20, 1980, likely the plaque day), so the question and story say only that it was retired in his honor. Length of the ovation also differs (SABR and ESPN say about eight minutes, Narron recalled 15–20, an MLB piece quotes him saying ‘a couple of minutes’), so the story says ‘long.’ Cardinal Cooke’s prayer and Robert Merrill’s song are left out: only SABR had them. SABR says Munson got No. 15 because it was his college number, but I couldn’t find a second reliable source, so it’s out. I left Bob Sheppard (Apr 18), Monument Park (Apr 6) and Bobby Murcer (Jun 10) out of the text on purpose; the image alt text avoids it too. Wrong choices: B-Ref and yankeenumbers list only No. 15 for Munson. Video is the official MLB channel (oEmbed 200). The image is a CC BY-SA graphic of the retired-number disc, not a photo; every Munson playing photo on Commons is a team or newspaper photo."
+    "notes": "Jan 13 no longer prints 15 (reworded in commit e741063). Retirement date: sources disagree (MLB.com and Kent State say the Yankees retired No. 15 immediately/Aug. 3, 1979; yankeenumbers.com dates it Sept. 20, 1980, likely the plaque day), so the question and story say only that it was retired in his honor. Length of the ovation also differs (SABR and ESPN say about eight minutes, Narron recalled 15–20, an MLB piece quotes him saying ‘a couple of minutes’), so the story says ‘long.’ Cardinal Cooke’s prayer and Robert Merrill’s song are left out: only SABR had them. SABR says Munson got No. 15 because it was his college number, but I couldn’t find a second reliable source, so it’s out. I left Bob Sheppard (Apr 18), Monument Park (Apr 6) and Bobby Murcer (Jun 10) out of the text on purpose; the image alt text avoids it too. Wrong choices: B-Ref and yankeenumbers list only No. 15 for Munson. Video is the official MLB channel (oEmbed 200). The image is a CC BY-SA graphic of the retired-number disc, not a photo; every Munson playing photo on Commons is a team or newspaper photo. Fact-check tweak: hint 2 was ‘an odd number in the teens’, which left exactly the four choices."
   },
   {
     "date": "2027-03-26",
@@ -103,7 +103,7 @@
     ],
     "story": [
       "Ford returned as the Yankees’ pitching coach in 1974, and that summer he and his longtime teammate Mantle went into the Hall of Fame together. Mantle was elected on his first try; Ford made it in his second year on the ballot.",
-      "No. 16 wasn’t his first Yankees number. As a rookie in 1950, when he went 9–1, he wore other numbers, including No. 19."
+      "No. 16 wasn’t his first Yankees number. As a rookie in 1950, when he went 9–1, he wore No. 19."
     ],
     "media": [
       {
@@ -152,7 +152,7 @@
         "supports": "hint 2: Munson wore No. 15 (his retired number), one lower than 16"
       }
     ],
-    "notes": "Give-away from an earlier day: the approved Jan 8 hint already says Ford ‘wore No. 16.’ Can’t change that here; flagging it. Hint 2 leans on the day before (Mar 25, answer 15) on purpose; it doesn’t print 15. The retirement date Aug. 3, 1974 comes only from yankeenumbers.com (a Pinstripe Alley blog says the same), so the story gives just the year. I didn’t say where the ceremony was: Yankee Stadium was closed for renovation in 1974 (they played at Shea), and one MLB.com piece wrongly says his number went up in Monument Park in August 1974. Yankeenumbers lists both 18 and 19 for Ford in 1950, and B-Ref shows 19 and 16 ‘+1,’ so the story says ‘other numbers, including No. 19’; 19 is a wrong choice because the question asks for the retired number. SABR calls Ford ‘the first Yankees pitcher to have his number retired,’ but Babe Ruth pitched in a few games as a Yankee, so I left the claim out. Image is a CC BY-SA graphic of the retired-number disc; the Ford photos on Commons are mostly newspaper (Los Angeles Daily News) prints."
+    "notes": "Jan 8 no longer prints 16 (reworded in commit e741063). Hint 2 leans on the day before (Mar 25, answer 15) on purpose; it doesn’t print 15. The retirement date Aug. 3, 1974 comes only from yankeenumbers.com (a Pinstripe Alley blog says the same), so the story gives just the year. I didn’t say where the ceremony was: Yankee Stadium was closed for renovation in 1974 (they played at Shea), and one MLB.com piece wrongly says his number went up in Monument Park in August 1974. Yankeenumbers lists both 18 and 19 for Ford in 1950, and B-Ref shows 19 and 16 ‘+1,’ so the story now says only that he wore No. 19 as a rookie (fact-check fix); 19 is a wrong choice because the question asks for the retired number. SABR calls Ford ‘the first Yankees pitcher to have his number retired,’ but Babe Ruth pitched in a few games as a Yankee, so I left the claim out. Image is a CC BY-SA graphic of the retired-number disc; the Ford photos on Commons are mostly newspaper (Los Angeles Daily News) prints."
   },
   {
     "date": "2027-03-27",
@@ -219,7 +219,7 @@
         "supports": "Sept. 25, 2014: Jeter’s game-ending single in the 9th off Evan Meek; Yankees 6, Orioles 5"
       }
     ],
-    "notes": "Give-away from an earlier day: the approved Jan 11 story already says Jeter retired ‘with five World Series rings and 3,465 hits, sixth on the all-time list.’ That hurts this Hard question; maybe worth a family call on whether to keep the topic. Hint 2: B-Ref’s list has Cap Anson (3,435, a disputed total) between Jeter and Honus Wagner, so I said ‘right behind Tris Speaker’ rather than ‘between Speaker and Wagner.’ Speaker’s total (3,514 on B-Ref, 3,515 in some older sources) isn’t printed. SABR dates Jeter’s passing Gehrig to 2010, but it was Sept. 11, 2009, so I left the date out. No. 2 (Mar 9) and ‘Mr. November’ (Jun 21) are kept out on purpose. Wrong choices are invented totals near the real one; none matches another famous total. Video is the official MLB channel (oEmbed 200)."
+    "notes": "Hint 2: B-Ref’s list has Cap Anson (3,435, a disputed total) between Jeter and Honus Wagner, so I said ‘right behind Tris Speaker’ rather than ‘between Speaker and Wagner.’ Speaker’s total (3,514 on B-Ref, 3,515 in some older sources) isn’t printed. SABR dates Jeter’s passing Gehrig to 2010, but it was Sept. 11, 2009, so I left the date out. No. 2 (Mar 9) and ‘Mr. November’ (Jun 21) are kept out on purpose. Wrong choices are invented totals near the real one; none matches another famous total. Video is the official MLB channel (oEmbed 200)."
   },
   {
     "date": "2027-03-28",
@@ -254,7 +254,7 @@
         "type": "image",
         "src": "media/2027-03-28-1927-yankees.jpg",
         "alt": "Panoramic team photo of the 1927 New York Yankees at spring training in St. Petersburg, Florida",
-        "credit": "Photo: unknown photographer, 1927, public domain, via Wikimedia Commons",
+        "credit": "Photo: Burgert Bros. Co., 1927, public domain, via Wikimedia Commons",
         "page": "https://commons.wikimedia.org/wiki/File:Ny_yankees_team_1927.jpg"
       }
     ],
@@ -304,7 +304,7 @@
         "supports": "1927 AL home run leaders: Ruth 60, Gehrig 47 (second), Lazzeri 18"
       }
     ],
-    "notes": "Hint 2 lets him work it out: 154-game schedule minus 44 losses (the one tie was replayed, so they played 155). Wrong choices: 104, 107 and 109 are all definitely wrong; none is another March answer. Story keeps out 1998 and 114 (Mar 29) on purpose, and doesn’t name the Athletics (Philadelphia Athletics is Jun 9’s answer). Gehrig’s RBI total is left out because sources differ (173 on B-Ref and SABR, 175 in older books). The famous story that the Pirates were scared watching Yankees batting practice is left out: only SABR had it, as a report. ‘Never spent a day out of first place’ is worded that way because B-Ref shows them tied for first on four April dates. Image: a 1927 spring-training panorama, tagged PD-US-expired on Commons (a 1927 photo; the photographer’s studio stamp at lower right is hard to read); it’s an old team portrait, not a modern team-owned photo, but flagging it under the ‘no team photos’ rule in case you read that rule strictly."
+    "notes": "Hint 2 lets him work it out: 154-game schedule minus 44 losses (the one tie was replayed, so they played 155). Wrong choices: 104, 107 and 109 are all definitely wrong; none is another March answer. Story keeps out 1998 and 114 (Mar 29) on purpose, and doesn’t name the Athletics (Philadelphia Athletics is Jun 9’s answer). Gehrig’s RBI total is left out because sources differ (173 on B-Ref and SABR, 175 in older books). The famous story that the Pirates were scared watching Yankees batting practice is left out: only SABR had it, as a report. ‘Never spent a day out of first place’ is worded that way because B-Ref shows them tied for first on four April dates. Image: a 1927 St. Petersburg spring-training panorama, PD-US-expired on Commons. The fact-checker read the studio mark at lower right (“Burgert Bros. Co., St. Petersburg, C-P. 111”), so it’s a commercial studio photo made for sale, not a team-issued photo."
   },
   {
     "date": "2027-03-29",
@@ -318,7 +318,9 @@
       "’98",
       "'98",
       "nineteen ninety-eight",
-      "nineteen ninety eight"
+      "nineteen ninety eight",
+      "ninety-eight",
+      "ninety eight"
     ],
     "hints": [
       "That May, David Wells pitched a perfect game against the Twins at Yankee Stadium.",
@@ -409,7 +411,7 @@
     ],
     "hints": [
       "He hit the record-breaker on October 4 in Texas, leading off the second game of a doubleheader.",
-      "His total was one more than the old American League record, set in 1961."
+      "His total was one more than the old American League record."
     ],
     "choices": [
       "62",
@@ -462,7 +464,7 @@
         "supports": "2026 AL home run leader had 43 (via search summary; MLB.com blocks the fetcher), so 62 still stood as the AL record after 2026"
       }
     ],
-    "notes": "Kept out on purpose: Roger Maris’s name (Jun 1), Jesús Tinoco, who threw the pitch (Jun 4), the fan who caught the ball (Jun 6), No. 99 (Mar 22) and his 52 rookie homers (Jun 14). Hint 2 implies the old mark of 61 without naming Maris. Hint 1 gives the date and place of the 62nd but not the pitcher, so Jun 4 still works. ‘An AL record’ checked through 2026: Cal Raleigh hit 60 in 2025, and the 2026 AL leader (Pete Alonso, per MLB.com’s season-leaders story as summarized in search; I couldn’t open MLB.com directly) had 43. Video is the official MLB channel (oEmbed 200); its title prints 62, but media only shows after the answer. No image: the only free 2022 Judge photos on Commons are wide stadium shots where he’s a speck."
+    "notes": "Kept out on purpose: Roger Maris’s name (Jun 1), Jesús Tinoco, who threw the pitch (Jun 4), the fan who caught the ball (Jun 6), No. 99 (Mar 22) and his 52 rookie homers (Jun 14). Hint 2 implies the old mark of 61 without naming Maris. Hint 1 gives the date and place of the 62nd but not the pitcher, so Jun 4 still works. ‘An AL record’ checked through 2026: Cal Raleigh hit 60 in 2025, and the 2026 AL leader (Pete Alonso, per MLB.com’s season-leaders story as summarized in search; I couldn’t open MLB.com directly) had 43. Video is the official MLB channel (oEmbed 200); its title prints 62, but media only shows after the answer. No image: the only free 2022 Judge photos on Commons are wide stadium shots where he’s a speck. Fact-check tweak: hint 2 no longer prints 1961 (‘61 in ’61’ made it nearly free). The video’s broadcast call may name Jesús Tinoco (Jun 4) or show the fan (Jun 6); nobody has watched it yet."
   },
   {
     "date": "2027-03-31",
@@ -495,13 +497,6 @@
         "type": "youtube",
         "id": "wjbyYgWdYDk",
         "title": "Reggie collects his 500th career homer"
-      },
-      {
-        "type": "image",
-        "src": "media/2027-03-31-reggie-jackson.jpg",
-        "alt": "Reggie Jackson follows through on a swing at Yankee Stadium in 1979",
-        "credit": "Photo: Jim Accordino, CC BY 2.0, via Wikimedia Commons",
-        "page": "https://commons.wikimedia.org/wiki/File:Reggie_Jackson_bats_at_Yankee_Stadium.jpg"
       }
     ],
     "sources": [
@@ -542,6 +537,6 @@
         "supports": "box score: Sept. 17, 1967 at Anaheim Stadium, Jackson (KC A’s) homered off Weaver in the 2nd"
       }
     ],
-    "notes": "Kept out on purpose: No. 44 and its 1993 retirement (Mar 15), ‘Mr. October’ (Jun 15) and Mantle’s 536 (Mar 6; Reggie passed Mantle in 1986, which would print it). Babe Ruth is named only as one of the five ahead of him, without a total. Hint 2’s ‘only five players had hit more’ is as of his retirement after 1987 (SABR: sixth on the list at the time; B-Ref’s list confirms the five). I left out the claim that he was the first to hit 100 homers for three teams: I found it only in Wikipedia, a blog and a YouTube title; the story just says he topped 100 for three teams, which the season totals show. Left out his home-run titles because the count differs between my fetches; also left out the strikeout record. The photo shows his No. 44 on his back; Mar 15 comes two weeks earlier, so it gives nothing away, but the alt text doesn’t mention it. Video is the official MLB channel (oEmbed 200)."
+    "notes": "Kept out on purpose: No. 44 and its 1993 retirement (Mar 15), ‘Mr. October’ (Jun 15) and Mantle’s 536 (Mar 6; Reggie passed Mantle in 1986, which would print it). Babe Ruth is named only as one of the five ahead of him, without a total. Hint 2’s ‘only five players had hit more’ is as of his retirement after 1987 (SABR: sixth on the list at the time; B-Ref’s list confirms the five). I left out the claim that he was the first to hit 100 homers for three teams: I found it only in Wikipedia, a blog and a YouTube title; the story just says he topped 100 for three teams, which the season totals show. Left out his home-run titles because the count differs between my fetches; also left out the strikeout record. Fact-check fix: the photo was dropped because the approved Dec 30 day already shows the same picture. Video is the official MLB channel (oEmbed 200)."
   }
 ]

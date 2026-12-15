@@ -1,0 +1,159 @@
+[
+  {
+    "date": "2027-03-25",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "hints[1] / choices",
+        "problem": "Optional, not an error. Hint 2 (“an odd number in the teens”) leaves exactly 13, 15, 17 and 19, the same four numbers as the choices, so the multiple-choice step adds nothing once hint 2 is shown. Under the updated rule (e), it passes: it narrows the number but doesn’t describe it outright, and no hint offers arithmetic.",
+        "evidence": "Draft choices are [\"15\",\"13\",\"17\",\"19\"]. Hint 2 rules out every number except the teens 13, 15, 17 and 19.",
+        "suggested_fix": "Optional: change hint 2 to “It’s a number in the teens.” That leaves seven candidates, so the four choices still narrow it. Otherwise keep it as is."
+      },
+      {
+        "field": "notes",
+        "problem": "Out-of-date note. It says the approved Jan 13 hint prints Munson’s “No. 15”, but commit e741063 (“Keep approved days from printing March answers”) reworded it. Jan 13’s hints are now “He had been the American League Rookie of the Year in 1970.” and “He was the Yankees’ catcher, and that season he won the AL MVP.” No approved day prints No. 15 any more.",
+        "evidence": "content/season/2027-01-a.json, 2027-01-13 hints; git show e741063",
+        "suggested_fix": "Delete the first two sentences of the notes: “Give-away from an earlier day: the approved Jan 13 hint already says Munson ‘wore No. 15,’ so the dad saw this number in that role in January. Nothing I can change here, but flagging it.”"
+      },
+      {
+        "field": "g2 (collisions, harmless)",
+        "problem": "For the record, no change needed. (1) Story paragraph 1 names Baltimore and the Orioles, and Apr 21’s answer is Baltimore Orioles, but that question is about the 2008 final game at the old Stadium, so this gives nothing away. (2) “15” shows up on other days only with other meanings: Jan 9 hint “15 home runs”, Jan 18 story “15 days”, Feb 7 “December 15” and “at 15”, Mar 4 “May 15” and “15 homers”, Mar 7 hint “15 seasons”, Mar 8 hint “April 15”, Mar 18 hint “15 years earlier”, Mar 19 story “15 years”. No day prints Munson’s number. Text and alt text avoid Monument Park (Apr 6), Bob Sheppard (Apr 18) and Bobby Murcer (Jun 10).",
+        "evidence": "Searched every question, hint, story, choice and media caption in content/season/*.json and content/drafts/*.json, and checked this day’s text against every answer in content/topics.md.",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 31
+  },
+  {
+    "date": "2027-03-26",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "story[1]",
+        "problem": "“He wore other numbers, including No. 19” says he wore more than one other number. The sources disagree on that. Only yankeenumbers.com lists both 18 and 19 for 1950, with no explanation. Baseball-Reference lists only No. 19 for 1950 (and No. 16 for 1953–1967). SPEC rule 2 says to word it so it’s true either way. No. 19 is in both sources.",
+        "evidence": "https://www.baseball-reference.com/players/f/fordwh01.shtml uniform numbers: 19 “1950 New York Yankees”, 16 “1953-1967 New York Yankees” (no third number in the data). https://www.yankeenumbers.com/playerslist.asp?psearch=Whitey+Ford&psearchtype=AND lists 18 (1950) and 19 (1950), and its 1950 #18 page (https://www.yankeenumbers.com/3592/WhiteyFord) gives no note or date for 18. The SABR bio mentions no 1950 number.",
+        "suggested_fix": "No. 16 wasn’t his first Yankees number. As a rookie in 1950, when he went 9–1, he wore No. 19."
+      },
+      {
+        "field": "notes",
+        "problem": "Out-of-date note. It says the approved Jan 8 hint prints Ford’s “No. 16”, but commit e741063 reworded it. Jan 8’s hints are now “He was born in New York City, and he missed the 1951 and 1952 seasons while serving in the Army.” and “He was a left-hander who won the 1961 Cy Young Award.” No approved day prints No. 16. The note’s “B-Ref shows 19 and 16 ‘+1’” is also loose: B-Ref’s number data lists only 19 and 16.",
+        "evidence": "content/season/2027-01-a.json, 2027-01-08 hints; git show e741063",
+        "suggested_fix": "Delete the first two sentences of the notes: “Give-away from an earlier day: the approved Jan 8 hint already says Ford ‘wore No. 16.’ Can’t change that here; flagging it.”"
+      },
+      {
+        "field": "g2 (collisions, harmless)",
+        "problem": "For the record, no change needed. (1) The question and story name Mickey Mantle, Apr 16’s answer, but that question is about his Opening Day 1951 debut, and topics.md allows big names in stories. (2) “16” shows up on other days only with other meanings: Jan 6 story “next 16 games”, Jan 26 hint “16-season career”, Mar 1 story “August 16”, Mar 4 question “July 16”, Mar 18 story “16 seasons”. (3) Hint 2 points to Mar 25’s answer without printing 15. Nothing mentions Shea Stadium (Apr 7).",
+        "evidence": "Searched content/season/*.json and content/drafts/*.json, and checked this day’s text against content/topics.md.",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 21
+  },
+  {
+    "date": "2027-03-27",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "accept (app matching, optional, low priority)",
+        "problem": "The comma form lets a hedged two-number guess through. norm() turns “3,465” into “3 465”, and match() applies its “no other number in the guess” rule only to accept entries that are all digits. So “3,412 or 3,465” and “3,465 or 3,503” are both accepted, while “3465 or 3412” is correctly rejected. The entry “3,465” can’t just be dropped, because then the plain guess “3,465” would be rejected. No wrong single answer is accepted: 3,412, 3,488, 3,503, 3,514, 2,721, 465 and 13,465 are all rejected (tested with the match() code copied from tools/build.mjs). The same quirk affects any answer written with a thousands comma (Mar 3’s “2,130” too, outside this scope).",
+        "evidence": "tools/build.mjs match(): line 28 `if (/^\\d+$/.test(a)) return nums.every(n => n === a);` runs only for digit-only entries; “3 465” falls through to `return a.length >= 3`. site/app.js has the same code.",
+        "suggested_fix": "No draft change. If you want hedges rejected here too, fix it once in the matcher, in both tools/build.mjs and site/app.js: in norm(), before `.replace(/[^a-z0-9 ]/g, \" \")`, add `.replace(/(\\d),(?=\\d{3}\\b)/g, \"$1\")` so “3,465” normalizes to “3465”. The entry “3,465” can then stay; it becomes a duplicate of “3465”."
+      },
+      {
+        "field": "notes (informational, not shown to the player)",
+        "problem": "The notes’ give-away warning is out of date. The approved Jan 11 story no longer prints 3,465: commit e741063 (“Keep approved days from printing March answers”) cut it to “Jeter had retired in 2014 with five World Series rings.” I searched every file in content/season/ and content/drafts/ and found no other day that prints 3,465 or ‘sixth on the all-time list’ for Jeter. So there’s no reason to drop the topic.",
+        "evidence": "content/season/2027-01-b.json, 2027-01-11 story[0]; git show e741063.",
+        "suggested_fix": "No change for the player. Optionally delete the first two sentences of notes (“Give-away from an earlier day: … whether to keep the topic.”)."
+      },
+      {
+        "field": "question / hints / choices / story / media",
+        "problem": "None. Every claim checks out. 3,465 career hits in 20 seasons (1995–2014), the Yankees’ career leader. Gehrig is second with 2,721. Jeter is sixth all-time, directly behind Speaker (3,514), and Anson (3,435) and Wagner come after him. His last hit came in his final at-bat. Sept. 25, 2014: in his last plate appearance at the Stadium, he hit a game-ending single to right off Evan Meek, Orioles, 6–5. Sept. 28, 2014 at Fenway: in the 3rd he singled to third off Buchholz, scoring Suzuki, McCann ran for him, and the Yankees won 9–5. Sept. 25 to Sept. 28 is three days. 1999: 219 hits, his career high, leading the AL (and MLB). The wrong choices 3,412, 3,488 and 3,503 are definitely wrong. Both hints are free of accept entries, and hint 2 helps more than hint 1. g2: no other day prints 3,465, and this day prints no later answer in its role. Jeter (Jun 21) and Gehrig (Jun 29) are named, but not as ‘Mr. November’ or for grand slams. oEmbed for JOvPDlzXhbA returns 200 from MLB’s channel, with the exact title.",
+        "evidence": "https://www.baseball-reference.com/players/j/jeterde01.shtml (3,465; 1999 219 and 2012 216 both led AL and MLB; last game 9/28/2014, 1-for-2, 1 RBI). https://baseballhall.org/hall-of-famers/jeter-derek (‘finished his career with 3,465 hits’). https://www.baseball-reference.com/teams/NYY/leaders_bat.shtml (Jeter 3,465, Gehrig 2,721, Ruth 2,518). https://baseballhall.org/hall-of-famers/gehrig-lou (2,721 hits). https://www.baseball-reference.com/leaders/H_career.shtml and https://www.baseball-almanac.com/hitting/hihits1.shtml (both list 5. Speaker 3,514, 6. Jeter 3,465; top active Freeman 2,598). https://www.espn.com/mlb/story/_/id/11606552/boston-greats-honor-derek-jeter-final-mlb-game (third-inning chopped RBI single off Buchholz, McCann ran, hit No. 3,465, sixth-most, Yankees won 9–5; game-winning single in his last Stadium at-bat). https://www.retrosheet.org/boxesetc/2014/B09250NYA2014.htm (Jeter singled to right off Meek, Richardson scored, NYY 6, BAL 5; his 5th and last PA). https://www.retrosheet.org/boxesetc/2014/B09280BOS2014.htm (Jeter singled to third [Suzuki scored], MCCANN RAN FOR JETER, NYY 9, BOS 5). https://sabr.org/bioproj/person/derek-jeter/ (219 hits in 1999 to lead the AL; walk-off in last Stadium at-bat vs. Baltimore).",
+        "suggested_fix": "None."
+      }
+    ],
+    "checked_claims": 24
+  },
+  {
+    "date": "2027-03-28",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "media[0].credit",
+        "problem": "The credit says “unknown photographer,” but the studio’s mark is printed on the photo. At full resolution, the lower-right corner reads “Burgert Bros. Co., St. Petersburg, C-P. 111.” Commons lists the author as unknown only because its uploader didn’t read the mark. The license is fine: Commons tags the file {{PD-US-expired}}. A commercial studio panorama with a catalog number was made for sale, so it’s a published 1927 work and public domain in the US. On the ‘no team photos’ question in the notes: this is a commercial studio’s picture, not a team-issued photo, so the rule doesn’t bar it.",
+        "evidence": "https://commons.wikimedia.org/wiki/File:Ny_yankees_team_1927.jpg (date 1927; author {{Unknown}}; license {{PD-US-expired}}; source an ESPN web page). Full-size original (4774×1995) from upload.wikimedia.org, cropped at the lower right: the hand-lettered mark “Burgert Bros. Co. / St. Petersburg / C-P. 111.” The photo’s own caption reads “New York Yankees 1927 St. Petersburg Florida,” which supports the alt text.",
+        "suggested_fix": "\"credit\": \"Photo: Burgert Bros. Co., 1927, public domain, via Wikimedia Commons\""
+      },
+      {
+        "field": "question / hints / choices / story",
+        "problem": "None. Every claim checks out. 1927: 110–44–1 in 155 games, pennant by 19 games over the Athletics (91–63), World Series sweep of Pittsburgh. Ranked first after every game: B-Ref shows ‘Tied’ only after Apr. 12, 14, 15 and 30, so ‘never spent a day out of first place’ is literally true. The one tie was Apr. 14 vs. Philadelphia, 9–9 in 10 innings. Ruth hit 60, and Gehrig was second in the AL with 47 (Lazzeri third with 18). Against the Browns the Yankees went 21–1: they won the first 21, and the Browns won the 22nd and last meeting, 6–2 at Yankee Stadium on Sept. 11. 110 was the AL high until Cleveland’s 111 in 1954; no AL team won 110 or more in between. The wrong choices 104, 107 and 109 are definitely wrong. Neither hint contains an accept entry, and hint 2 (44 losses, so 154 − 44) helps more than hint 1. g2: no other day prints 110 for this team. Jan 10, Mar 14 and this day mention ‘Murderers’ Row’ only. This day prints neither 1998 nor 114 (Mar 29), doesn’t name the Athletics (Jun 9), and prints no other later answer in its role. Ruth (Apr 12, Jun 7) and Gehrig (Jun 29) are named, but not in those days’ roles.",
+        "evidence": "https://www.baseball-reference.com/teams/NYY/1927.shtml (110-44-1, 155 G, won WS 4-0 over PIT; Ruth 60, Gehrig 47). https://www.baseball-reference.com/teams/NYY/1927-schedule-scores.shtml (Rank 1 after every game, ‘Tied’ on Apr 12/14/15/30; vs SLB 21-1, the only loss game 138, Sep 11 at home, 2-6; tie Apr 14 vs PHA 9-9). https://www.retrosheet.org/boxesetc/1927/VNYA01927.htm (110-44 plus 1 tie; 21-1 vs St. Louis; Sep 11 L 2-6). https://sabr.org/gamesproj/game/september-11-1927-the-brownies-avoid-the-skunk/ (Sept. 11, 1927 at Yankee Stadium, Browns 6-2, after losing all 21 earlier meetings; 22nd and final game of the series). https://www.baseball-reference.com/leagues/AL/1927.shtml and https://www.baseball-almanac.com/yearly/yr1927a.shtml (Yankees 110-44, Athletics 91-63, 19 GB; HR leaders Ruth 60, Gehrig 47). https://www.baseball-reference.com/leagues/AL/1927-batting-leaders.shtml (Ruth 60, Gehrig 47, Lazzeri 18). https://sabr.org/journal/article/connie-macks-second-great-athletics-team-eclipsed-by-the-ruth-gehrig-yankees-but-even-better/ (won 110, ‘every day of the season in first place’, pennant by 19, sweep). https://sabr.org/bioproj/person/lou-gehrig/ (110-44, best record in AL history at the time; swept the Pirates). https://sabr.org/journal/article/a-champion-sports-town-and-an-unsung-hero/ (1954 Indians’ league-record 111 eclipsed the 1927 Yankees’ mark). https://sabr.org/gamesproj/game/september-25-1954-cleveland-wins-111th-game-sets-al-season-record-for-wins/ (110 ‘was the top mark in the AL’; Cleveland now held the AL record with 111).",
+        "suggested_fix": "None."
+      }
+    ],
+    "checked_claims": 22
+  },
+  {
+    "date": "2027-03-29",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "accept",
+        "problem": "“ninety-eight” and “ninety eight” are rejected, though “98”, “’98” and “nineteen ninety-eight” are accepted. That’s the spoken form of ’98, and the spec asks for both digits and words. I tested it against match() in site/app.js.",
+        "evidence": "Ran site/app.js norm()/match() against the draft accept list: “ninety-eight” → reject, “ninety eight” → reject. With the two entries added: both accept, while 1999, 1961, 1977, “nineteen ninety nine”, “ninety nine”, “ninety” and “eight” are still rejected.",
+        "suggested_fix": "\"accept\": [\"1998\", \"98\", \"’98\", \"'98\", \"nineteen ninety-eight\", \"nineteen ninety eight\", \"ninety-eight\", \"ninety eight\"]"
+      },
+      {
+        "field": "g2 (collisions, harmless)",
+        "problem": "For the record, no change needed. (1) Story paragraph 1 names Boston, and Apr 2’s answer is Boston Red Sox, but that question is about the 1923 Stadium opener, so this gives nothing away. (2) Hint 1 repeats Dec 29’s answer, Wells, and hint 2 repeats Feb 22’s answer, Torre, both in the past. (3) Earlier days print 1998 only as a date or a title year (Dec 29 question “May 17, 1998”; Jan 25 and Jan 26 stories; Feb 8 story; Feb 11 hint and story; Feb 22 story “from 1998 to 2000”). None print 114 or the wins record, and Mar 28 doesn’t print 1998 or 114. The text avoids Cone (May 4), Brosius (Jun 22) and El Duque (May 17).",
+        "evidence": "Searched content/season/*.json and content/drafts/*.json for 1998, ’98, ninety-eight and 114, and checked this day’s text against content/topics.md.",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 23
+  },
+  {
+    "date": "2027-03-30",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "media[0] (unverified, low risk)",
+        "problem": "I couldn’t get a transcript of the 268-second MLB clip: YouTube’s caption endpoint returned nothing. The broadcast call may name the pitcher, Jesús Tinoco, who is Jun 4’s answer, or show the fan who caught the ball (Jun 6). The text keeps both out on purpose. The oEmbed check passes (HTTP 200, MLB channel, title matches).",
+        "evidence": "oEmbed for jblL-wh4YmY: 200, author MLB, title “62!!! AARON JUDGE BREAKS American League single-season HOME RUN RECORD! HISTORY!”. The watch page dates it Oct 4, 2022, and its description reads “Aaron Judge makes history with his 62nd home run of the season, passing Roger Maris…”",
+        "suggested_fix": "No text change. Watch the clip once before approving. If the call names Tinoco, decide whether that’s acceptable more than two months before Jun 4."
+      },
+      {
+        "field": "hints[1] (borderline under updated rule e)",
+        "problem": "Your call; it passes by the letter. Hint 2 (“one more than the old American League record, set in 1961”) prints 1961 but not 61, so he can only reach 62 if he knows Maris hit 61. That’s baseball knowledge, not arithmetic on printed numbers. Still, “61 in ’61” is famous enough that 1961 nearly gives it away, and the question’s “set an American League record” already tells him the total beat 61. On an Easy day this seems fine.",
+        "evidence": "Hint text in the draft. Baseball-Reference single-season list: Maris 61 (1961), Judge 62 (2022).",
+        "suggested_fix": "No change needed. If you want it stricter, drop the year: “His total was one more than the old American League record.”"
+      },
+      {
+        "field": "g2 (collisions, harmless)",
+        "problem": "For the record, no change needed. (1) Hint 1’s “October 4” contains a 4, and May 25’s answer is “4” (number of perfect games), with a different meaning. (2) The question names Aaron Judge, Jun 14’s answer, but that question is about his 52 rookie homers, and big names are allowed. (3) Hint 2 and the story print 1961 and 61 but never name Maris (Jun 1). The text leaves out Tinoco (Jun 4), the fan (Jun 6) and No. 99 (Mar 22). 62 appears on no other day.",
+        "evidence": "Searched content/season/*.json and content/drafts/*.json for 62, sixty-two and 62nd, and checked this day’s text against content/topics.md.",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 26
+  },
+  {
+    "date": "2027-03-31",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "media[1]",
+        "problem": "This is the same photo the approved Dec 30 day already shows (same Commons file, site/media/2026-12-30-reggie-jackson.jpg), so the dad sees it twice. Also, the alt text’s “in 1979” rests on one source: the Commons file’s date field. Its Flickr source page now returns 404, so the year can’t be confirmed a second way. License and credit are fine (CC BY 2.0, Jim Accordino), and the image does show Reggie at the old Stadium.",
+        "evidence": "content/season/2026-12.json 2026-12-30 media page = https://commons.wikimedia.org/wiki/File:Reggie_Jackson_bats_at_Yankee_Stadium.jpg, the same as this day. The Commons wikitext has |Date=1979 and |Source=https://www.flickr.com/photos/jimmyack205/4736489152/, which returns HTTP 404.",
+        "suggested_fix": "Remove the image item from media and keep only the 500th-homer video. If you keep the photo, change alt to “Reggie Jackson follows through on a swing at Yankee Stadium”."
+      },
+      {
+        "field": "g2 (collisions, harmless)",
+        "problem": "For the record, no change needed. (1) The story names Babe Ruth, answer on Apr 12 and Jun 7, as one of the five ahead of him, without a total. (2) It names the Orioles, Apr 21’s answer, as a 1976 team. (3) The question names Reggie Jackson, Jun 15’s answer, but that question is about the “Mr. October” nickname, which isn’t printed. 563 appears on no other day. The text avoids No. 44 (Mar 15) and Mantle’s 536 (Mar 6).",
+        "evidence": "Searched content/season/*.json and content/drafts/*.json for 563 and sixty-three, and checked this day’s text against content/topics.md.",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 28
+  }
+]

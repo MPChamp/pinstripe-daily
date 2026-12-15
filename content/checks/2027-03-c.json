@@ -1,0 +1,166 @@
+[
+  {
+    "date": "2027-03-17",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "Hint 2 states the answer outright. ‘The highest single-digit number’ can only mean 9, so once he reads it there is nothing left to know, and the choices never matter. SPEC says neither hint may contain the answer, and check.md (e) uses this exact phrase as its example of what isn’t allowed. Every fact in the rest of the day checks out. The replacement points to the same number through Reggie, his favorite player. He wore 9 for Oakland from 1968 through 1975, and the A’s retired it in 2004. That helps a lot more than the Nettles hint without printing or describing the number. The day doesn’t become two Reggie days in a row: Mar 15 is about his Yankees 44 and deliberately leaves out his Oakland number. A non-Reggie option that works just as well: \"It’s one higher than Yogi Berra’s number.\"",
+        "evidence": "https://www.baseball-reference.com/players/j/jacksre01.shtml (uniform numbers: ‘Number 9 for 1968-1975 Oakland Athletics’, ‘Number 44 for 1977-1981 New York Yankees’); https://www.si.com/mlb/athletics/onsi/news/on-this-day-in-2004-athletics-retired-reggie-jacksons-no-9 (the club retired Reggie Jackson’s number in 2004; he wore 31 as a K.C. rookie, then 9 in Oakland until his trade to Baltimore before 1976); https://www.washingtonpost.com/archive/sports/2004/05/23/oakland-retires-jacksons-no-9/b6edd079-cd55-44f7-934a-af16c3bcf492/ (headline ‘Oakland Retires Jackson’s No. 9’, May 23, 2004; the page itself was blocked, so I saw only the headline and date).",
+        "suggested_fix": "\"The Oakland A’s retired the same number for Reggie Jackson in 2004.\""
+      },
+      {
+        "field": "question, story (give-away check, informational)",
+        "problem": "The question and story name Roger Maris, the Jun 1 answer (‘61 in ’61’). Nothing is given away: the drafter kept 61, 1961 and 54 out entirely. ‘Red Sox’ in story[1] matches part of the Apr 2 answer, ‘Boston Red Sox’ (Yankee Stadium’s 1923 Opening Day opponent). It has nothing to do with that question. Nothing in content/season/ or any earlier March draft ties 9 to Maris. Jan 16 and Feb 12 (Nettles) never print his number. Mar 23’s ‘DiMaggio actually wore 9 as a rookie’ comes after this day, so it can’t give this one away.",
+        "evidence": "content/topics.md rows 2027-04-02 and 2027-06-01; search of content/season/ and content/drafts/ for ‘No. 9’, ‘nine’ and ‘9’ in hints, questions, stories and choices.",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 20
+  },
+  {
+    "date": "2027-03-18",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "Hint 2 hands over the answer by simple arithmetic. Hint 1 says the most recent pennant came in 2024. Hint 2 says the one before that ‘was their 40th’. So 2024 was the 41st, and since 2024 is the most recent, the answer is 40 + 1 = 41. check.md (e): ‘neither hint may let him reach it by arithmetic on numbers the question and hints print.’ The facts in the hint are correct: the previous pennant was 2009, their 40th, 15 years earlier. The replacement points to 41 through a number every New York fan of his generation knows, without printing or describing it. Seaver wore 41 for the Mets from 1967 to 1983, and the Mets retired it in 1988.",
+        "evidence": "https://www.baseball-reference.com/teams/NYY/ (‘Pennants: 41’; World Series seasons 1921 … 2003, 2009, 2024, 41 in all; 2025 ‘Lost ALDS (3-1)’, 2026 ‘Lost ALDS (3-0)’); https://www.baseball-reference.com/players/s/seaveto01.shtml (‘Number 41 for 1967-1983 New York Mets’); https://www.mlb.com/mets/history/retired-numbers (Mets retired No. 41 for Tom Seaver).",
+        "suggested_fix": "\"It’s the number Tom Seaver wore for the Mets.\""
+      },
+      {
+        "field": "story[0] (optional)",
+        "problem": "Repeats Mar 11, a week earlier. Mar 11’s story[0] already says ‘The Yankees lost their first two World Series to the Giants, in 1921 and 1922.’ Its story[1] ends with ‘the Dodgers won the most recent, in five games in 2024,’ which Mar 18’s last sentence also repeats. Both facts are correct: 1921 was Ruth’s second Yankees season, and the Giants won that Series. Cutting the 1921 Series clause removes most of the overlap. The rest of the paragraph checks out: 14 pennants in the 16 seasons from 1949 through 1964 (missing only 1954 and 1959), with five in a row in 1949–53 and 1960–64.",
+        "evidence": "content/drafts/2027-03-b.json, Mar 11 story; https://www.baseball-reference.com/teams/NYY/ (1921 ‘Lost WS’; pennant years 1949–53, 1955–58, 1960–64); https://www.baseball-reference.com/players/r/ruthba01.shtml (first Yankees season 1920).",
+        "suggested_fix": "\"The first came in 1921, Babe Ruth’s second season in New York. From 1949 through 1964 they won 14 pennants in 16 seasons, including five in a row twice: 1949–53 and 1960–64.\""
+      },
+      {
+        "field": "hints, story (give-away check, informational)",
+        "problem": "No real give-aways. Story[0] names Babe Ruth, who is the answer on Apr 12 and Jun 7, but in an unrelated role. ‘The Giants’ in story[0] are the baseball Giants of 1921, not the Apr 30 answer (the NFL’s New York Giants). Hint 2’s ‘15 years earlier’ works out to 2009, the Apr 5 answer (the year the new Stadium opened), but says nothing about the Stadium, and the hint 2 fix above removes it anyway. No earlier day prints 41 pennants or a 40th pennant. Pennant counts that do appear (Jan 10 Huggins 6, Jan 20 Stengel 10, Jan 24 Ruppert 10, Mar 19 McCarthy 8) don’t add up to the answer. 2025 and 2026 were checked by search: Toronto won the 2025 pennant (beat Seattle 4–3 in Game 7, Oct. 20, 2025), and Tampa Bay won the 2026 pennant (beat Cleveland in six, clinching 7–3 on Oct. 19, 2026). The Yankees lost the ALDS both years, to Toronto in 2025 and in a sweep by Tampa Bay in 2026. So 41 is correct, and ‘Their most recent came in 2024’ is true.",
+        "evidence": "https://www.cbsnews.com/news/blue-jays-dodgers-world-series-2025/ and https://www.baseball-reference.com/boxes/TOR/TOR202510200.shtml (2025 ALCS Game 7, Blue Jays 4, Mariners 3); https://www.espn.com/mlb/story/_/id/50224233/rays-clinch-alcs-game-6-face-brewers-world-series (Rays clinch ALCS in Game 6, 7–3, Oct. 19, 2026, vs. Cleveland; face Brewers); https://www.foxsports.com/stories/mlb/yankees-crash-out-mlb-postseason-after-being-swept-rays-alds (Yankees swept by Rays in 2026 ALDS); https://www.baseball-reference.com/teams/NYY/ (2025 Lost ALDS 3-1, 2026 Lost ALDS 3-0).",
+        "suggested_fix": "No change needed beyond the hint 2 fix."
+      }
+    ],
+    "checked_claims": 24
+  },
+  {
+    "date": "2027-03-19",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "cross-day (g2), informational",
+        "problem": "No give-aways, but two collisions to know about. (1) Hint 2 says McCarthy’s total ties Casey Stengel’s, and the approved Jan 20 story already printed Stengel’s total (‘in 12 seasons he won 10 pennants and seven titles’). So for a player who remembers Jan 20, hint 2 points straight at 7. That’s acceptable for hint 2 on a Medium day, since Stengel’s seven is common knowledge for a lifelong fan anyway and hint 2 is meant to help a lot. (2) Later answers printed, none of them a give-away: hint 2 names Casey Stengel (Jun 27 answer, a different angle: his 1923 inside-the-park World Series homer for the Giants); wrong choice ‘5’ is Mar 23’s answer (a bare choice gives nothing away); the story’s ‘15 years as a minor league infielder’ prints 15 (Mar 25 answer, Munson’s number) in an unrelated sense; the image alt says ‘in Washington’ (Jun 16 answer, Mantle’s 1953 tape-measure homer) only as the 1937 All-Star site. McCarthy appears elsewhere only as a wrong choice on Jan 10 and Jan 20 (both earlier, both harmless). No other day prints his seven titles.",
+        "evidence": "content/season/2027-01-b.json, 2027-01-20 story[0]: ‘…in 12 seasons he won 10 pennants and seven titles.’ content/topics.md rows for 2027-03-23, 03-25, 06-16 and 06-27. https://baseballhall.org/hall-of-famers/mccarthy-joe (‘tied with fellow Yankees skipper Casey Stengel for the most World Series titles as a manager with seven’).",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 17
+  },
+  {
+    "date": "2027-03-20",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints[1]",
+        "problem": "Hint 2 gives the answer away by simple addition: 163 + 162 + 162 + 31 = 518. Once he reads it, there is nothing left to know or estimate, and the choices never come into play. SPEC: neither hint may contain the answer or an obvious piece of it. This is the same pattern the Mar 6 and Mar 7 checks flagged (536 and 659 by arithmetic). The draft notes say the arithmetic is deliberate, but the numbers do add up exactly to the answer. Every figure in the hint is correct: B-R has Matsui at 163, 162 and 162 games in 2003–05, and the B-R schedule has May 11, 2006 as the Yankees’ 32nd game. The replacement still helps a lot: it gives him the total through 2005, and he has to estimate how many games the Yankees played between Opening Day 2006 and early May. That separates 518 from 527 (487 + 40) and 502 (487 + 15) without handing it over.",
+        "evidence": "https://www.baseball-reference.com/players/m/matsuhi01.shtml (batting: 2003 G 163, 2004 G 162, 2005 G 162, 2006 G 51); https://www.baseball-reference.com/teams/NYY/2006-schedule-scores.shtml (game 1: Mon Apr 3 at OAK; game 31: Wed May 10 vs BOS, W 7–3; game 32: Thu May 11 vs BOS, L 3–5). 163 + 162 + 162 = 487.",
+        "suggested_fix": "\"When the 2006 season began, the streak stood at 487 games.\""
+      },
+      {
+        "field": "story[0]",
+        "problem": "Minor accuracy. “A game extends a streak only if the player plays a half inning in the field or finishes a plate appearance” states the rule as a general “only if”, but the rule has an exception: a player ejected before he can meet those requirements keeps his streak alive. The AP story on this very game says so (“By rule, if Matsui had been ejected in the top of the first, his streak would have continued”). The rule itself (a full half inning on defense, or a completed time at bat by reaching base or being put out) is correctly paraphrased. Wording it about Matsui’s own night keeps it true without explaining the exception. Everything else in the paragraph checks out: May 11, 2006; left wrist; diving for Mark Loretta’s broken-bat blooper in the top of the first; Red Sox 5, Yankees 3; Matsui started in left and was replaced by Bernie Williams with no at-bat.",
+        "evidence": "https://www.taipeitimes.com/News/sport/archives/2006/05/13/2003308064 (AP: rule 10.24(c) ‘A consecutive game playing streak shall be extended if the player plays one half inning on defense, or if he completes a time at bat by reaching base or being put out’; ‘If Matsui had been ejected in the top of the first, his streak would have continued, according to the rule’; ‘Mark Loretta, Boston’s second hitter, sent a broken-bat blooper into left field’); https://www.spokesman.com/stories/2006/may/12/matsuis-consecutive-games-streak-ends-at-518/ (AP: ‘Because Matsui did not play a full half inning, his streak ended when the game became official’); https://www.retrosheet.org/boxesetc/2006/B05110NYA2006.htm (Matsui lf, 0 AB, replaced by Williams; Boston 5, NY 3).",
+        "suggested_fix": "\"The streak ended on May 11, 2006, when Matsui broke his left wrist diving for Mark Loretta’s blooper in the first inning against the Red Sox. He had started that night, but it didn’t count: to extend the streak he needed to play a full half inning in the field or finish a plate appearance, and he did neither.\""
+      },
+      {
+        "field": "answer (518 vs. 519), informational",
+        "problem": "No change needed; recording why 518 stands. Wikipedia’s list of consecutive-games leaders says “MLB and the Society for American Baseball Research both credit Matsui with having played 519 consecutive MLB games” and lists 519. The SABR source it cites for that, the Records Committee’s December 2006 newsletter, actually says 518. With AP, Guinness and SABR all at 518, the answer is safe. Fans who know the 519 figure (B-R counts the May 11 game as a game played) can’t type 519 and be marked right, which is correct.",
+        "evidence": "https://web.archive.org/web/20070619193603/https://www.sabr.org/cmsFiles/Files/DEC2006.pdf (SABR Baseball Records Committee, Dec. 2006, ‘Unofficial List of Records Set and Tied in 2006’: ‘ML: Hideki Matsui, NY Yankees, Most consecutive games played from start of career, 518’); https://www.spokesman.com/stories/2006/may/12/matsuis-consecutive-games-streak-ends-at-518/ (AP: ‘Matsui’s streak of 518 games played ended’; ‘surpassing Ernie Banks’ run of 424 consecutive games’); https://sabr.org/bioproj/person/ernie-banks/ (Banks played the last 10 games of 1953 and didn’t sit until Aug. 11, 1956: 424 straight).",
+        "suggested_fix": "No change needed."
+      },
+      {
+        "field": "accept",
+        "problem": "Small gap. “Five-eighteen” (or “five eighteen”), the way many people say a three-digit number out loud, isn’t accepted: the matcher doesn’t treat it as “five hundred eighteen”. Adding it can’t let a wrong answer through: it has to match the whole guess, and with the updated matcher a longer guess that names another number is still rejected (“five eighteen or five nineteen” fails).",
+        "evidence": "Tested with a copy of match() from the current site/app.js: “five-eighteen” => false, “five eighteen” => false; “518”, “518 games”, “five hundred eighteen”, “five hundred and eighteen” => true; 502, 527, 541, 519, 424, “518 or 519” => false.",
+        "suggested_fix": "\"accept\": [\"518\", \"five hundred eighteen\", \"five hundred and eighteen\", \"five eighteen\"]"
+      },
+      {
+        "field": "cross-day (g2), informational",
+        "problem": "No give-aways. Matsui’s only other day is Feb 16 (approved; the signing and the 2009 World Series MVP), which doesn’t mention the streak, and nothing in content/season/ or content/drafts/ prints 518 or Ernie Banks. The story keeps Gehrig’s 2,130 (Mar 3) out. It prints ‘the Red Sox’ (Apr 2 answer is the Boston Red Sox, the 1923 Stadium opener opponent) and ‘Yomiuri Giants’ (Apr 30 answer is the NFL’s New York Giants), but neither touches those angles. Neither hint prints any later answer, and neither does the suggested hint 2 (487).",
+        "evidence": "content/season/2027-02-b.json (2027-02-16 question, hints and story); content/topics.md rows for 2027-03-03, 04-02 and 04-30.",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 19
+  },
+  {
+    "date": "2027-03-21",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "media[1].credit",
+        "problem": "The photo is not public domain, and the photographer is not named “R Parlate.” On the Commons page only the plaque itself is tagged public domain ({{PD-US-no notice}}). The photograph is licensed by its author, English Wikipedia user “R,” under GFDL / CC BY-SA 3.0 (migrated) / CC BY-SA 2.5, 2.0, 1.0. “Parlate” is just the label on his talk-page link in the signature. CC BY-SA requires the license to be named, so the credit needs fixing. The license is free, so the image itself can stay. The draft’s notes repeat the same mistake (“released to the public domain”).",
+        "evidence": "https://commons.wikimedia.org/w/index.php?title=File:HOF_Stengel_Casey_plaque.jpg&action=raw : “'''Image:'''{{Self|GFDL|Cc-by-sa-3.0-migrated|cc-by-sa-2.5,2.0,1.0|author=[[:en:User:R|R]] at the English language Wikipedia}} '''Plaque:'''{{PD-US-no notice}}”; |Author = [[:en:User:R|R]] on en.wikipedia",
+        "suggested_fix": "Photo: R (English Wikipedia), CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      {
+        "field": "accept (app-wide match() behavior)",
+        "problem": "Minor, and it comes from match(), not this accept list. A word-form accept entry is accepted inside a longer guess even when that guess also names another number. “thirty seven or 39” is accepted, while “37 or 39” is correctly rejected. The same gap makes real wrong answers count as right on Mar 23 and Mar 24 (see those days).",
+        "evidence": "Tested with a copy of match() from tools/build.mjs and accept [\"37\",\"thirty-seven\",\"thirty seven\"]: “thirty seven or 39” => true; “37 or 39” => false; 33/35/39 and their word forms => false.",
+        "suggested_fix": "In both site/app.js and tools/build.mjs, inside match(), right after the line `if (/^\\d+$/.test(a)) return nums.every(n => n === a);` add: `if (NUMBERISH.test(a)) return !NUMBERISH.test((\" \" + g + \" \").replace(\" \" + a + \" \", \" \"));` (a number-word accept entry then counts inside a longer guess only when the rest of the guess has no other number, the same rule digits already follow; \"number twenty\" still matches, \"twenty-four\" no longer does)."
+      }
+    ],
+    "checked_claims": 21
+  },
+  {
+    "date": "2027-03-22",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "hints",
+        "problem": "Hint 2 (“It’s the highest two-digit number.”) is the answer restated as a definition: it can only mean 99, and it takes no baseball knowledge at all. SPEC: neither hint may contain the answer or an obvious piece of it. It also makes the choices stage pointless. The fix keeps both ideas but puts them in rising order of help: “both digits the same” helps a little and leaves 77 and 88 (both wrong choices) still in play, and Gretzky, the stronger clue, becomes hint 2. Hint 1’s fact is fine: Gretzky’s 99 was retired across the NHL in 2000.",
+        "evidence": "SPEC.md, Hints: ‘Hint 1 helps a little. Hint 2 helps a lot. Neither hint may contain the answer or an obvious piece of it.’ Choices are 99, 88, 98, 77. https://www.nhl.com/news/nhl-s-who-wore-it-best-jersey-numbers-99-81-316921746 (No. 99 retired league-wide for Gretzky).",
+        "suggested_fix": "\"hints\": [\"Both of its digits are the same.\", \"Hockey great Wayne Gretzky made the same number famous.\"]"
+      },
+      {
+        "field": "cross-day (g2), informational",
+        "problem": "No give-aways. Nothing in content/season/ or the other drafts prints 99, Gretzky, Bruney or Tyler Austin; Charlie Keller appears only as a wrong choice on Jan 14 (approved, earlier, harmless). The question and story name Aaron Judge, the Jun 14 answer (52 homers as a 2017 rookie), which is a different angle and allowed under topics.md’s repeats rule. The story keeps out 62 (Mar 30), 52 (Jun 14), Reggie’s 44 (Mar 15) and Bruney’s year 2009 (Apr 5). I couldn’t watch the approved Feb 2 captaincy video (‘Aaron Judge becomes 16th Captain of New York Yankees’) to see whether a No. 99 jersey is on screen; that day is already published, so there’s nothing to change.",
+        "evidence": "content/season/2027-01-b.json (2027-01-14 choices); content/season/2027-02-a.json (2027-02-02); content/topics.md rows for 2027-03-15, 03-30, 04-05 and 06-14.",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 15
+  },
+  {
+    "date": "2027-03-23",
+    "verdict": "pass",
+    "issues": [
+      {
+        "field": "cross-day (g2), informational",
+        "problem": "No give-aways. Nothing in content/season/ or the other drafts ties No. 5 to DiMaggio, Crosetti or Etten. Collisions, all harmless: the question and image alt name Joe DiMaggio, the Apr 26 answer (the “thank the Good Lord” quote by the dugout), more than four weeks later and a different angle. Hint 2 names Lou Gehrig, the Jun 29 answer (grand slams), and points to Gehrig’s 4 (Mar 2, earlier) without printing it. The story prints 9, Mar 17’s answer, which is earlier. The image alt says ‘in Washington’ (Jun 16 answer) only as the 1937 All-Star site. The Mar 9 story says Jeter’s 2 was ‘the last single digit the Yankees had left to retire’, which implies 5 is retired but doesn’t say for whom. ‘5’ is also a wrong choice on Mar 19, which gives nothing away.",
+        "evidence": "content/drafts/2027-03-b.json (2027-03-09 story[0]); content/drafts/2027-03-c.json (2027-03-19 choices); content/topics.md rows for 2027-03-02, 03-17, 04-26, 06-16 and 06-29.",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 16
+  },
+  {
+    "date": "2027-03-24",
+    "verdict": "fix",
+    "issues": [
+      {
+        "field": "media[0]",
+        "problem": "Likely give-away of the Apr 26 angle inside the video. YouTube TIupUwhf7QE (“Jorge Posada Day”, Yankees channel) is a 581-second (9:41) cut of the whole Aug. 22, 2015 ceremony, and Posada’s speech that day ended with DiMaggio’s line: MLB.com’s recap says “Then he borrowed a chapter out Joe DiMaggio’s book. ‘Today, I must say,’ he started, ‘I want to thank the Good Lord for making me a Yankee.’” That quote is exactly the Apr 26 topic (DiMaggio’s quote by the dugout), and the draft’s own notes say it was kept out of the story for that reason. A nearly 10-minute ceremony cut very probably includes the speech’s closing line. I couldn’t watch it to confirm: oEmbed returns 200 with the exact title, but YouTube serves its captions empty. The second video (7ORb_yYcUHA, 113 seconds, YES Network: ‘Jorge Posada unveils the newest number being retired by the Yankees, his own number 20’) shows the moment the question asks about, so the day keeps its media without the long clip. Monument Park (Apr 6 answer) shows in both clips, but the approved Jan 10 story and Jan 31 image alt already print it, so that adds nothing new.",
+        "evidence": "https://www.mlb.com/news/jorge-posadas-no-20-retired-by-yankees/c-144682764 (quote above; also ‘Posada’s No. 20 jersey was retired and his own plaque in Monument Park was unveiled’). https://www.youtube.com/watch?v=TIupUwhf7QE (lengthSeconds 581; description ‘On August 22, 2015, the New York Yankees retired Jorge Posada’s No. 20 and honored him with a plaque in Monument Park’). https://www.youtube.com/watch?v=7ORb_yYcUHA (lengthSeconds 113). content/topics.md row 2027-04-26.",
+        "suggested_fix": "Delete media[0] ({\"type\": \"youtube\", \"id\": \"TIupUwhf7QE\", \"title\": \"Jorge Posada Day\"}) and keep only {\"type\": \"youtube\", \"id\": \"7ORb_yYcUHA\", \"title\": \"Jorge Posada unveils his plaque\"}. If you would rather keep the long clip, watch all 9:41 first and keep it only if the “thank the Good Lord for making me a Yankee” line is not in it. Either way, watch the 113-second YES clip once before approving. The unveiling happens in Monument Park, where the other retired numbers are displayed, so Munson’s 15 or Whitey Ford’s 16 (the Mar 25 and Mar 26 answers) may be legible on screen. If one is, add a \"start\" past that shot, or use a photo instead."
+      },
+      {
+        "field": "cross-day (g2), informational",
+        "problem": "No give-aways in the text. Feb 15 (approved, the Core Four question) keeps 20 out of its hints, story and photo; I opened site/media/2027-02-15-jorge-posada.jpg and it shows a warmup jacket with no number. Nothing else in content/season/ or the drafts ties 20 to Posada. Collisions, all harmless: the story names Derek Jeter (Jun 21 answer, ‘Mr. November’) and Yogi Berra (Apr 4 answer, first pitch at the 2009 opener) only as attendees and fellow catchers. It names Thurman Munson without printing 15, the next day’s answer, and Bucky Dent (Jan 18, earlier). Hint 2 points to Rizzuto’s 10 without printing it. Posada’s early numbers 41 (Mar 18) and 62 (Mar 30) are counted but not printed, as the notes say.",
+        "evidence": "content/season/2027-02-b.json (2027-02-15); content/topics.md rows for 2027-03-18, 03-25, 03-30, 04-04 and 06-21.",
+        "suggested_fix": "No change needed."
+      }
+    ],
+    "checked_claims": 18
+  }
+]

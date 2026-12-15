@@ -13,7 +13,7 @@ The project folder is `/Users/michaelspirk/Documents/Dad Yankee Trivia Game`.
    - **(b) Verify each claim yourself** against reliable sources: Baseball-Reference, Retrosheet box scores and play-by-play, SABR BioProject and Games Project, baseballhall.org, MLB.com, and major newspapers. Find your own sources; don't just trust the draft's list. Wikipedia can only point you to sources.
    - **(c) Check the question:** exactly one answer is correct, and it's clear what's being asked.
    - **(d) Check the accept list:** no wrong answer gets accepted, and every common form of the right answer does. A bare word that also appears in a wrong choice is a bug.
-   - **(e) Check the hints:** neither gives the answer away, neither contains anything on the accept list, and hint 2 helps more than hint 1.
+   - **(e) Check the hints:** neither gives the answer away, neither contains anything on the accept list, and hint 2 helps more than hint 1. For a number answer, neither hint may let him reach it by arithmetic on numbers the question and hints print, or describe the number outright ("the highest single-digit number").
    - **(f) Check the absolute claims:** "first", "only", "record" and "still" claims must be literally true as of December 2026. Quotes need two reliable sources attributing the same wording to the same person.
    - **(g) Check the media:**
      - For each YouTube id, run the oEmbed curl from SPEC.md. It must return HTTP 200, and the title must match the moment.

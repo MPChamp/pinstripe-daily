@@ -29,7 +29,9 @@ The project folder is `/Users/michaelspirk/Documents/Dad Yankee Trivia Game`.
 The independent checker caught every one of these, so avoid them up front:
 
 - **Hints:** never put anything from the accept list in a hint, nicknames included. The build check flags it.
-- **Accept lists:** never accept a bare word that a wrong choice also contains. For example, "reggie" would also match "Reggie Jackson pennants".
+- **Hints for number answers:** a hint must never let him work out the answer by arithmetic on numbers printed in the question or hints ("his 2,131st straight game", "five more than this streak", 163 + 162 + 162 + 31). Nor should it describe the number outright ("the highest single-digit number"). It may point at something he has to know, such as "one higher than Gehrig’s number".
+- **Accept lists:** never accept a bare word that a wrong choice also contains. For example, "reggie" would also match "Reggie Jackson pennants". Don't accept a bare first name or last name that another plausible player shares ("martinez" let "Edgar Martinez" through on a Tino question), or a nickname the question itself prints.
+- **Number answers:** anything with a digit or number word must match exactly, and a bare number also counts inside a longer guess ("5 years", "No. 5") when the guess has no other number. So list the digits and the words (`["5", "five"]`), and for numbers with commas both forms (`"2130"`, `"2,130"`). Don't add phrases like "five years"; they're covered already.
 - **Quotes:** use one only if two reliable sources attribute it to the same person with the same wording. Otherwise paraphrase it or drop it.
 - **"First", "only" and "record":** check them literally. "First Yankee to reach 3,000 hits" was wrong, because Paul Waner reached 3,000 before he played for the Yankees. "First to get his 3,000th hit as a Yankee" was right.
 - **Personal claims from memoirs:** tell them as claims, especially when the person later walked them back.

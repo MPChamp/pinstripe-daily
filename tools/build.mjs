@@ -13,20 +13,20 @@ const LEVEL_OVERRIDES = new Set(["2026-12-25"]);
 
 // Same matching as site/app.js
 const norm = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
-  .replace(/[’']/g, "").replace(/[^a-z0-9 ]/g, " ").replace(/\b(the|a|an)\b/g, " ").replace(/\s+/g, " ").trim();
+  .replace(/[’']/g, "").replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/[^a-z0-9 ]/g, " ").replace(/\b(the|a|an)\b/g, " ").replace(/\s+/g, " ").trim();
 function lev(a, b) { let p = Array.from({ length: b.length + 1 }, (_, j) => j); for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; } return p[b.length]; }
 const NUMBERISH = /\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b/;
 function match(guess, accept) {
   const g = norm(guess); if (!g) return false;
-  const nums = g.match(/\d+/g) || [];
   return accept.some(x => {
     const a = norm(x); if (!a) return false;
     if (g === a) return true;
     const tol = NUMBERISH.test(a) ? 0 : a.length >= 8 ? 2 : a.length >= 5 ? 1 : 0;
     if (tol && lev(g, a) <= tol) return true;
     if (!(" " + g + " ").includes(" " + a + " ")) return false;
-    if (/^\d+$/.test(a)) return nums.every(n => n === a);
-    return a.length >= 3;
+    const rest = (" " + g + " ").split(" " + a + " ").join(" ");
+    if (NUMBERISH.test(a)) return !NUMBERISH.test(rest);
+    return a.length >= 3 && !rest.includes(" or ");
   });
 }
 
@@ -61,7 +61,9 @@ for (const [date, q] of days) {
     if (q.accept && !match(q.choices[0], q.accept)) E(`first choice "${q.choices[0]}" isn't accepted as the answer`);
     q.choices.slice(1).forEach(c => {
       // Also try the ways he might type a wrong number: "number 9", "9 years".
-      const forms = /^\d+$/.test(c) ? [c, `number ${c}`, `no. ${c}`, `#${c}`, `${c} years`, `${c} titles`] : [c];
+      // And a hedge between two choices ("37 or 39", "Combs or Koenig") must never count.
+      const hedges = [`${c} or ${q.choices[0]}`, `${q.choices[0]} or ${c}`];
+      const forms = /^\d+$/.test(norm(c)) ? [c, `number ${c}`, `no. ${c}`, `#${c}`, `${c} years`, `${c} titles`, ...hedges] : [c, ...hedges];
       const hit = q.accept && forms.find(f => match(f, q.accept));
       if (hit) E(`wrong choice "${c}" would be accepted as correct (as "${hit}")`);
     });

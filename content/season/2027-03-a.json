@@ -11,7 +11,7 @@
     ],
     "hints": [
       "The Yankees retired it on June 13, 1948, two months before he died. Nat Fein’s Pulitzer Prize–winning photo of Ruth from behind that day shows it on his back.",
-      "The first numbers matched each player’s spot in the Opening Day batting order, and Ruth batted third."
+      "The first numbers followed the Opening Day batting order, and Ruth hit right in front of the cleanup man."
     ],
     "choices": [
       "3",
@@ -87,7 +87,7 @@
         "supports": "image: the Hall’s woolen No. 3 Ruth jersey, which Ruth donated on June 13, 1948"
       }
     ],
-    "notes": "Give-away from an approved day: Jan 31’s hint 2 already prints “Babe Ruth (3), Lou Gehrig (4) and Joe DiMaggio (5).” I can’t change that. Hint 2 says ‘Opening Day batting order’ on purpose: in 1929 Gehrig actually batted third more often than Ruth (B-Ref batting orders), but on April 18, 1929, the first numbered game, the order was Combs, Koenig, Ruth, Gehrig, which is what the numbers followed. I didn’t claim the Yankees were the first team to wear numbers (Cleveland also introduced them in 1929, and earlier teams tried them). Earle Combs (Mar 14) and Gehrig’s number (Mar 2) are not mentioned. The Fein photo itself is a newspaper photo, so it isn’t used; the image is the No. 3 jersey at Cooperstown (the Hall says it is the jersey Ruth wore that day, but the alt text doesn’t claim that). Video is MLB’s official channel (oEmbed 200); I couldn’t watch it. ‘Red Sox’ left out of the story because the Apr 2 answer is about a Red Sox opening day."
+    "notes": "Jan 31 and Feb 1 no longer print Ruth’s number (reworded in commit e741063). Fact-check fix: hint 2 used to say ‘Ruth batted third’, the answer in ordinal form; it also said ‘each player’s spot’, but the pitcher batting ninth, George Pipgras, wore 14. Hint 2 says ‘Opening Day batting order’ on purpose: in 1929 Gehrig actually batted third more often than Ruth (B-Ref batting orders), but on April 18, 1929, the first numbered game, the order was Combs, Koenig, Ruth, Gehrig, which is what the numbers followed. I didn’t claim the Yankees were the first team to wear numbers (Cleveland also introduced them in 1929, and earlier teams tried them). Earle Combs (Mar 14) and Gehrig’s number (Mar 2) are not mentioned. The Fein photo itself is a newspaper photo, so it isn’t used; the image is the No. 3 jersey at Cooperstown (the Hall says it is the jersey Ruth wore that day, but the alt text doesn’t claim that). Video is MLB’s official channel (oEmbed 200); I couldn’t watch it. ‘Red Sox’ left out of the story because the Apr 2 answer is about a Red Sox opening day."
   },
   {
     "date": "2027-03-02",
@@ -101,7 +101,7 @@
     ],
     "hints": [
       "It matched his spot in the batting order on April 18, 1929, the day the Yankees first wore numbers.",
-      "He batted cleanup that day, right behind Babe Ruth."
+      "That day he batted right behind Babe Ruth."
     ],
     "choices": [
       "4",
@@ -160,7 +160,7 @@
         "supports": "same game: lineup Combs, Koenig, Ruth, Gehrig; HRs by Ruth and Gehrig; 7–3"
       }
     ],
-    "notes": "Give-aways from approved days: Jan 5’s hint 2 says Gehrig ‘wore No. 4’ and its story says the Yankees retired it in 1939 as the first number they retired; Jan 31’s hint 2 prints ‘Lou Gehrig (4)’. Not fixable here. No retirement date in this day on purpose: sources disagree (Hall of Fame article says July 4, 1939; MLB.com says Jan. 6, 1940 via an Ed Barrow announcement; the Hall’s ‘Going Deep’ piece calls it an offseason declaration). The Jan 5 story’s ‘in 1939’ may deserve a second look for the same reason. I didn’t say ‘first in pro sports’ (the NHL’s Ace Bailey had a number retired in 1934). The 2,130 streak (Mar 3) and Ruth’s number (Mar 1) aren’t printed. ‘No other Yankee has worn it’ rests on B-Ref’s uniform list plus the Hall’s ‘never again used’ line (numbers began in 1929, when Gehrig got 4). ‘Red Sox’ left out of the story because Apr 2’s answer is an opening-day opponent. ‘Washington’ is left out of the photo caption because it is the Jun 16 answer."
+    "notes": "Jan 5 and Jan 31 no longer print Gehrig’s number (reworded). Fact-check fix: hint 2 used to say ‘batted cleanup’, which names the No. 4 spot. No retirement date in this day on purpose: sources disagree (Hall of Fame article says July 4, 1939; MLB.com says Jan. 6, 1940 via an Ed Barrow announcement; the Hall’s ‘Going Deep’ piece calls it an offseason declaration). I didn’t say ‘first in pro sports’ (the NHL’s Ace Bailey had a number retired in 1934). The 2,130 streak (Mar 3) and Ruth’s number (Mar 1) aren’t printed. ‘No other Yankee has worn it’ rests on B-Ref’s uniform list plus the Hall’s ‘never again used’ line (numbers began in 1929, when Gehrig got 4). ‘Red Sox’ left out of the story because Apr 2’s answer is an opening-day opponent. ‘Washington’ is left out of the photo caption because it is the Jun 16 answer."
   },
   {
     "date": "2027-03-03",
@@ -173,11 +173,13 @@
       "2,130",
       "two thousand one hundred thirty",
       "two thousand one hundred and thirty",
-      "twenty-one thirty"
+      "twenty-one thirty",
+      "twenty-one hundred thirty",
+      "twenty-one hundred and thirty"
     ],
     "hints": [
-      "The record stood until Cal Ripken Jr. of the Orioles broke it in September 1995.",
-      "Ripken’s record-breaking game on September 6, 1995, was his 2,131st in a row."
+      "The record stood until Cal Ripken Jr. broke it in September 1995.",
+      "Ripken’s record-breaking game, on September 6, 1995, was just one more than this total."
     ],
     "choices": [
       "2,130",
@@ -188,7 +190,7 @@
     "story": [
       "It began with a pinch-hit fly ball off Walter Johnson on June 1, 1925, when Gehrig batted for shortstop Pee Wee Wanninger. The next day he started at first base in place of Wally Pipp, and he didn’t miss a game for nearly 14 years.",
       "Wanninger had taken over at shortstop only that May, from Everett Scott. That ended Scott’s streak at 1,307 games, the record Gehrig would later break.",
-      "Ripken played 501 more in a row, then ended his streak at 2,632 by sitting himself out of a game against the Yankees."
+      "Ripken kept going until his streak reached 2,632, then ended it by sitting himself out of a game against the Yankees."
     ],
     "media": [
       {
@@ -242,7 +244,7 @@
         "supports": "image: National Photo Company photo, 1925 or 1926, title devised by LOC: Gehrig slides into home as Washington catcher Hank Severeid awaits the ball"
       }
     ],
-    "notes": "Give-aways from approved days: Jan 5’s hint 1 and Jan 17’s question both print ‘2,130 consecutive games’. Not fixable here; the hints are written so the day still plays. Wrong choices are all real streak totals: Ripken 2,632, Scott 1,307, Garvey 1,207. The Pipp ‘headache’ story is left out (it’s disputed). Sources differ on whether Scott’s streak ended May 5 or May 6, 1925, so the story says only ‘that May’. I left out the line that Gehrig’s record stood ‘56 years’ (true, but 56 is the next day’s answer). The video is MLB’s official upload of Ripken’s 2,131st game (oEmbed 200); I couldn’t watch it. The photo’s date is ‘1925 or 1926’ per the Library of Congress, so the alt says ‘about 1925’. Accept list omits ‘2,130 games’ (the app already accepts a bare number inside a longer guess). The Ripken paragraph leaves out the 1998 date on purpose (1998 is the Mar 29 answer). ‘Washington’ is kept out of the photo caption because it is the Jun 16 answer."
+    "notes": "Jan 5 and Jan 17 no longer print 2,130 (reworded). Fact-check fixes: hint 2 used to print ‘his 2,131st in a row’ (2,130 by subtraction); hint 1 dropped ‘of the Orioles’ (Apr 21’s answer is the Baltimore Orioles); the story’s ‘501 more’ was off by one (2,632 − 2,130 = 502). The video’s YouTube description (not shown in the embed) mentions a ‘56-year record’. Wrong choices are all real streak totals: Ripken 2,632, Scott 1,307, Garvey 1,207. The Pipp ‘headache’ story is left out (it’s disputed). Sources differ on whether Scott’s streak ended May 5 or May 6, 1925, so the story says only ‘that May’. I left out the line that Gehrig’s record stood ‘56 years’ (true, but 56 is the next day’s answer). The video is MLB’s official upload of Ripken’s 2,131st game (oEmbed 200); I couldn’t watch it. The photo’s date is ‘1925 or 1926’ per the Library of Congress, so the alt says ‘about 1925’. Accept list omits ‘2,130 games’ (the app already accepts a bare number inside a longer guess). The Ripken paragraph leaves out the 1998 date on purpose (1998 is the Mar 29 answer). ‘Washington’ is kept out of the photo caption because it is the Jun 16 answer."
   },
   {
     "date": "2027-03-04",
@@ -257,7 +259,7 @@
     ],
     "hints": [
       "Pete Rose’s 44-game streak in 1978 came up well short of it.",
-      "As an 18-year-old with the San Francisco Seals in 1933, DiMaggio had hit in 61 straight games, five more than this streak."
+      "As an 18-year-old with the San Francisco Seals in 1933, DiMaggio had hit in 61 straight games, an even longer streak."
     ],
     "choices": [
       "56",
@@ -266,7 +268,7 @@
       "59"
     ],
     "story": [
-      "The streak began with a single off the White Sox’s Eddie Smith in a 13–1 loss. Over the 56 games DiMaggio hit .408 with 15 homers and 55 RBIs, and the Yankees climbed from fourth place to first. On July 2 he passed Willie Keeler’s old record with a homer off Boston’s Dick Newsome.",
+      "The streak began with a single off the White Sox’s Eddie Smith in a 13–1 loss. Over the 56 games DiMaggio hit .408 with 15 homers and 55 RBIs, and the Yankees climbed from fourth place to first. On July 2 he passed Willie Keeler’s old record with a homer off Dick Newsome.",
       "That fall DiMaggio won the AL MVP. Fifty years later, President George H. W. Bush honored him in the Rose Garden along with Ted Williams, who had hit .406 that same 1941 season."
     ],
     "media": [
@@ -316,7 +318,7 @@
         "supports": "Rose Garden ceremony with presidential citations, marking the 50th anniversary of 1941: DiMaggio’s 56 straight games, Williams’s .406"
       }
     ],
-    "notes": "Give-aways from approved days: Jan 6’s question (‘his 56-game hitting streak ended’) and Jan 14’s hint 2 (‘hit safely in 56 straight games’) already print this answer. Not fixable here. Keeler’s number is left out on purpose: the Hall of Fame gives it as 44 in one article and 45 in another (counting games from 1896). DiMaggio’s strikeouts during the streak are left out too (MLB.com says 5, the Hall says 7). Cleveland (Jan 6) and DiMaggio’s uniform number (Mar 23) aren’t mentioned. Hint 2’s ‘61’ is the Seals streak, not a nod to Maris. No embeddable official video of the streak turned up (only fan channels), so the media is a public-domain Bush Library photo of the 1991 anniversary ceremony. Hint 1 avoids saying Rose’s 44 is still the closest since, so no ‘still’ claim is needed."
+    "notes": "Jan 6 and Jan 14 no longer print 56 (reworded). Fact-check fixes: hint 2 used to say the Seals streak was ‘five more than this streak’ (56 by subtraction); the story no longer says ‘Boston’s’ Dick Newsome (Apr 2’s answer is the Boston Red Sox). Keeler’s number is left out on purpose: the Hall of Fame gives it as 44 in one article and 45 in another (counting games from 1896). DiMaggio’s strikeouts during the streak are left out too (MLB.com says 5, the Hall says 7). Cleveland (Jan 6) and DiMaggio’s uniform number (Mar 23) aren’t mentioned. Hint 2’s ‘61’ is the Seals streak, not a nod to Maris. No embeddable official video of the streak turned up (only fan channels), so the media is a public-domain Bush Library photo of the 1991 anniversary ceremony. Hint 1 avoids saying Rose’s 44 is still the closest since, so no ‘still’ claim is needed."
   },
   {
     "date": "2027-03-05",
@@ -331,7 +333,7 @@
     ],
     "hints": [
       "It was the most he ever hit in a season.",
-      "It was two more than his 1956 Triple Crown total of 52."
+      "It matched Babe Ruth’s total in 1920, his first season as a Yankee."
     ],
     "choices": [
       "54",
@@ -387,7 +389,7 @@
         "supports": "Mantle’s 54 for the 1961 Yankees was the switch-hitter record; Raleigh, a catcher, tied it on Sept. 14, 2025"
       }
     ],
-    "notes": "Roger Maris (Jun 1), 61, ‘M&M Boys’ (Jun 28), Ford Frick and the asterisk (Jun 3) are all kept out, as the brief asked; the question says only that Mantle chased Ruth’s 60. Mantle’s uniform number (Mar 16) and 536 (Mar 6) aren’t printed. The doctor (Max Jacobson) isn’t named: Grantland names him but SABR doesn’t, and the story doesn’t need it. SABR says he missed 10 of the last 12 games, but B-Ref’s log shows him in 4 of the last 12, so that line is left out. The MLB video is the official channel (oEmbed 200), with the emoji title copied exactly; I couldn’t watch it. The card is from 1954, not 1961, and the alt text says so. Hint 2 leans on the 52 that Jan 4’s story already printed."
+    "notes": "Roger Maris (Jun 1), 61, ‘M&M Boys’ (Jun 28), Ford Frick and the asterisk (Jun 3) are all kept out, as the brief asked; the question says only that Mantle chased Ruth’s 60. Mantle’s uniform number (Mar 16) and 536 (Mar 6) aren’t printed. The doctor (Max Jacobson) isn’t named: Grantland names him but SABR doesn’t, and the story doesn’t need it. SABR says he missed 10 of the last 12 games, but B-Ref’s log shows him in 4 of the last 12, so that line is left out. The MLB video is the official channel (oEmbed 200), with the emoji title copied exactly; I couldn’t watch it. The card is from 1954, not 1961, and the alt text says so. Fact-check fix: hint 2 used to say ‘two more than his 1956 Triple Crown total of 52’ (54 by addition); it now points to Ruth’s 54 in 1920, which Jan 2’s story mentions."
   },
   {
     "date": "2027-03-06",
@@ -405,7 +407,7 @@
     ],
     "hints": [
       "Only Babe Ruth and Willie Mays had more at the time. In his final season, 1968, he passed Jimmie Foxx.",
-      "His last two home runs came on back-to-back days that September, and the first of them broke his tie with Foxx at 534."
+      "He passed Foxx with the next-to-last home run of his career, off Denny McLain in Detroit."
     ],
     "choices": [
       "536",
@@ -477,7 +479,7 @@
         "supports": "Sept. 20, 1968 at Yankee Stadium vs. Boston: Mantle HR (his 18th and last of 1968) off Jim Lonborg"
       }
     ],
-    "notes": "Mantle’s uniform number (Mar 16), his 1961 total (Mar 5), ‘M&M Boys’ (Jun 28) and the 1953 Griffith Stadium homer (Jun 16) are kept out. His 1968 RBI total also happens to be 54, so it isn’t mentioned. SABR’s bio says Mantle and Foxx were ‘tied … for fourth place’ at 534, which doesn’t fit the Hall’s ‘third at retirement’; the hints avoid ranking the tie and just say ‘his tie with Foxx at 534’. Accounts of the McLain at-bat differ in detail (Pepitone says ‘over the roof’, Retrosheet ‘upper deck’, SABR ‘right-field stands’), so the story keeps to what all three agree on. ‘Only Ruth and Mays had more’ follows from ‘third’ plus Mays’s 587 through 1968. The plaque photo shows ‘RUNS, 42’ (a World Series record), a coincidence with Mar 8’s answer. The video is from a fan channel (oEmbed 200), described as Mantle telling the McLain story; I couldn’t watch it, so drop it if you prefer official-only video."
+    "notes": "Mantle’s uniform number (Mar 16), his 1961 total (Mar 5), ‘M&M Boys’ (Jun 28) and the 1953 Griffith Stadium homer (Jun 16) are kept out. His 1968 RBI total also happens to be 54, so it isn’t mentioned. SABR’s bio says Mantle and Foxx were ‘tied … for fourth place’ at 534, which doesn’t fit the Hall’s ‘third at retirement’; the hints avoid ranking the tie and just say ‘his tie with Foxx at 534’. Accounts of the McLain at-bat differ in detail (Pepitone says ‘over the roof’, Retrosheet ‘upper deck’, SABR ‘right-field stands’), so the story keeps to what all three agree on. ‘Only Ruth and Mays had more’ follows from ‘third’ plus Mays’s 587 through 1968. The plaque photo shows ‘RUNS, 42’ (a World Series record), a coincidence with Mar 8’s answer. The video is from a fan channel (oEmbed 200), described as Mantle telling the McLain story; I couldn’t watch it, so drop it if you prefer official-only video. Fact-check fix: hint 2 used to say the first of his last two homers broke the tie at 534, which handed over 536 by arithmetic; now he has to supply Foxx’s 534 himself."
   },
   {
     "date": "2027-03-07",
@@ -495,7 +497,7 @@
     ],
     "hints": [
       "He played 15 seasons in pinstripes, 1920 through 1934, and no Yankee has hit more.",
-      "Away from New York, he hit 49 for the Red Sox and 6 for the 1935 Boston Braves."
+      "Before the Yankees bought him, he hit 49 for the Red Sox. He added a handful more for the 1935 Boston Braves."
     ],
     "choices": [
       "659",
@@ -504,7 +506,7 @@
       "649"
     ],
     "story": [
-      "Take away the 49 he hit for Boston and the 6 for the Braves, and you get 659. His 700th career homer came in his last Yankees season, at Detroit on July 13, 1934, off Tommy Bridges.",
+      "Take away the 49 he hit for the Red Sox and the 6 for the Braves, and you get 659. His 700th career homer came in his last Yankees season, at Detroit on July 13, 1934, off Tommy Bridges.",
       "The final three of his 714 came in one game, at Pittsburgh’s Forbes Field on May 25, 1935. The Braves still lost, 11–7."
     ],
     "media": [
@@ -546,7 +548,7 @@
         "supports": "May 25, 1935 at Pittsburgh: Ruth 3 HR (1st off Lucas, 3rd and 7th off Bush); Pirates won 11–7"
       }
     ],
-    "notes": "Answer verified: B-Ref’s team split shows 659 as a Yankee (49 + 659 + 6 = 714), and SABR, MLB.com and ESPN (Sept 2026) agree. The wrong choices are the classic slip-ups: 665 (forgetting the Braves), 708 (forgetting the Red Sox) and 649. Ruth’s uniform number (Mar 1), 1927’s 110 wins (Mar 28), the Polo Grounds (Apr 1), his first Yankee Stadium homer (Apr 12), ‘the House That Ruth Built’ (Apr 20), ‘Sultan of Swat’ (Jun 7), the called shot and Charlie Root (Jun 26) and Mantle’s total (Mar 6) are all kept out. Lou Gehrig played in the 700th game and Earle Combs scored ahead of the homer, but neither is named. No embeddable official video of the 700th or 714th turned up, so the media is a public-domain early-1920s photo; the Commons description places it at the Polo Grounds, which the alt text leaves out on purpose."
+    "notes": "Answer verified: B-Ref’s team split shows 659 as a Yankee (49 + 659 + 6 = 714), and SABR, MLB.com and ESPN (Sept 2026) agree. The wrong choices are the classic slip-ups: 665 (forgetting the Braves), 708 (forgetting the Red Sox) and 649. Ruth’s uniform number (Mar 1), 1927’s 110 wins (Mar 28), the Polo Grounds (Apr 1), his first Yankee Stadium homer (Apr 12), ‘the House That Ruth Built’ (Apr 20), ‘Sultan of Swat’ (Jun 7), the called shot and Charlie Root (Jun 26) and Mantle’s total (Mar 6) are all kept out. Lou Gehrig played in the 700th game and Earle Combs scored ahead of the homer, but neither is named. No embeddable official video of the 700th or 714th turned up, so the media is a public-domain early-1920s photo; the Commons description places it at the Polo Grounds, which the alt text leaves out on purpose. Fact-check fix: hint 2 no longer prints the Braves’ 6, which made 714 − 49 − 6 a straight subtraction; the story names the Red Sox, since the Braves were a Boston team too."
   },
   {
     "date": "2027-03-08",
@@ -574,11 +576,6 @@
       "It was his second such chair that year. In July the Twins had given him the “Chair of Broken Dreams,” built from broken bats, some of which Rivera himself had broken."
     ],
     "media": [
-      {
-        "type": "youtube",
-        "id": "6nXM65bMHAg",
-        "title": "Yankees celebrate the career of Mariano Rivera"
-      },
       {
         "type": "youtube",
         "id": "CWjoLO87nyE",
@@ -627,6 +624,6 @@
         "supports": "Twins gave Rivera a ‘Chair of Broken Dreams’ made of broken bats, including some Rivera himself had broken"
       }
     ],
-    "notes": "Jan 12’s story already says Rivera was the last player to wear No. 42 as his own number, so this day takes a different angle (the Sept. 22, 2013 ceremony) and doesn’t lean on that line. Kept out: Monument Park (Apr 6 answer, so MLB’s ‘Rivera’s No. 42 unveiled in Monument Park’ video was skipped), ‘Enter Sandman’ and Metallica (May 11), the cutter (May 12), 652 saves (Mar 10), Jeter’s number (Mar 9). MLB.com’s retired-numbers list words it as MLB retiring 42 in 1997 and the Yankees ‘recognizing’ Rivera in 2013, while MLB.com’s game story and ESPN both say the Yankees retired his No. 42 that day; the question follows the latter. Both videos are MLB’s official channel (oEmbed 200); I couldn’t watch them. The Twins chair: MLB.com says ‘most’ of the bats were broken by Rivera and CBS says ‘some’, so the story says ‘some’."
+    "notes": "Jan 12’s story already says Rivera was the last player to wear No. 42 as his own number, so this day takes a different angle (the Sept. 22, 2013 ceremony) and doesn’t lean on that line. Kept out: Monument Park (Apr 6 answer, so MLB’s ‘Rivera’s No. 42 unveiled in Monument Park’ video was skipped), ‘Enter Sandman’ and Metallica (May 11), the cutter (May 12), 652 saves (Mar 10), Jeter’s number (Mar 9). MLB.com’s retired-numbers list words it as MLB retiring 42 in 1997 and the Yankees ‘recognizing’ Rivera in 2013, while MLB.com’s game story and ESPN both say the Yankees retired his No. 42 that day; the question follows the latter. The video is MLB’s official channel (oEmbed 200). Fact-check fix: the 12-minute ceremony video (6nXM65bMHAg) was dropped, because the ceremony included the Monument Park unveiling, Metallica’s “Enter Sandman” and talk of 652 saves, all later answers. The Twins chair: MLB.com says ‘most’ of the bats were broken by Rivera and CBS says ‘some’, so the story says ‘some’."
   }
 ]

@@ -179,7 +179,7 @@ Number answers repeat across the year (for example "5"); that's fine as long as 
 | 2027-04-13 | Tue | Easy | New York, New York | The Sinatra song played after games |
 | 2027-04-14 | Wed | Medium | 161st Street | The subway stop and street at Yankee Stadium |
 | 2027-04-15 | Thu | Medium | Death Valley | The deep left-center field at the old Stadium |
-| 2027-04-16 | Fri | Medium | Mickey Mantle | Made his Yankees debut on Opening Day 1951 (verify) |
+| 2027-04-16 | Fri | Medium | Mickey Mantle | Needs a new angle: Jan 31's story already prints his April 17, 1951 debut against the Red Sox |
 | 2027-04-17 | Sat | Hard | Eddie Layton | Longtime Yankee Stadium organist |
 | 2027-04-18 | Sun | Stumper | Bob Sheppard | PA announcer starting in 1951, "the Voice of God" (verify who coined it) |
 | 2027-04-19 | Mon | Easy | The Bronx | The borough Yankee Stadium is in |
@@ -238,7 +238,7 @@ Number answers repeat across the year (for example "5"); that's fine as long as 
 | 2027-06-01 | Tue | Easy | Roger Maris | 61 in '61 |
 | 2027-06-02 | Wed | Medium | Tracy Stallard | Gave up Maris's 61st |
 | 2027-06-03 | Thu | Medium | Ford Frick | Commissioner behind the "asterisk" (there was no actual asterisk) |
-| 2027-06-04 | Fri | Medium | Jesús Tinoco | Gave up Judge's 62nd, Oct 4, 2022 |
+| 2027-06-04 | Fri | Medium | Jesús Tinoco | Gave up Judge's 62nd, Oct 4, 2022 (Mar 30's video of the 62nd may name him or show the fan who caught it; check before drafting Jun 4 and Jun 6) |
 | 2027-06-05 | Sat | Hard | Sal Durante | Fan who caught Maris's 61st |
 | 2027-06-06 | Sun | Stumper | Cory Youmans | Fan who caught Judge's 62nd (verify) |
 | 2027-06-07 | Mon | Easy | Babe Ruth | "The Sultan of Swat" |

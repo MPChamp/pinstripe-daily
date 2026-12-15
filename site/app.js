@@ -41,7 +41,7 @@ let fb = "", refocus = false;
 
 // ---------- answer matching: forgiving on spelling, strict on substance ----------
 const norm = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
-  .replace(/[’']/g, "").replace(/[^a-z0-9 ]/g, " ").replace(/\b(the|a|an)\b/g, " ").replace(/\s+/g, " ").trim();
+  .replace(/[’']/g, "").replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/[^a-z0-9 ]/g, " ").replace(/\b(the|a|an)\b/g, " ").replace(/\s+/g, " ").trim();
 function lev(a, b) {
   let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
   for (let i = 1; i <= a.length; i++) {
@@ -56,7 +56,6 @@ const NUMBERISH = /\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven
 function match(guess, accept) {
   const g = norm(guess);
   if (!g) return false;
-  const nums = g.match(/\d+/g) || [];
   return accept.some(x => {
     const a = norm(x);
     if (!a) return false;
@@ -64,9 +63,12 @@ function match(guess, accept) {
     const tol = NUMBERISH.test(a) ? 0 : a.length >= 8 ? 2 : a.length >= 5 ? 1 : 0;
     if (tol && lev(g, a) <= tol) return true;
     if (!(" " + g + " ").includes(" " + a + " ")) return false;
-    // A bare number counts inside a longer guess ("5 years") only if the guess names no other number.
-    if (/^\d+$/.test(a)) return nums.every(n => n === a);
-    return a.length >= 3;
+    const rest = (" " + g + " ").split(" " + a + " ").join(" ");
+    // A number counts inside a longer guess ("5 years", "number twenty") only if the rest of the guess
+    // names no other number, in digits or words: "37 or 39" and "thirty seven or 39" are both wrong.
+    if (NUMBERISH.test(a)) return !NUMBERISH.test(rest);
+    // A hedge between two answers ("Combs or Koenig") doesn't count either.
+    return a.length >= 3 && !rest.includes(" or ");
   });
 }
 
