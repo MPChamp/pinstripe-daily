@@ -1,0 +1,632 @@
+[
+  {
+    "date": "2027-03-01",
+    "level": "Easy",
+    "category": "By the numbers",
+    "question": "The Yankees began wearing numbers on their backs in 1929. What uniform number did Babe Ruth wear?",
+    "answer": "3",
+    "accept": [
+      "3",
+      "three"
+    ],
+    "hints": [
+      "The Yankees retired it on June 13, 1948, two months before he died. Nat Fein’s Pulitzer Prize–winning photo of Ruth from behind that day shows it on his back.",
+      "The first numbers matched each player’s spot in the Opening Day batting order, and Ruth batted third."
+    ],
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "8"
+    ],
+    "story": [
+      "Ruth wore No. 3 from 1929 through 1934, his last season as a Yankee. The team retired it at the Stadium’s 25th anniversary celebration in 1948. Ruth, dying of cancer, climbed out of the dugout using a bat as a cane, and nearly 50,000 fans cheered him one last time. He died on August 16.",
+      "In the Yankees’ first game in numbered uniforms, on April 18, 1929, Ruth homered in his first at-bat. The pitcher was Red Ruffing, who was traded to the Yankees the next year and pitched his way into the Hall of Fame."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "jF04kiZPlWU",
+        "title": "CLE@NYY: Yankees retire Babe Ruth's iconic No. 3"
+      },
+      {
+        "type": "image",
+        "src": "media/2027-03-01-babe-ruth-jersey.jpg",
+        "alt": "The back of Babe Ruth’s pinstriped No. 3 Yankees jersey on display at the Baseball Hall of Fame",
+        "credit": "Photo: Dan Gaken, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth%27s_Farewell_Jersey_-_National_Baseball_Hall_of_Fame_(14572622694).jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sabr.org/gamesproj/game/june-13-1948-babe-ruth-make-final-visit-to-yankee-stadium/",
+        "supports": "June 13, 1948: celebration for the Stadium’s 25th anniversary and retirement of Ruth’s No. 3; Ruth dying of cancer; handed a bat to use as a cane; nearly 50,000 fans; Fein’s photo won a Pulitzer; Ruth never returned and died August 16"
+      },
+      {
+        "url": "https://baseballhall.org/discover/Back-to-Babe",
+        "supports": "June 13, 1948, Yankees retiring Ruth’s No. 3; crowd of 49,641; dying of throat cancer; grabbed a bat to use as a cane; Fein shot Ruth from behind and won the Pulitzer"
+      },
+      {
+        "url": "https://www.pulitzer.org/winners/nathaniel-fein",
+        "supports": "Nathaniel Fein, 1949 Pulitzer Prize in Photography for “Babe Ruth Bows Out”"
+      },
+      {
+        "url": "https://www.mlb.com/news/yankees-retired-numbers-c300027600",
+        "supports": "Ruth’s No. 3 retired June 13, 1948"
+      },
+      {
+        "url": "https://baseballhall.org/discover/retired-numbers-date-back-to-lou-gehrig-day",
+        "supports": "uniform numbers introduced on a regular basis in 1929 and at first marked the wearer’s spot in the batting order (thus Ruth 3)"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1929/B04180NYA1929.htm",
+        "supports": "April 18, 1929: ‘Yankees introduced their new uniform numbers today’; Ruth batted third in the starting lineup; Ruth HR in the 1st inning off Ruffing with two out (his first at-bat); Yankees won 7–3"
+      },
+      {
+        "url": "https://www.baseball-reference.com/boxes/NYA/NYA192904180.shtml",
+        "supports": "April 18, 1929 box: Ruth batting third; Ruth HR off Red Ruffing, 1st inning, 2 outs"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/babe-ruth/",
+        "supports": "Yankees wore numbers for the first time in 1929; Ruth, wearing his new #3, hit a first-inning homer; Babe’s #3 retired at the Stadium’s 25th anniversary; died August 16, 1948"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/uniform-numbers.shtml",
+        "supports": "Babe Ruth wore No. 3 for the Yankees 1929–1934 (retired)"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/red-ruffing/",
+        "supports": "Red Sox traded Ruffing to the Yankees in May 1930; elected to the Hall of Fame in 1967"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/r/ruffire01.shtml",
+        "supports": "Transactions: May 6, 1930, traded by the Boston Red Sox to the New York Yankees for Cedric Durst and $50,000; inducted into the Hall of Fame in 1967"
+      },
+      {
+        "url": "https://baseballhall.org/discover/historic-ruth-jersey-at-home-at-hall",
+        "supports": "image: the Hall’s woolen No. 3 Ruth jersey, which Ruth donated on June 13, 1948"
+      }
+    ],
+    "notes": "Give-away from an approved day: Jan 31’s hint 2 already prints “Babe Ruth (3), Lou Gehrig (4) and Joe DiMaggio (5).” I can’t change that. Hint 2 says ‘Opening Day batting order’ on purpose: in 1929 Gehrig actually batted third more often than Ruth (B-Ref batting orders), but on April 18, 1929, the first numbered game, the order was Combs, Koenig, Ruth, Gehrig, which is what the numbers followed. I didn’t claim the Yankees were the first team to wear numbers (Cleveland also introduced them in 1929, and earlier teams tried them). Earle Combs (Mar 14) and Gehrig’s number (Mar 2) are not mentioned. The Fein photo itself is a newspaper photo, so it isn’t used; the image is the No. 3 jersey at Cooperstown (the Hall says it is the jersey Ruth wore that day, but the alt text doesn’t claim that). Video is MLB’s official channel (oEmbed 200); I couldn’t watch it. ‘Red Sox’ left out of the story because the Apr 2 answer is about a Red Sox opening day."
+  },
+  {
+    "date": "2027-03-02",
+    "level": "Easy",
+    "category": "By the numbers",
+    "question": "Lou Gehrig’s uniform number was the first one ever retired by a major-league team. What number did he wear?",
+    "answer": "4",
+    "accept": [
+      "4",
+      "four"
+    ],
+    "hints": [
+      "It matched his spot in the batting order on April 18, 1929, the day the Yankees first wore numbers.",
+      "He batted cleanup that day, right behind Babe Ruth."
+    ],
+    "choices": [
+      "4",
+      "2",
+      "6",
+      "9"
+    ],
+    "story": [
+      "Gehrig wore No. 4 from 1929 until ALS ended his career in 1939. The Yankees then retired it, the first time a big-league team had ever retired a number. No other Yankee has worn it.",
+      "In that first numbered game, on April 18, 1929, Gehrig and Ruth both homered in a 7–3 win."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-03-02-lou-gehrig.jpg",
+        "alt": "Lou Gehrig smiling in his Yankees pinstripes, photographed with the 1937 All-Stars",
+        "credit": "Photo: Harris & Ewing, public domain, via Library of Congress and Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Gehrig_cropped.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://baseballhall.org/discover/retired-numbers-date-back-to-lou-gehrig-day",
+        "supports": "the first baseball number retired was Gehrig’s No. 4 (caption: ‘the first jersey number retired by a big league team’); 1929 numbers marked the batting-order spot (thus Ruth 3 and Gehrig 4)"
+      },
+      {
+        "url": "https://baseballhall.org/discover/going-deep/the-forgotten-history-of-numbering-players",
+        "supports": "No. 4, the only number Gehrig ever wore, would never again be used by a member of the club; the first time in baseball history a player’s number had been retired"
+      },
+      {
+        "url": "https://www.mlb.com/news/yankees-retired-numbers-c300027600",
+        "supports": "Gehrig’s No. 4 was the first retired number in Major League history (shelved Jan. 6, 1940, per this page)"
+      },
+      {
+        "url": "https://www.mlb.com/yankees/history/retired-numbers",
+        "supports": "Gehrig #4; played 2,130 straight games between 1925 and 1939 (page lists ‘Number retired in 1939’)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/uniform-numbers.shtml",
+        "supports": "No. 4: Lou Gehrig (1929–1939, RET) is the only Yankee listed"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/g/gehrilo01.shtml",
+        "supports": "last game April 30, 1939; Yankees career 1923–1939"
+      },
+      {
+        "url": "https://www.mlb.com/news/most-consecutive-games-played-in-mlb-history-c282212708",
+        "supports": "Gehrig’s streak ran to his final game, shortly before he was diagnosed with ALS"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1929/B04180NYA1929.htm",
+        "supports": "April 18, 1929: Yankees introduced uniform numbers that day; Gehrig batted 4th, right after Ruth; Ruth HR in the 1st, Gehrig HR in the 6th; Yankees won 7–3"
+      },
+      {
+        "url": "https://www.baseball-reference.com/boxes/NYA/NYA192904180.shtml",
+        "supports": "same game: lineup Combs, Koenig, Ruth, Gehrig; HRs by Ruth and Gehrig; 7–3"
+      }
+    ],
+    "notes": "Give-aways from approved days: Jan 5’s hint 2 says Gehrig ‘wore No. 4’ and its story says the Yankees retired it in 1939 as the first number they retired; Jan 31’s hint 2 prints ‘Lou Gehrig (4)’. Not fixable here. No retirement date in this day on purpose: sources disagree (Hall of Fame article says July 4, 1939; MLB.com says Jan. 6, 1940 via an Ed Barrow announcement; the Hall’s ‘Going Deep’ piece calls it an offseason declaration). The Jan 5 story’s ‘in 1939’ may deserve a second look for the same reason. I didn’t say ‘first in pro sports’ (the NHL’s Ace Bailey had a number retired in 1934). The 2,130 streak (Mar 3) and Ruth’s number (Mar 1) aren’t printed. ‘No other Yankee has worn it’ rests on B-Ref’s uniform list plus the Hall’s ‘never again used’ line (numbers began in 1929, when Gehrig got 4). ‘Red Sox’ left out of the story because Apr 2’s answer is an opening-day opponent. ‘Washington’ is left out of the photo caption because it is the Jun 16 answer."
+  },
+  {
+    "date": "2027-03-03",
+    "level": "Medium",
+    "category": "By the numbers",
+    "question": "Lou Gehrig’s streak of consecutive games played began on June 1, 1925, and ended when he took himself out of the lineup on May 2, 1939. How many straight games did he play?",
+    "answer": "2,130",
+    "accept": [
+      "2130",
+      "2,130",
+      "two thousand one hundred thirty",
+      "two thousand one hundred and thirty",
+      "twenty-one thirty"
+    ],
+    "hints": [
+      "The record stood until Cal Ripken Jr. of the Orioles broke it in September 1995.",
+      "Ripken’s record-breaking game on September 6, 1995, was his 2,131st in a row."
+    ],
+    "choices": [
+      "2,130",
+      "2,632",
+      "1,307",
+      "1,207"
+    ],
+    "story": [
+      "It began with a pinch-hit fly ball off Walter Johnson on June 1, 1925, when Gehrig batted for shortstop Pee Wee Wanninger. The next day he started at first base in place of Wally Pipp, and he didn’t miss a game for nearly 14 years.",
+      "Wanninger had taken over at shortstop only that May, from Everett Scott. That ended Scott’s streak at 1,307 games, the record Gehrig would later break.",
+      "Ripken played 501 more in a row, then ended his streak at 2,632 by sitting himself out of a game against the Yankees."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-03-03-lou-gehrig-slide.jpg",
+        "alt": "Lou Gehrig slides headfirst into home plate as catcher Hank Severeid waits for the ball, about 1925",
+        "credit": "Photo: National Photo Company Collection, public domain, via Library of Congress and Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Umpire_Nallan_ready_to_make_the_call_as_Washington_catcher_Hank_Severeid_awaits_ball_while_New_York_Yankee_Lou_Gehrig_slides_into_home_plate_during_baseball_game_LCCN2005676982.jpg"
+      },
+      {
+        "type": "youtube",
+        "id": "XLXyn1PBFd4",
+        "title": "Ripken sets consecutive-games record"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.mlb.com/news/most-consecutive-games-played-in-mlb-history-c282212708",
+        "supports": "Gehrig 2,130 games, June 1, 1925 to April 30, 1939; pinch-hit June 1 vs. Washington, started in place of Wally Pipp the next day; Ripken’s record-breaking 2,131st straight game on Sept. 6, 1995; Ripken finished at 2,632 and ended it by sitting out a late-September 1998 game against the Yankees at Camden Yards; Everett Scott 1,307 (ended May 5, 1925), Gehrig’s began less than a month later; Steve Garvey 1,207 (NL record)"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1925/B06010NYA1925.htm",
+        "supports": "June 1, 1925 play-by-play: Gehrig batted for Wanninger in the 8th and flied to left; Washington’s pitcher was Johnson (Walter Johnson, Retrosheet id johnw102)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/boxes/NYA/NYA192506010.shtml",
+        "supports": "June 1, 1925: Lou Gehrig pinch hits for Paul Wanninger in the 8th, flyball to LF off Walter Johnson"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1925/B06020NYA1925.htm",
+        "supports": "June 2, 1925: Gehrig started at first base; Pipp not in the lineup"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/everett-scott/",
+        "supports": "Scott played 1,307 consecutive games; the streak ended in May 1925 when Pee Wee Wanninger started in his place; Gehrig began his own streak by pinch-hitting for Wanninger; it reached 2,130"
+      },
+      {
+        "url": "https://www.cbssports.com/mlb/news/happy-88th-anniversary-first-game-of-lou-gehrigs-streak/",
+        "supports": "Gehrig pinch-hit for shortstop Pee Wee Wanninger; Pipp out the next day; Scott had played 1,307 straight; Wanninger had replaced Scott; record 2,130 stood until Ripken broke it Sept. 6, 1995"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1998/B09200BAL1998.htm",
+        "supports": "Sept. 20, 1998, Yankees at Orioles: Ripken not in the Baltimore lineup (Ryan Minor at third), the game that ended his streak"
+      },
+      {
+        "url": "https://www.mlb.com/yankees/history/retired-numbers",
+        "supports": "Gehrig played in 2,130 consecutive games between 1925 and 1939"
+      },
+      {
+        "url": "https://www.loc.gov/item/2005676982/",
+        "supports": "image: National Photo Company photo, 1925 or 1926, title devised by LOC: Gehrig slides into home as Washington catcher Hank Severeid awaits the ball"
+      }
+    ],
+    "notes": "Give-aways from approved days: Jan 5’s hint 1 and Jan 17’s question both print ‘2,130 consecutive games’. Not fixable here; the hints are written so the day still plays. Wrong choices are all real streak totals: Ripken 2,632, Scott 1,307, Garvey 1,207. The Pipp ‘headache’ story is left out (it’s disputed). Sources differ on whether Scott’s streak ended May 5 or May 6, 1925, so the story says only ‘that May’. I left out the line that Gehrig’s record stood ‘56 years’ (true, but 56 is the next day’s answer). The video is MLB’s official upload of Ripken’s 2,131st game (oEmbed 200); I couldn’t watch it. The photo’s date is ‘1925 or 1926’ per the Library of Congress, so the alt says ‘about 1925’. Accept list omits ‘2,130 games’ (the app already accepts a bare number inside a longer guess). The Ripken paragraph leaves out the 1998 date on purpose (1998 is the Mar 29 answer). ‘Washington’ is kept out of the photo caption because it is the Jun 16 answer."
+  },
+  {
+    "date": "2027-03-04",
+    "level": "Medium",
+    "category": "By the numbers",
+    "question": "In 1941, Joe DiMaggio set a major-league record by hitting safely in every game from May 15 through July 16. How many games did his hitting streak last?",
+    "answer": "56",
+    "accept": [
+      "56",
+      "fifty-six",
+      "fifty six"
+    ],
+    "hints": [
+      "Pete Rose’s 44-game streak in 1978 came up well short of it.",
+      "As an 18-year-old with the San Francisco Seals in 1933, DiMaggio had hit in 61 straight games, five more than this streak."
+    ],
+    "choices": [
+      "56",
+      "53",
+      "57",
+      "59"
+    ],
+    "story": [
+      "The streak began with a single off the White Sox’s Eddie Smith in a 13–1 loss. Over the 56 games DiMaggio hit .408 with 15 homers and 55 RBIs, and the Yankees climbed from fourth place to first. On July 2 he passed Willie Keeler’s old record with a homer off Boston’s Dick Newsome.",
+      "That fall DiMaggio won the AL MVP. Fifty years later, President George H. W. Bush honored him in the Rose Garden along with Ted Williams, who had hit .406 that same 1941 season."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-03-04-dimaggio-williams-bush.jpg",
+        "alt": "President George H. W. Bush speaks in the White House Rose Garden on July 9, 1991, with Ted Williams (center) and Joe DiMaggio (right)",
+        "credit": "Photo: George H. W. Bush Presidential Library and Museum, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:President_George_H._W._Bush_presents_Presidential_Citations_to_Joe_DiMaggio_and_Ted_Williams.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.mlb.com/news/joe-dimaggio-56-game-hitting-streak",
+        "supports": "streak began May 15, 1941, with a single off White Sox lefty Eddie Smith in a 13–1 loss; .408, 15 HR, 55 RBIs over the 56 games; Yankees rose from fourth place to first; 61 straight games for the 1933 San Francisco Seals (PCL)"
+      },
+      {
+        "url": "https://baseballhall.org/discover/inside-pitch/dimaggio-begins-hitting-streak-with-single",
+        "supports": "May 15, 1941 single off Eddie Smith, Yankees lost 13–1; .408, 15 HR, 55 RBI in the 56 games; Pete Rose’s 44 in 1978 is the closest since; 61 straight PCL games in 1933"
+      },
+      {
+        "url": "https://www.espn.com/blog/statsinfo/post/_/id/121488/by-the-numbers-remembering-joe-dimaggios-hitting-streak",
+        "supports": "streak ran May 15 to July 16, 1941; .408 (91-for-223), 15 HR, 55 RBIs; Rose’s 44-gamer in 1978; 61 straight games for the 1933 Seals"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/joe-dimaggio/",
+        "supports": "56 consecutive games; July 2 broke Keeler’s record with a home run off Red Sox pitcher Dick Newsome; Yankees moved from fourth place to first; PCL record 61 straight games with the Seals"
+      },
+      {
+        "url": "https://baseballhall.org/discover/inside-pitch/dimaggio-breaks-keelers-hit-streak-record",
+        "supports": "July 2, 1941, Yankee Stadium: DiMaggio broke Willie Keeler’s record with a home run off Red Sox pitcher Dick Newsome"
+      },
+      {
+        "url": "https://www.baseball-reference.com/awards/awards_1941.shtml",
+        "supports": "1941 AL MVP: Joe DiMaggio, Ted Williams second"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/d/dimagjo01.shtml",
+        "supports": "born November 25, 1914 (18 in 1933)"
+      },
+      {
+        "url": "https://www.presidency.ucsb.edu/documents/remarks-presenting-presidential-citations-joe-dimaggio-and-ted-williams",
+        "supports": "July 9, 1991, Rose Garden: Bush presents citations to DiMaggio and Williams for their 1941 season 50 years earlier; DiMaggio MVP in ’41; Williams finished at .406"
+      },
+      {
+        "url": "https://www.upi.com/Archives/1991/07/09/Bush-attends-All-Star-game-meets-with-Mulroney/1012679032000/",
+        "supports": "Rose Garden ceremony with presidential citations, marking the 50th anniversary of 1941: DiMaggio’s 56 straight games, Williams’s .406"
+      }
+    ],
+    "notes": "Give-aways from approved days: Jan 6’s question (‘his 56-game hitting streak ended’) and Jan 14’s hint 2 (‘hit safely in 56 straight games’) already print this answer. Not fixable here. Keeler’s number is left out on purpose: the Hall of Fame gives it as 44 in one article and 45 in another (counting games from 1896). DiMaggio’s strikeouts during the streak are left out too (MLB.com says 5, the Hall says 7). Cleveland (Jan 6) and DiMaggio’s uniform number (Mar 23) aren’t mentioned. Hint 2’s ‘61’ is the Seals streak, not a nod to Maris. No embeddable official video of the streak turned up (only fan channels), so the media is a public-domain Bush Library photo of the 1991 anniversary ceremony. Hint 1 avoids saying Rose’s 44 is still the closest since, so no ‘still’ claim is needed."
+  },
+  {
+    "date": "2027-03-05",
+    "level": "Medium",
+    "category": "By the numbers",
+    "question": "In 1961, Mickey Mantle spent the summer chasing Babe Ruth’s record of 60 home runs in a season. Then an infected hip put him in the hospital late in September. How many home runs did he finish with?",
+    "answer": "54",
+    "accept": [
+      "54",
+      "fifty-four",
+      "fifty four"
+    ],
+    "hints": [
+      "It was the most he ever hit in a season.",
+      "It was two more than his 1956 Triple Crown total of 52."
+    ],
+    "choices": [
+      "54",
+      "52",
+      "49",
+      "57"
+    ],
+    "story": [
+      "Mantle hit his 54th on September 23 at Fenway Park. Days later, a shot from a doctor left an abscess on his hip, and he ended up at Lenox Hill Hospital, where it was cut open and drained. He played in only two games of that fall’s World Series.",
+      "His 54 stood as the most ever by a switch-hitter until September 2025, when Seattle catcher Cal Raleigh hit his 55th."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-03-05-mickey-mantle-1954-bowman.jpg",
+        "alt": "Mickey Mantle smiling in a Yankees cap on his 1954 Bowman baseball card",
+        "credit": "Card: Bowman Gum, 1954, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:1954_Bowman_Mickey_Mantle.jpg"
+      },
+      {
+        "type": "youtube",
+        "id": "eCMopvOSry8",
+        "title": "HIST🍑RY! Cal Raleigh passes Mickey Mantle for the most home runs by a switch-hitter in a season! 🔱"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/players/m/mantlmi01.shtml",
+        "supports": "home runs by season: 52 in 1956, 54 in 1961 (his career high; no other season above 52)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/gl.fcgi?id=mantlmi01&t=b&year=1961",
+        "supports": "1961 game log: home run Sept. 23 at Boston, his last of the season; 54 total"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/mickey-mantle/",
+        "supports": "finished 1961 with 54; returned in Boston Sept. 23 and homered for No. 54; a doctor injected him; taken to Lenox Hill Hospital, where doctors lanced and drained the infected wound in his hip; played in only two World Series games"
+      },
+      {
+        "url": "https://grantland.com/features/the-last-boy/",
+        "supports": "54th HR in the 1st inning of the Saturday game in Boston, the most he hit in any season; appointment for a shot on Monday, Sept. 25; abscess near the right hip; admitted to Lenox Hill, abscess incised and left open to drain; played World Series Games 3 and 4"
+      },
+      {
+        "url": "https://www.mlb.com/news/cal-raleigh-passes-mickey-mantle-for-most-homers-by-switch-hitter",
+        "supports": "Sept. 16, 2025: Raleigh’s 55th HR passed the switch-hitter record Mantle set with the 1961 Yankees"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/46286502/raleigh-hits-hrs-no-55-56-tie-mariners-franchise-mark",
+        "supports": "Raleigh’s 55th passed Mantle’s single-season switch-hitter record"
+      },
+      {
+        "url": "https://www.mlb.com/news/cal-raleigh-mickey-mantle-s-switch-hitting-home-run-record",
+        "supports": "Mantle’s 54 for the 1961 Yankees was the switch-hitter record; Raleigh, a catcher, tied it on Sept. 14, 2025"
+      }
+    ],
+    "notes": "Roger Maris (Jun 1), 61, ‘M&M Boys’ (Jun 28), Ford Frick and the asterisk (Jun 3) are all kept out, as the brief asked; the question says only that Mantle chased Ruth’s 60. Mantle’s uniform number (Mar 16) and 536 (Mar 6) aren’t printed. The doctor (Max Jacobson) isn’t named: Grantland names him but SABR doesn’t, and the story doesn’t need it. SABR says he missed 10 of the last 12 games, but B-Ref’s log shows him in 4 of the last 12, so that line is left out. The MLB video is the official channel (oEmbed 200), with the emoji title copied exactly; I couldn’t watch it. The card is from 1954, not 1961, and the alt text says so. Hint 2 leans on the 52 that Jan 4’s story already printed."
+  },
+  {
+    "date": "2027-03-06",
+    "level": "Hard",
+    "category": "By the numbers",
+    "question": "Mickey Mantle announced his retirement on March 1, 1969, ranking third on the all-time home run list. How many career home runs did he hit?",
+    "answer": "536",
+    "accept": [
+      "536",
+      "five hundred thirty-six",
+      "five hundred thirty six",
+      "five hundred and thirty-six",
+      "five thirty-six",
+      "five thirty six"
+    ],
+    "hints": [
+      "Only Babe Ruth and Willie Mays had more at the time. In his final season, 1968, he passed Jimmie Foxx.",
+      "His last two home runs came on back-to-back days that September, and the first of them broke his tie with Foxx at 534."
+    ],
+    "choices": [
+      "536",
+      "534",
+      "521",
+      "512"
+    ],
+    "story": [
+      "Home run 535 came at Detroit on September 19, 1968. With the Tigers up 6–1, Denny McLain, on his way to his 31st win, had catcher Jim Price tell Mantle what was coming, and Mantle hit it into the right-field seats.",
+      "The next day, back at Yankee Stadium, he homered off Boston’s Jim Lonborg. It was the last of his 536."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-03-06-mantle-hall-of-fame-plaque.jpg",
+        "alt": "Mickey Mantle’s plaque at the Baseball Hall of Fame, which begins “Hit 536 home runs”",
+        "credit": "Photo: Beyond My Ken, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:HOF_Mantle_Mickey_plaque.jpg"
+      },
+      {
+        "type": "youtube",
+        "id": "qdl6ABq6E3w",
+        "title": "Mickey Mantle: The Denny McLain Gift Home Run #535"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://baseballhall.org/discover-more/stories/inside-pitch/mickey-mantle-retires",
+        "supports": "retirement press conference March 1, 1969, in Fort Lauderdale; ranked third in career home runs at retirement with 536"
+      },
+      {
+        "url": "https://www.mlb.com/news/mickey-mantle-announces-retirement-1969",
+        "supports": "Mantle announced his retirement in March 1969"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/mickey-mantle/",
+        "supports": "536 home runs ranked third all-time when he retired; tied with Foxx at 534 before the McLain game; McLain threw him ‘batting practice fastballs’ and Mantle hit one into the right-field stands"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/m/mantlmi01.shtml",
+        "supports": "536 career HR; 18 in 1968"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/f/foxxji01.shtml",
+        "supports": "Jimmie Foxx: 534 career HR (wrong choice)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/m/mayswi01.shtml",
+        "supports": "Willie Mays had 587 HR through 1968 (ahead of Mantle at his retirement)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/w/willite01.shtml",
+        "supports": "Ted Williams: 521 career HR (wrong choice)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/m/matheed01.shtml",
+        "supports": "Eddie Mathews: 512 career HR (wrong choice)"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1968/B09190DET1968.htm",
+        "supports": "Sept. 19, 1968 at Detroit: Mantle HR (his 17th of 1968) in the 8th off McLain with the Tigers ahead 6–1; note: ‘Denny McLain told catcher Jim Price to tell Mickey Mantle what pitch is coming’; home run number 535; McLain W (31–5)"
+      },
+      {
+        "url": "https://www.mlb.com/news/stories-about-mickey-mantle/c-142490982",
+        "supports": "Joe Pepitone’s account: in Detroit, McLain had catcher Jim Price tell Mantle he would lay one in; Mantle hit No. 535 to pass Foxx; McLain’s 31-win season"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1968/B09200NYA1968.htm",
+        "supports": "Sept. 20, 1968 at Yankee Stadium vs. Boston: Mantle HR (his 18th and last of 1968) off Jim Lonborg"
+      }
+    ],
+    "notes": "Mantle’s uniform number (Mar 16), his 1961 total (Mar 5), ‘M&M Boys’ (Jun 28) and the 1953 Griffith Stadium homer (Jun 16) are kept out. His 1968 RBI total also happens to be 54, so it isn’t mentioned. SABR’s bio says Mantle and Foxx were ‘tied … for fourth place’ at 534, which doesn’t fit the Hall’s ‘third at retirement’; the hints avoid ranking the tie and just say ‘his tie with Foxx at 534’. Accounts of the McLain at-bat differ in detail (Pepitone says ‘over the roof’, Retrosheet ‘upper deck’, SABR ‘right-field stands’), so the story keeps to what all three agree on. ‘Only Ruth and Mays had more’ follows from ‘third’ plus Mays’s 587 through 1968. The plaque photo shows ‘RUNS, 42’ (a World Series record), a coincidence with Mar 8’s answer. The video is from a fan channel (oEmbed 200), described as Mantle telling the McLain story; I couldn’t watch it, so drop it if you prefer official-only video."
+  },
+  {
+    "date": "2027-03-07",
+    "level": "Stumper",
+    "category": "By the numbers",
+    "question": "Babe Ruth hit 714 home runs in his career. How many of them did he hit as a Yankee?",
+    "answer": "659",
+    "accept": [
+      "659",
+      "six hundred fifty-nine",
+      "six hundred fifty nine",
+      "six hundred and fifty-nine",
+      "six fifty-nine",
+      "six fifty nine"
+    ],
+    "hints": [
+      "He played 15 seasons in pinstripes, 1920 through 1934, and no Yankee has hit more.",
+      "Away from New York, he hit 49 for the Red Sox and 6 for the 1935 Boston Braves."
+    ],
+    "choices": [
+      "659",
+      "665",
+      "708",
+      "649"
+    ],
+    "story": [
+      "Take away the 49 he hit for Boston and the 6 for the Braves, and you get 659. His 700th career homer came in his last Yankees season, at Detroit on July 13, 1934, off Tommy Bridges.",
+      "The final three of his 714 came in one game, at Pittsburgh’s Forbes Field on May 25, 1935. The Braves still lost, 11–7."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-03-07-babe-ruth.jpg",
+        "alt": "Babe Ruth in a Yankees road uniform with a bat on his shoulder, early 1920s",
+        "credit": "Photo: Underwood & Underwood, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth_c1922_by_Underwood_%26_Underwood.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/players/r/ruthba01.shtml",
+        "supports": "team totals: NYY (15 years, 1920–1934) 659 HR, BOS (1914–1919) 49, BSN (1935) 6; career 714"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/july-13-1934-the-babe-bashes-700th-career-home-run/",
+        "supports": "in his 15 years with the Yankees Ruth hit 659 home runs; No. 700 on July 13, 1934, off Tommy Bridges at Navin Field, Detroit; final home run came in an 11–7 Braves loss to the Pirates at Forbes Field"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/babe-ruth/",
+        "supports": "700th career home run July 13 (1934) in Detroit; final three home runs of his career on May 25 (1935) in Pittsburgh; 714 career"
+      },
+      {
+        "url": "https://www.mlb.com/news/home-run-leader-each-mlb-team",
+        "supports": "Yankees’ all-time home run leader: Babe Ruth, 659"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/48873964/mlb-home-run-leaders-mlb-team",
+        "supports": "dated Sept. 25, 2026: New York Yankees leader Babe Ruth, 659 (supports ‘no Yankee has hit more’ as of the end of the 2026 season)"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1934/B07130DET1934.htm",
+        "supports": "July 13, 1934 at Detroit: Ruth homered in the 3rd off Bridges, noted as ‘Ruth’s 700th HR’"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1935/B05250PIT1935.htm",
+        "supports": "May 25, 1935 at Pittsburgh: Ruth 3 HR (1st off Lucas, 3rd and 7th off Bush); Pirates won 11–7"
+      }
+    ],
+    "notes": "Answer verified: B-Ref’s team split shows 659 as a Yankee (49 + 659 + 6 = 714), and SABR, MLB.com and ESPN (Sept 2026) agree. The wrong choices are the classic slip-ups: 665 (forgetting the Braves), 708 (forgetting the Red Sox) and 649. Ruth’s uniform number (Mar 1), 1927’s 110 wins (Mar 28), the Polo Grounds (Apr 1), his first Yankee Stadium homer (Apr 12), ‘the House That Ruth Built’ (Apr 20), ‘Sultan of Swat’ (Jun 7), the called shot and Charlie Root (Jun 26) and Mantle’s total (Mar 6) are all kept out. Lou Gehrig played in the 700th game and Earle Combs scored ahead of the homer, but neither is named. No embeddable official video of the 700th or 714th turned up, so the media is a public-domain early-1920s photo; the Commons description places it at the Polo Grounds, which the alt text leaves out on purpose."
+  },
+  {
+    "date": "2027-03-08",
+    "level": "Easy",
+    "category": "By the numbers",
+    "question": "On September 22, 2013, the Yankees held Mariano Rivera Day and retired his uniform number in a pregame ceremony. What number did he wear?",
+    "answer": "42",
+    "accept": [
+      "42",
+      "forty-two",
+      "forty two"
+    ],
+    "hints": [
+      "MLB had already retired it for every team in 1997, but players who were wearing it then were allowed to keep it.",
+      "Every big-leaguer wears it on April 15, Jackie Robinson Day."
+    ],
+    "choices": [
+      "42",
+      "40",
+      "43",
+      "21"
+    ],
+    "story": [
+      "Rivera was the last of those players. Jackie Robinson’s widow, Rachel, and daughter, Sharon, joined him for the ceremony, and the Yankees gave him a rocking chair made of baseball bats.",
+      "It was his second such chair that year. In July the Twins had given him the “Chair of Broken Dreams,” built from broken bats, some of which Rivera himself had broken."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "6nXM65bMHAg",
+        "title": "Yankees celebrate the career of Mariano Rivera"
+      },
+      {
+        "type": "youtube",
+        "id": "CWjoLO87nyE",
+        "title": "Mariano receives rocking chair from Yankees"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.mlb.com/news/new-york-yankees-retire-mariano-riveras-no-42-on-special-day-in-bronx/c-61380690",
+        "supports": "Sept. 22, 2013 pregame ceremony retiring Rivera’s No. 42; MLB retired 42 in 1997, permitting only players already wearing it to continue, and Rivera was the last; Rachel and Sharon Robinson attended; rocking chair made with baseball bats"
+      },
+      {
+        "url": "https://www.espn.com/new-york/mlb/story/_/id/9708691/new-york-yankees-laud-mariano-rivera-50-minute-ceremony",
+        "supports": "ceremony included retiring Rivera’s No. 42; Mayor Bloomberg declared Sept. 22, 2013, ‘Mariano Rivera Day’; Rachel and Sharon Robinson attended; a chair partly made of bats; Rivera the last player to wear 42"
+      },
+      {
+        "url": "https://www.si.com/mlb/strike-zone/2013/09/22/yankees-honor-mariano-rivera",
+        "supports": "Yankees gave him a rocking chair made of baseball bats; he had received a similar chair from the Twins earlier that year; Rachel and Sharon Robinson there"
+      },
+      {
+        "url": "https://www.mlb.com/news/mariano-rivera-is-last-player-to-wear-no-42-c303033550",
+        "supports": "MLB retired No. 42 for Jackie Robinson on April 15, 1997; Rivera the last player to wear it"
+      },
+      {
+        "url": "https://www.mlb.com/news/yankees-retired-numbers-c300027600",
+        "supports": "No. 42 retired April 15, 1997 by MLB; Yankees recognized Rivera on Sept. 22, 2013"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/uniform-numbers.shtml",
+        "supports": "Mariano Rivera wore No. 42 for the Yankees, 1995–2013 (retired)"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/48498454/mlb-honors-jackie-robinson-legacy-79th-anniversary-debut",
+        "supports": "April 15, 2026: every MLB player, coach and umpire wore No. 42"
+      },
+      {
+        "url": "https://www.mlb.com/news/tribute-of-wearing-no-42-began-in-2007-with-reds-ken-griffey-jr/c-118540216",
+        "supports": "the No. 42 tribute began in 2007; a couple of years later every player on every club wore 42 for the day"
+      },
+      {
+        "url": "https://www.mlb.com/news/twins-present-mariano-rivera-with-specially-crafted-chair/c-52490792",
+        "supports": "July 2, 2013: the Twins’ ‘Chair of Broken Dreams,’ a rocking chair built from broken bats; Gardenhire said most of the bats were broken by Rivera himself"
+      },
+      {
+        "url": "https://www.cbssports.com/mlb/news/photo-twins-give-mariano-rivera-excellent-parting-gift/",
+        "supports": "Twins gave Rivera a ‘Chair of Broken Dreams’ made of broken bats, including some Rivera himself had broken"
+      }
+    ],
+    "notes": "Jan 12’s story already says Rivera was the last player to wear No. 42 as his own number, so this day takes a different angle (the Sept. 22, 2013 ceremony) and doesn’t lean on that line. Kept out: Monument Park (Apr 6 answer, so MLB’s ‘Rivera’s No. 42 unveiled in Monument Park’ video was skipped), ‘Enter Sandman’ and Metallica (May 11), the cutter (May 12), 652 saves (Mar 10), Jeter’s number (Mar 9). MLB.com’s retired-numbers list words it as MLB retiring 42 in 1997 and the Yankees ‘recognizing’ Rivera in 2013, while MLB.com’s game story and ESPN both say the Yankees retired his No. 42 that day; the question follows the latter. Both videos are MLB’s official channel (oEmbed 200); I couldn’t watch them. The Twins chair: MLB.com says ‘most’ of the bats were broken by Rivera and CBS says ‘some’, so the story says ‘some’."
+  }
+]

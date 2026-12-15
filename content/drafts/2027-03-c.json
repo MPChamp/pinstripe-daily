@@ -92,7 +92,7 @@
   ],
   "hints": [
    "Their most recent came in 2024, when Juan Soto’s three-run homer in the 10th inning won Game 5 of the ALCS in Cleveland.",
-   "Before 2024, their last pennant had come in 2009, and that one was their 40th."
+   "Their pennant before that one came 15 years earlier, and it was their 40th."
   ],
   "choices": [
    "41",
@@ -102,7 +102,7 @@
   ],
   "story": [
    "The first came in 1921, Babe Ruth’s second season in New York, and the Yankees lost that World Series to the Giants. From 1949 through 1964 they won 14 pennants in 16 seasons, including five in a row twice: 1949–53 and 1960–64.",
-   "The 2024 pennant ended a 15-year wait. Giancarlo Stanton homered four times against Cleveland and was named ALCS MVP, but the Dodgers beat the Yankees in the World Series in five games."
+   "In that 2024 ALCS, Giancarlo Stanton homered four times against Cleveland and was named MVP. But the Dodgers beat the Yankees in the World Series in five games."
   ],
   "media": [
    {
@@ -145,7 +145,76 @@
     "supports": "Ruth’s first Yankees season was 1920, so 1921 was his second"
    }
   ],
-  "notes": "Verified with current sources: 2024 AL pennant = Yankees (their 41st, per MLB.com, ESPN, B-R and Baseball Almanac); 2025 = Toronto (beat Seattle in 7); 2026 = Tampa Bay (beat Cleveland in 6). The Yankees lost in the ALDS in both 2025 and 2026 (B-R). So the count through 2026 is 41, and the answer stays 41. ‘Through the 2026 season’ keeps the question true all through 2027. The 27 titles (Mar 11) are kept out: hint 2 uses 40 for the 2009 pennant, and the story names no title count. ‘14 pennants in 16 seasons’ and the two five-pennant runs come from the year lists on B-R and Baseball Almanac (1949–53, 1955–58, 1960–64)."
+  "notes": "Verified with current sources: 2024 AL pennant = Yankees (their 41st, per MLB.com, ESPN, B-R and Baseball Almanac); 2025 = Toronto (beat Seattle in 7); 2026 = Tampa Bay (beat Cleveland in 6). The Yankees lost in the ALDS in both 2025 and 2026 (B-R). So the count through 2026 is 41, and the answer stays 41. ‘Through the 2026 season’ keeps the question true all through 2027. The 27 titles (Mar 11) are kept out: hint 2 uses 40 for the previous pennant, and the story names no title count. The year 2009 is kept out of the hints and story (it’s the Apr 5 answer, the year the new Stadium opened), so hint 2 says ‘15 years earlier’ instead. ‘14 pennants in 16 seasons’ and the two five-pennant runs come from the year lists on B-R and Baseball Almanac (1949–53, 1955–58, 1960–64)."
+ },
+ {
+  "date": "2027-03-19",
+  "level": "Medium",
+  "category": "By the numbers",
+  "question": "Joe McCarthy managed the Yankees from 1931 until he resigned early in the 1946 season. How many World Series did his Yankees teams win?",
+  "answer": "7",
+  "accept": [
+   "7",
+   "seven"
+  ],
+  "hints": [
+   "His teams won four in a row, from 1936 through 1939.",
+   "His total ties Casey Stengel’s for the most World Series titles by any manager."
+  ],
+  "choices": [
+   "7",
+   "5",
+   "6",
+   "8"
+  ],
+  "story": [
+   "McCarthy’s Yankees won it all in 1932, 1936, 1937, 1938, 1939, 1941 and 1943, and they won eight pennants in all. The first title came against the Cubs, who had replaced him with Rogers Hornsby late in the 1930 season.",
+   "McCarthy never played in the majors; he spent 15 years as a minor league infielder. His 1,460 wins are the most by any Yankees manager."
+  ],
+  "media": [
+   {
+    "type": "image",
+    "src": "media/2027-03-19-joe-mccarthy.jpg",
+    "alt": "Yankees manager Joe McCarthy, in pinstripes, shaking hands with Giants manager Bill Terry before the 1937 All-Star Game in Washington",
+    "credit": "Photo: Harris & Ewing, 1937, Library of Congress (no known restrictions), public domain, via Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:1937_All-Star_managers.jpg"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://baseballhall.org/hall-of-famers/mccarthy-joe",
+    "supports": "managed the Yankees 1931–46, retiring two months into 1946; eight AL pennants; four straight titles 1936–39; tied with Casey Stengel for the most World Series titles as a manager, with seven; never played in the majors, 15 years as a minor league infielder; Yankees franchise record 1,460 wins; managed the Cubs 1926–30"
+   },
+   {
+    "url": "https://sabr.org/bioproj/person/joe-mccarthy/",
+    "supports": "from 1932 to 1943 his teams won eight pennants and seven World Series; 1932 was his first World Series winner, against the Cubs; Cubs did not bring him back after 1930 and replaced him with Hornsby; never reached the majors as a player; resigned by telegram May 26, 1946"
+   },
+   {
+    "url": "https://www.baseball-reference.com/managers/mccarjo99.shtml",
+    "supports": "New York Yankees, 16 years, 1,460–867, 8 pennants and 7 World Series titles; career 9 pennants, 7 titles"
+   },
+   {
+    "url": "https://www.baseball-reference.com/teams/NYY/",
+    "supports": "Yankees won the World Series in 1932, 1936, 1937, 1938, 1939, 1941 and 1943 (and lost in 1942)"
+   },
+   {
+    "url": "https://www.baseball-reference.com/teams/NYY/managers.shtml",
+    "supports": "Yankees managers by wins: McCarthy 1,460, Torre 1,173, Stengel 1,149, Huggins 1,067, Boone 790 (2018–2026)"
+   },
+   {
+    "url": "https://www.baseball-reference.com/teams/CHC/1930.shtml",
+    "supports": "1930 Cubs managers: Joe McCarthy (86-64-2) and Rogers Hornsby (4-0)"
+   },
+   {
+    "url": "https://www.baseball-almanac.com/teams/yank.shtml",
+    "supports": "World Championships list: 1932 vs. Chicago, 1936 and 1937 vs. New York, 1938 vs. Chicago, 1939 vs. Cincinnati, 1941 vs. Brooklyn, 1943 vs. St. Louis; Stengel’s seven titles (1949–53, 1956, 1958)"
+   },
+   {
+    "url": "https://www.loc.gov/pictures/item/hec2009009685/",
+    "supports": "photo: ‘Rival All-Star managers’ Joe McCarthy and Bill Terry before the 1937 game at Griffith Stadium, July 7, 1937; no known restrictions"
+   }
+  ],
+  "notes": "Media: an earlier copy of 2027-03-19-joe-mccarthy.jpg (an Arlington Cemetery crop whose people I couldn’t identify for certain) was swapped for this 1937 All-Star photo, where McCarthy is clearly identified by the Library of Congress caption. Hint 2’s ‘ties … for the most’ is current as of Dec 2026: the Hall of Fame says McCarthy and Stengel share the record with seven, and no active manager is close (Dave Roberts has three). I dropped the Hall’s ‘highest winning percentage in history’ (.615) because by my own count from his season records Dave Roberts’ career mark is now about .62, so the claim may no longer be literally true (I didn’t confirm Roberts’ figure with a second source; it’s simply left out). The 1932 Series is told without the ‘called shot’ (Jun 26, Charlie Root). 8 is a deliberate wrong choice (his Yankees pennant total). Stengel’s number (Mar 21) and the pennant count (Mar 18) are kept out."
  },
  {
   "date": "2027-03-20",
@@ -215,8 +284,352 @@
    {
     "url": "https://www.baseball-reference.com/players/m/matsuhi01.shtml",
     "supports": "games: 163 in 2003, 162 in 2004, 162 in 2005 (163+162+162+31 = 518)"
+   },
+   {
+    "url": "https://www.baseball-reference.com/teams/NYY/2003.shtml",
+    "supports": "2003 Yankees went 101-61-1 (163 games, including a Sept. 18 tie with Baltimore)"
+   },
+   {
+    "url": "https://www.baseball-reference.com/teams/NYY/2006-schedule-scores.shtml",
+    "supports": "May 11, 2006 vs. Boston (L 3–5) was the Yankees’ 32nd game, so the streak covered the first 31 games of 2006"
    }
   ],
   "notes": "518 vs. 519: Matsui started the May 11 game (B-R counts it as a game played, and Wikipedia says 519), but by rule the streak needs a half inning on defense or a completed plate appearance, so the streak is 518 in every contemporary report (AP, CNN) and in Guinness. The question asks how many games the streak reached, so 518. Hint 1 is framed historically (‘broke Banks’s record’) because I couldn’t fully confirm no one has passed 518 since; Guinness still lists Matsui. Gehrig’s 2,130 (Mar 3) is kept out of the story even though the AP story mentions it. Hint 2 is deliberately arithmetic (163+162+162+31). The statement is paraphrased, not quoted, since I could only read one copy of its wording."
+ },
+ {
+  "date": "2027-03-21",
+  "level": "Stumper",
+  "category": "Name the number",
+  "question": "Casey Stengel managed the Yankees from 1949 through 1960. What uniform number did he wear, which the Yankees retired in 1970?",
+  "answer": "37",
+  "accept": [
+   "37",
+   "thirty-seven",
+   "thirty seven"
+  ],
+  "hints": [
+   "The Mets retired the same number for him in 1965, the first number they ever retired.",
+   "It’s an odd number in the 30s."
+  ],
+  "choices": [
+   "37",
+   "33",
+   "35",
+   "39"
+  ],
+  "story": [
+   "The Yankees retired it on August 8, 1970, a decade after they let Stengel go following the 1960 World Series, citing his age.",
+   "He had managed the Mets from their first season, 1962, until a broken hip ended his managing career in the summer of 1965. He was elected to the Hall of Fame the next year."
+  ],
+  "media": [
+   {
+    "type": "youtube",
+    "id": "Hb9CYMkhyok",
+    "title": "Remembering the legendary career of longtime Yankees manager Casey Stengel | SNY"
+   },
+   {
+    "type": "image",
+    "src": "media/2027-03-21-stengel-hof-plaque.jpg",
+    "alt": "Casey Stengel’s plaque at the Baseball Hall of Fame in Cooperstown, showing him in a Yankees cap",
+    "credit": "Photo: R Parlate (en.wikipedia), public domain, via Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:HOF_Stengel_Casey_plaque.jpg"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/yankees-retired-numbers-c300027600",
+    "supports": "Casey Stengel, Manager, No. 37, number retired Aug. 8, 1970; 10 pennants in 12 years, 1949–60"
+   },
+   {
+    "url": "https://www.yankeenumbers.com/retired.asp",
+    "supports": "No. 37, Casey Stengel, retired August 8th, 1970"
+   },
+   {
+    "url": "https://www.yankeenumbers.com/playerslist.asp?x_Number=37&z_Number==,,&order=Year",
+    "supports": "Stengel listed in No. 37 as manager every season 1949–1960"
+   },
+   {
+    "url": "https://www.mlb.com/yankees/history/retired-numbers",
+    "supports": "Casey Stengel #37, number retired in 1970"
+   },
+   {
+    "url": "https://www.mlb.com/mets/history/retired-numbers",
+    "supports": "hint 1: ‘Casey Stengel’s number 37 was retired on September 2, 1965’; first manager in club history; the club’s other retired numbers date from 1973 on, so 37 was the first"
+   },
+   {
+    "url": "https://www.mlb.com/news/mets-retired-numbers-c299864878",
+    "supports": "Mets: Casey Stengel, Manager, No. 37, retired Sept. 2, 1965; the Mets’ inaugural skipper"
+   },
+   {
+    "url": "https://www.amazinavenue.com/2012/9/2/3286878/this-date-in-mets-history-september-2-stengels-number-retired-no",
+    "supports": "Mets retired Stengel’s number Sept. 2, 1965; he managed the Mets from their inception until mid-1965, when a broken hip ended it"
+   },
+   {
+    "url": "https://baseballhall.org/hall-of-famers/stengel-casey",
+    "supports": "the Yankees dismissed Stengel after losing the 1960 World Series, citing his advancing age; managed the expansion Mets from 1962; retired in 1965; elected to the Hall of Fame in 1966"
+   },
+   {
+    "url": "https://sabr.org/bioproj/person/casey-stengel/",
+    "supports": "released after the 1960 World Series; broke his hip after the July 24, 1965 old-timers’ game, then retired; elected to the Hall of Fame in 1966; in August 1970 the Yankees retired his No. 37"
+   }
+  ],
+  "notes": "Hint 2 leaves five odd numbers (31–39); the choices are four of them. Stengel’s seven titles are kept out of the text because Mar 19’s answer is McCarthy’s 7 (the plaque photo does show ‘7 World Series’, but Mar 19 is already past by then). Jun 27’s angle (his 1923 World Series homers) and Jan 20’s Ebbets Field story are avoided. I left out ‘Old-Timers’ Day’ for the 1970 ceremony (only a fan upload’s description says so) and Bucky Harris wearing 37 before him (yankeenumbers only). I also left out his age in 1960, because SABR gives his birth year as 1890 and MLB.com as 1889. The SNY clip is from the Mets’ own network; its description says it covers the Yankees retiring No. 37. Plaque photo is the uploader’s own work, released to the public domain."
+ },
+ {
+  "date": "2027-03-22",
+  "level": "Easy",
+  "category": "Name the number",
+  "question": "What uniform number has Aaron Judge worn for the Yankees since his big league debut in 2016?",
+  "answer": "99",
+  "accept": [
+   "99",
+   "ninety-nine",
+   "ninety nine"
+  ],
+  "hints": [
+   "Hockey great Wayne Gretzky made the same number famous.",
+   "It’s the highest two-digit number."
+  ],
+  "choices": [
+   "99",
+   "88",
+   "98",
+   "77"
+  ],
+  "story": [
+   "Judge debuted on August 13, 2016, against Tampa Bay at Yankee Stadium. Tyler Austin homered in his first big league at-bat, and Judge, batting next, homered in his. No two teammates had ever homered in their first at-bats in the same game.",
+   "The first big leaguer ever to wear 99 was a Yankee: Charlie Keller, in 1952, his last season. Reliever Brian Bruney wore it for part of one season, and Judge was next."
+  ],
+  "media": [
+   {
+    "type": "youtube",
+    "id": "Bec7Lxhwhk8",
+    "title": "TB@NYY: Austin, Judge go back-to-back with 1st homers"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.baseball-reference.com/players/j/judgeaa01.shtml",
+    "supports": "uniform number 99 for the 2016–2026 Yankees"
+   },
+   {
+    "url": "https://www.yankeenumbers.com/playerslist.asp?x_Number=99&z_Number==,,&order=Year",
+    "supports": "No. 99 for the Yankees: Charlie Keller 1952, Brian Bruney 2009, Aaron Judge 2016–2026"
+   },
+   {
+    "url": "https://www.baseball-reference.com/friv/numbers.cgi?number=99",
+    "supports": "every MLB player to wear 99: Keller (1952 Yankees) is the earliest, next is Willie Crawford (1977); Yankees wearers are Keller (1952), Bruney (2009) and Judge (2016–26)"
+   },
+   {
+    "url": "https://www.si.com/mlb/2017/08/01/why-does-aaron-judge-wear-number-99-jersey-yankees",
+    "supports": "Charlie Keller wore 99 in 1952 and was the first player in MLB history to wear it; Brian Bruney was the last Yankee to wear it before Judge"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/k/kellech01.shtml",
+    "supports": "Keller wore 28 and 99 for the 1952 Yankees, his final season"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/b/brunebr01.shtml",
+    "supports": "Bruney wore 38 and 99 for the 2009 Yankees"
+   },
+   {
+    "url": "https://sabr.org/gamesproj/game/august-13-2016-tyler-austin-and-aaron-judge-hit-back-to-back-homers-in-first-major-league-at-bats/",
+    "supports": "Aug. 13, 2016 at Yankee Stadium vs. Tampa Bay: Austin and Judge homered back-to-back off Matt Andriese in their first big league at-bats; ‘No two players on the same team ever had hit home runs in their first major-league at-bats in the same game’; Yankees won 8–4"
+   },
+   {
+    "url": "https://www.espn.com/mlb/story/_/id/17294055/new-york-yankees-rookies-tyler-austin-aaron-judge-first-pair-hit-consecutive-homers-first-career-plate-appearances",
+    "supports": "Austin and Judge the first pair to hit back-to-back homers in their first career plate appearances"
+   },
+   {
+    "url": "https://www.nhl.com/news/nhl-s-who-wore-it-best-jersey-numbers-99-81-316921746",
+    "supports": "hint 1: No. 99 is Wayne Gretzky’s, retired throughout the NHL"
+   },
+   {
+    "url": "https://www.newson6.com/story/5e3686072f69d76f6209b98b/nhl-retires-gretzkys-no-99",
+    "supports": "hint 1: NHL retires Gretzky’s No. 99 (2000)"
+   }
+  ],
+  "notes": "I left out the popular story that the Yankees simply handed Judge 99 in spring training 2016 and that he had wanted another number: only SI was a reliable source for it, and the number he wanted is Reggie’s 44 (Mar 15). No 62 (Mar 30) or 52 (Jun 14), and Bruney’s year (2009, the Apr 5 answer) is left out; B-R and yankeenumbers show nobody else wore 99 between Bruney and Judge. ‘No two teammates had ever homered in their first at-bats in the same game’ is SABR’s and ESPN’s (Elias) claim from 2016, framed in the past. Wrong choices 88, 98 and 77 are numbers Judge never wore (B-R)."
+ },
+ {
+  "date": "2027-03-23",
+  "level": "Easy",
+  "category": "Name the number",
+  "question": "What uniform number did the Yankees retire in 1952 to honor Joe DiMaggio?",
+  "answer": "5",
+  "accept": [
+   "5",
+   "five"
+  ],
+  "hints": [
+   "Brooks Robinson and Johnny Bench wore the same number.",
+   "It’s one higher than Lou Gehrig’s number."
+  ],
+  "choices": [
+   "5",
+   "6",
+   "8",
+   "10"
+  ],
+  "story": [
+   "DiMaggio actually wore 9 as a rookie in 1936. He switched to 5 the next season, taking over from shortstop Frank Crosetti, who had worn it from 1932 through 1936.",
+   "While DiMaggio was in the service from 1943 through 1945, first baseman Nick Etten wore 5. DiMaggio got it back in 1946, retired after the 1951 season, and the Yankees retired the number the following April."
+  ],
+  "media": [
+   {
+    "type": "image",
+    "src": "media/2027-03-23-joe-dimaggio-1937.jpg",
+    "alt": "A young Joe DiMaggio in Yankees pinstripes with fellow American League All-Stars in Washington, 1937",
+    "credit": "Photo: Harris & Ewing, 1937, Library of Congress, public domain, via Wikimedia Commons (cropped)",
+    "page": "https://commons.wikimedia.org/wiki/File:DiMaggio_cropped.jpg"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/yankees-retired-numbers-c300027600",
+    "supports": "Joe DiMaggio, CF, No. 5, number retired April 18, 1952; Lou Gehrig No. 4 (hint 2); Torre No. 6, Dickey/Berra No. 8, Rizzuto No. 10"
+   },
+   {
+    "url": "https://www.yankeenumbers.com/retired.asp",
+    "supports": "No. 5, Joe DiMaggio, retired April 18th, 1952"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/d/dimagjo01.shtml",
+    "supports": "uniform numbers: 9 in 1936, 5 in 1937–1951; no seasons 1943–45; last season 1951"
+   },
+   {
+    "url": "https://www.yankeenumbers.com/playerslist.asp?x_Number=5&z_Number==,,&order=Year",
+    "supports": "No. 5 year by year: Crosetti 1932–36, DiMaggio 1937–42, Nick Etten 1943–45, DiMaggio 1946–51"
+   },
+   {
+    "url": "https://www.yankeenumbers.com/playerslist.asp?x_Number=9&z_Number==,,&order=Year",
+    "supports": "DiMaggio wore No. 9 in 1936"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/c/crosefr01.shtml",
+    "supports": "Crosetti wore 5 for the 1932–1936 Yankees, then switched numbers in 1937"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/e/ettenni01.shtml",
+    "supports": "Nick Etten, first baseman, wore 5 for the 1943–1945 Yankees"
+   },
+   {
+    "url": "https://sabr.org/bioproj/person/joe-dimaggio/",
+    "supports": "rookie in 1936; enlisted in the Army Air Force Feb. 17, 1943, discharged Sept. 1945; announced his retirement Dec. 11, 1951, after the 1951 season"
+   },
+   {
+    "url": "https://baseballhall.org/hall-of-famers/dimaggio-joe",
+    "supports": "career with the Yankees 1936–1942 and again after the war (no 1943–45 seasons)"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/r/robinbr01.shtml",
+    "supports": "hint 1: Brooks Robinson wore 5 for the 1957–1977 Orioles"
+   },
+   {
+    "url": "https://www.mlb.com/orioles/history/retired-numbers",
+    "supports": "hint 1: Orioles retired numbers: Brooks Robinson #5"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/b/benchjo01.shtml",
+    "supports": "hint 1: Johnny Bench wore 5 for the 1967–1983 Reds"
+   },
+   {
+    "url": "https://www.mlb.com/reds/history/records-stats-awards/retired-numbers",
+    "supports": "hint 1: Reds retired No. 5 for Johnny Bench (1984)"
+   }
+  ],
+  "notes": "Story prints 9 as DiMaggio’s rookie number. 9 is the Mar 17 answer, but in a different role (Maris’s number), and Mar 17 is already played by then. Hint 2 points to Gehrig’s number without printing it (Mar 2’s answer is 4). No 56 (Mar 4). Crosetti’s later numbers (1 and 2, both March answers) are left out. ‘In the service’ is used instead of naming the branch: SABR says Army Air Force; I didn’t find a second source with the branch. Photo is a Library of Congress Harris & Ewing negative (digital ID hec.22989), cropped on Commons from a 1937 All-Star group shot; it shows DiMaggio in 1937, his first season in No. 5. It’s small (563×868), so I didn’t resize it."
+ },
+ {
+  "date": "2027-03-24",
+  "level": "Medium",
+  "category": "Name the number",
+  "question": "In August 2015, the Yankees retired catcher Jorge Posada’s uniform number. What number was it?",
+  "answer": "20",
+  "accept": [
+   "20",
+   "twenty"
+  ],
+  "hints": [
+   "Mike Schmidt and Frank Robinson also wore it.",
+   "It’s exactly twice Phil Rizzuto’s retired number."
+  ],
+  "choices": [
+   "20",
+   "24",
+   "26",
+   "29"
+  ],
+  "story": [
+   "Posada wore four other numbers in his first three seasons, 1995 through 1997, before 20 stuck. Years earlier, Bucky Dent had worn it, from 1977 through 1982.",
+   "At the ceremony on August 22, 2015, with Derek Jeter, Mariano Rivera and Andy Pettitte on hand, Posada joined Bill Dickey, Yogi Berra, Elston Howard and Thurman Munson as Yankees catchers with retired numbers."
+  ],
+  "media": [
+   {
+    "type": "youtube",
+    "id": "TIupUwhf7QE",
+    "title": "Jorge Posada Day"
+   },
+   {
+    "type": "youtube",
+    "id": "7ORb_yYcUHA",
+    "title": "Jorge Posada unveils his plaque"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/yankees-retired-numbers-c300027600",
+    "supports": "Jorge Posada, C, No. 20, retired Aug. 22, 2015; other catchers with retired numbers: Dickey (8), Berra (8), Munson (15), Howard (32); Rizzuto No. 10 (hint 2)"
+   },
+   {
+    "url": "https://www.yankeenumbers.com/retired.asp",
+    "supports": "No. 20 retired for Posada Aug. 22, 2015; No. 10 for Rizzuto"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/p/posadjo01.shtml",
+    "supports": "Posada’s numbers: 62 (1995), 41 and 55 (1996), 22 and 20 (1997), 20 (1997–2011)"
+   },
+   {
+    "url": "https://www.yankeenumbers.com/playerslist.asp?psearchtype=AND&psearch=Jorge+Posada",
+    "supports": "same: 62 in 1995, 41 and 55 in 1996, 20 and 22 in 1997, 20 from 1998 through 2011"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/d/dentbu01.shtml",
+    "supports": "Bucky Dent wore 20 for the 1977–1982 Yankees"
+   },
+   {
+    "url": "https://www.yankeenumbers.com/playerslist.asp?x_Number=20&z_Number==,,&order=Year",
+    "supports": "No. 20 year by year: Bucky Dent 1977–82, … Posada 1997–2011"
+   },
+   {
+    "url": "https://www.espn.com/new-york/mlb/story/_/id/13488932/jorge-posada-number-retired-new-york-yankees",
+    "supports": "Aug. 22, 2015 ceremony before the game with Cleveland; No. 20 retired and plaque unveiled; Jeter, Rivera, Pettitte, Bernie Williams and Tino Martinez attended"
+   },
+   {
+    "url": "https://www.mlb.com/news/jorge-posadas-no-20-retired-by-yankees/c-144682764",
+    "supports": "No. 20 retired and plaque unveiled before a 6–2 win over the Indians; Jeter, Torre, Pettitte, Matsui, Rivera and Diana Munson there; ‘The catcher now joins the ranks of people he once idolized: Berra, Munson, Bill Dickey, Elston Howard’"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/s/schmimi01.shtml",
+    "supports": "hint 1: Mike Schmidt wore 20 for the 1973–1989 Phillies"
+   },
+   {
+    "url": "https://www.mlb.com/phillies/history/records-stats-awards/retired-numbers",
+    "supports": "hint 1: Phillies retired No. 20 for Mike Schmidt"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/r/robinfr02.shtml",
+    "supports": "hint 1: Frank Robinson wore 20 with the Reds, Orioles, Angels and Indians"
+   },
+   {
+    "url": "https://www.mlb.com/orioles/history/retired-numbers",
+    "supports": "hint 1: Orioles retired numbers: Frank Robinson #20"
+   },
+   {
+    "url": "https://www.baseball-reference.com/players/r/rizzuph01.shtml",
+    "supports": "hint 2: Rizzuto wore 10 for the 1941–1956 Yankees"
+   }
+  ],
+  "notes": "Posada’s early numbers are counted but not printed, because two of them are March answers in other roles (41 is Mar 18; 62 is Mar 30). Wrong choices avoid every number he wore. ‘Years earlier, Bucky Dent had worn it’ avoids saying Dent was his immediate predecessor (Mike Stanley wore 20 from 1992 to 1995). MLB.com says Stanley wanted Posada to have No. 20, but I found no second source, so it’s out. Only Jeter, Rivera and Pettitte are named at the ceremony because they’re the three both ESPN and MLB.com list. Posada borrowed DiMaggio’s ‘thank the Good Lord for making me a Yankee’ line in his speech; it’s left out because that quote is the Apr 26 angle. Feb 15 kept 20 out of its hints and story."
  }
 ]

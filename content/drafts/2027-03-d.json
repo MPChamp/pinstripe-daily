@@ -1,0 +1,547 @@
+[
+  {
+    "date": "2027-03-25",
+    "level": "Medium",
+    "category": "By the numbers",
+    "question": "On August 3, 1979, the day after Thurman Munson died in a plane crash, the Yankees took the field for a pregame tribute and left the catcher’s spot empty. What uniform number did Munson wear, a number the Yankees retired in his honor?",
+    "answer": "15",
+    "accept": [
+      "15",
+      "fifteen"
+    ],
+    "hints": [
+      "He wore it in all 11 of his seasons, from his 1969 debut through 1979.",
+      "It’s an odd number in the teens."
+    ],
+    "choices": [
+      "15",
+      "13",
+      "17",
+      "19"
+    ],
+    "story": [
+      "That Friday the Yankees opened a series with Baltimore at the Stadium. During the tribute, backup catcher Jerry Narron waited by the dugout while 51,151 fans gave their captain a long standing ovation. Then Narron took his place behind the plate, and the Orioles won 1–0.",
+      "The Yankees retired No. 15, and a plaque in Munson’s honor went up at the Stadium. In 2025, Kent State, where he was an All-American catcher in 1968, unveiled a bronze statue of him at its ballpark."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "XA3PR_w-FeY",
+        "title": "Yankees honor Thurman Munson during pregame"
+      },
+      {
+        "type": "image",
+        "src": "media/2027-03-25-munson-15.jpg",
+        "alt": "Graphic of Thurman Munson’s retired No. 15 as displayed at Yankee Stadium: a navy 15 on a pinstriped circle",
+        "credit": "Image: Greenreaper13, CC BY-SA 3.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:ThurmanMunson15.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sabr.org/gamesproj/game/august-3-1979-somebodys-missing-heartbroken-yankees-play-first-game-after-thurman-munsons-death/",
+        "supports": "first game after Munson’s death, Aug. 3, 1979, vs. Orioles; as the Yankees took the field, catcher Jerry Narron stayed in the dugout; crowd of 51,151 stood and applauded (eight minutes, per SABR); Narron then took his place behind the plate; Baltimore won 1–0"
+      },
+      {
+        "url": "https://www.espn.com/mlb/news/2002/0623/1398130.html",
+        "supports": "Friday, Aug. 3, 1979, vs. Baltimore at Yankee Stadium; the spot behind the plate was left empty as a tribute; Narron stood on the dugout steps; about eight minutes of applause (Narron recalled 15–20)"
+      },
+      {
+        "url": "https://www.audacy.com/wfan/articles/feature-article/jerry-narron-had-unenviable-task-replacing-thurman-munson-day-after-tragedy",
+        "supports": "no catcher on the field during the tribute; Narron waited in front of the first-base dugout; more than 51,000 fans; Orioles won 1–0"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1979/B08030NYA1979.htm",
+        "supports": "box score: Friday, Aug. 3, 1979, Orioles 1, Yankees 0 at Yankee Stadium; attendance 51,151; Narron started at catcher"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/m/munsoth01.shtml",
+        "supports": "uniform No. 15 (only number listed); debut Aug. 8, 1969; 11 seasons; died Aug. 2, 1979"
+      },
+      {
+        "url": "https://www.yankeenumbers.com/playersview.asp?key=1753",
+        "supports": "Munson wore No. 15 every season, 1969 through 1979"
+      },
+      {
+        "url": "https://www.yankeenumbers.com/retired.asp",
+        "supports": "No. 15 retired for Thurman Munson (dated Sept. 20, 1980, there)"
+      },
+      {
+        "url": "https://www.kent.edu/today/news/kent-state-unveils-statue-thurman-munson",
+        "supports": "after his death the Yankees retired his No. 15 and dedicated a plaque to him in Monument Park; 11-year career; All-American catcher at Kent State in 1968; statue dedicated at Schoonover Stadium (posted Sept. 27, 2025)"
+      },
+      {
+        "url": "https://www.kent.edu/magazine/issue/2025/10/captain-comes-home",
+        "supports": "the Yankees retired No. 15; All-American catcher in 1968 when he hit .413; bronze statue unveiled at Schoonover Stadium in late September 2025"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/thurman-munson/",
+        "supports": "wore No. 15; a plaque with his image was mounted in Monument Park at Yankee Stadium"
+      }
+    ],
+    "notes": "Give-away from an earlier day: the approved Jan 13 hint already says Munson ‘wore No. 15,’ so the dad saw this number in that role in January. Nothing I can change here, but flagging it. Retirement date: sources disagree (MLB.com and Kent State say the Yankees retired No. 15 immediately/Aug. 3, 1979; yankeenumbers.com dates it Sept. 20, 1980, likely the plaque day), so the question and story say only that it was retired in his honor. Length of the ovation also differs (SABR and ESPN say about eight minutes, Narron recalled 15–20, an MLB piece quotes him saying ‘a couple of minutes’), so the story says ‘long.’ Cardinal Cooke’s prayer and Robert Merrill’s song are left out: only SABR had them. SABR says Munson got No. 15 because it was his college number, but I couldn’t find a second reliable source, so it’s out. I left Bob Sheppard (Apr 18), Monument Park (Apr 6) and Bobby Murcer (Jun 10) out of the text on purpose; the image alt text avoids it too. Wrong choices: B-Ref and yankeenumbers list only No. 15 for Munson. Video is the official MLB channel (oEmbed 200). The image is a CC BY-SA graphic of the retired-number disc, not a photo; every Munson playing photo on Commons is a team or newspaper photo."
+  },
+  {
+    "date": "2027-03-26",
+    "level": "Medium",
+    "category": "By the numbers",
+    "question": "In 1974, the year Whitey Ford went into the Hall of Fame along with Mickey Mantle, the Yankees retired Ford’s uniform number. What number was it?",
+    "answer": "16",
+    "accept": [
+      "16",
+      "sixteen"
+    ],
+    "hints": [
+      "Ford was back with the Yankees that season as their pitching coach.",
+      "It’s one higher than Thurman Munson’s retired number."
+    ],
+    "choices": [
+      "16",
+      "14",
+      "17",
+      "19"
+    ],
+    "story": [
+      "Ford returned as the Yankees’ pitching coach in 1974, and that summer he and his longtime teammate Mantle went into the Hall of Fame together. Mantle was elected on his first try; Ford made it in his second year on the ballot.",
+      "No. 16 wasn’t his first Yankees number. As a rookie in 1950, when he went 9–1, he wore other numbers, including No. 19."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-03-26-ford-16.jpg",
+        "alt": "Graphic of Whitey Ford’s retired No. 16 as displayed at Yankee Stadium: a navy 16 on a pinstriped circle",
+        "credit": "Image: Greenreaper13, CC BY-SA 3.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:WhiteyFord16.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sabr.org/bioproj/person/whitey-ford/",
+        "supports": "in 1974 the Yankees brought Ford back as pitching coach; that year the club retired his No. 16; elected to the Hall of Fame that year along with his old pal Mickey Mantle; 9–1 with a 2.81 ERA as a 1950 rookie; elected in his second year of eligibility"
+      },
+      {
+        "url": "https://www.yankeenumbers.com/retired.asp",
+        "supports": "No. 16 retired for Whitey Ford on Aug. 3, 1974; Whitey was a coach in 1974 when the number was retired"
+      },
+      {
+        "url": "https://www.yankeenumbers.com/playerslist.asp?psearch=Whitey+Ford&psearchtype=AND",
+        "supports": "Ford wore No. 18 and No. 19 in 1950, then No. 16; listed as a coach wearing No. 16 in 1968, 1974 and 1975"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/f/fordwh01.shtml",
+        "supports": "uniform numbers 19 and 16 (plus one more not shown); 1950: 9–1, 2.81; career 236–106; inducted into the Hall of Fame in 1974 by the BBWAA"
+      },
+      {
+        "url": "https://baseballhall.org/discover/inside-pitch/mantle-ford-inducted-in-1974",
+        "supports": "Ford and Mantle elected together (Jan. 16, 1974); Mantle in his first appearance on the BBWAA ballot; Ford in his second year on the ballot; inducted in the summer of 1974"
+      },
+      {
+        "url": "https://www.baseball-reference.com/awards/hof_1974.shtml",
+        "supports": "1974 BBWAA vote: Mantle 88.2% in his 1st year on the ballot; Ford 77.8% (284 votes) in his 2nd year"
+      },
+      {
+        "url": "https://www.baseball-reference.com/awards/hof_1973.shtml",
+        "supports": "Ford fell short in 1973, his first year on the ballot (67.1%)"
+      },
+      {
+        "url": "https://baseballhall.org/hall-of-famers/ford-whitey",
+        "supports": "elected in 1974; ‘Mantle, Ford headline stellar Class of 1974’; 236–106"
+      },
+      {
+        "url": "https://www.yankeenumbers.com/playersview.asp?key=1753",
+        "supports": "hint 2: Munson wore No. 15 (his retired number), one lower than 16"
+      }
+    ],
+    "notes": "Give-away from an earlier day: the approved Jan 8 hint already says Ford ‘wore No. 16.’ Can’t change that here; flagging it. Hint 2 leans on the day before (Mar 25, answer 15) on purpose; it doesn’t print 15. The retirement date Aug. 3, 1974 comes only from yankeenumbers.com (a Pinstripe Alley blog says the same), so the story gives just the year. I didn’t say where the ceremony was: Yankee Stadium was closed for renovation in 1974 (they played at Shea), and one MLB.com piece wrongly says his number went up in Monument Park in August 1974. Yankeenumbers lists both 18 and 19 for Ford in 1950, and B-Ref shows 19 and 16 ‘+1,’ so the story says ‘other numbers, including No. 19’; 19 is a wrong choice because the question asks for the retired number. SABR calls Ford ‘the first Yankees pitcher to have his number retired,’ but Babe Ruth pitched in a few games as a Yankee, so I left the claim out. Image is a CC BY-SA graphic of the retired-number disc; the Ford photos on Commons are mostly newspaper (Los Angeles Daily News) prints."
+  },
+  {
+    "date": "2027-03-27",
+    "level": "Hard",
+    "category": "By the numbers",
+    "question": "Derek Jeter retired after the 2014 season as the Yankees’ all-time leader in hits. How many hits did he finish his career with?",
+    "answer": "3,465",
+    "accept": [
+      "3465",
+      "3,465",
+      "three thousand four hundred sixty-five",
+      "three thousand four hundred and sixty-five",
+      "thirty-four sixty-five"
+    ],
+    "hints": [
+      "Lou Gehrig, second on the Yankees’ list, had 2,721.",
+      "He finished sixth on the all-time list, right behind Tris Speaker, and got his last hit in his final at-bat."
+    ],
+    "choices": [
+      "3,465",
+      "3,412",
+      "3,488",
+      "3,503"
+    ],
+    "story": [
+      "His last hit at Yankee Stadium came in his last at-bat there: a walk-off single that beat the Orioles 6–5 on September 25, 2014.",
+      "Three days later at Fenway Park, he chopped an RBI single to third off Clay Buchholz in his final major league at-bat. Brian McCann came in to run for him, and the Yankees won 9–5.",
+      "His best year for hits was 1999, when he led the league with 219."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "JOvPDlzXhbA",
+        "title": "Derek Jeter exits to an ovation after final at-bat at Fenway Park"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/players/j/jeterde01.shtml",
+        "supports": "3,465 career hits; 20 seasons, 1995–2014; last game Sept. 28, 2014; 219 hits in 1999, league-leading (also led in 2012 with 216)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/leaders_bat.shtml",
+        "supports": "Yankees career hits: Jeter 3,465, Gehrig 2,721 (second)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/leaders/H_career.shtml",
+        "supports": "career hits: Speaker 5th (3,514), Jeter 6th (3,465); highest active player far behind (Freddie Freeman, 2,598)"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/derek-jeter/",
+        "supports": "3,465 hits in 20 seasons; passed Gehrig with hit No. 2,722; walk-off single in his last at-bat at Yankee Stadium vs. Baltimore in a 5–5 tie; 219 hits in 1999, leading the AL"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/11606552/boston-greats-honor-derek-jeter-final-mlb-game",
+        "supports": "final at-bat: third-inning RBI chopped single to third off Clay Buchholz; Brian McCann pinch-ran; hit No. 3,465, sixth-most in baseball history; Thursday’s game-winning single at the Stadium"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2014/B09280BOS2014.htm",
+        "supports": "Sept. 28, 2014 at Fenway: Jeter singled to third off Buchholz in the 3rd, scoring Suzuki; McCann ran for him; Yankees 9, Red Sox 5"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2014/B09250NYA2014.htm",
+        "supports": "Sept. 25, 2014: Jeter’s game-ending single in the 9th off Evan Meek; Yankees 6, Orioles 5"
+      }
+    ],
+    "notes": "Give-away from an earlier day: the approved Jan 11 story already says Jeter retired ‘with five World Series rings and 3,465 hits, sixth on the all-time list.’ That hurts this Hard question; maybe worth a family call on whether to keep the topic. Hint 2: B-Ref’s list has Cap Anson (3,435, a disputed total) between Jeter and Honus Wagner, so I said ‘right behind Tris Speaker’ rather than ‘between Speaker and Wagner.’ Speaker’s total (3,514 on B-Ref, 3,515 in some older sources) isn’t printed. SABR dates Jeter’s passing Gehrig to 2010, but it was Sept. 11, 2009, so I left the date out. No. 2 (Mar 9) and ‘Mr. November’ (Jun 21) are kept out on purpose. Wrong choices are invented totals near the real one; none matches another famous total. Video is the official MLB channel (oEmbed 200)."
+  },
+  {
+    "date": "2027-03-28",
+    "level": "Stumper",
+    "category": "By the numbers",
+    "question": "The 1927 Yankees, the “Murderers’ Row” team of Babe Ruth and Lou Gehrig, won the pennant and swept the World Series. How many regular-season games did they win?",
+    "answer": "110",
+    "accept": [
+      "110",
+      "one hundred ten",
+      "one hundred and ten",
+      "a hundred ten",
+      "a hundred and ten"
+    ],
+    "hints": [
+      "They finished 19 games ahead of the second-place team.",
+      "They lost 44 games, and their win total stood as the American League record until Cleveland topped it in 1954."
+    ],
+    "choices": [
+      "110",
+      "104",
+      "107",
+      "109"
+    ],
+    "story": [
+      "The 1927 Yankees went 110–44, with one tie, and never spent a day out of first place. Then they swept the Pittsburgh Pirates in the World Series.",
+      "Ruth hit 60 home runs that year, and Gehrig was next in the league with 47.",
+      "They were toughest on the St. Louis Browns, beating them in their first 21 meetings. The Browns finally won the last one, 6–2 at Yankee Stadium on September 11."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2027-03-28-1927-yankees.jpg",
+        "alt": "Panoramic team photo of the 1927 New York Yankees at spring training in St. Petersburg, Florida",
+        "credit": "Photo: unknown photographer, 1927, public domain, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Ny_yankees_team_1927.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1927.shtml",
+        "supports": "110–44–1, 155 games, 1st in AL; Ruth 60 HR, Gehrig 47 HR"
+      },
+      {
+        "url": "https://www.baseball-reference.com/leagues/AL/1927.shtml",
+        "supports": "final standings: Yankees 110–44, Athletics 91–63, 19 games back"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/lou-gehrig/",
+        "supports": "Yankees won 110 and lost 44, the best record in AL history at the time; swept the Pirates; Gehrig 47 HR, Ruth 60"
+      },
+      {
+        "url": "https://sabr.org/journal/article/connie-macks-second-great-athletics-team-eclipsed-by-the-ruth-gehrig-yankees-but-even-better/",
+        "supports": "1927 Yankees finished every day of the season in first place, won 110 games, took the pennant by 19 games, swept the World Series"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1927-schedule-scores.shtml",
+        "supports": "Yankees ranked 1st after every game (tied for 1st after games of Apr 12, 14, 15 and 30); never out of first place"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1927_WS.shtml",
+        "supports": "Yankees swept the Pittsburgh Pirates 4–0, Oct. 5–8, 1927"
+      },
+      {
+        "url": "https://sabr.org/journal/article/a-champion-sports-town-and-an-unsung-hero/",
+        "supports": "1954 Indians won a league-record 111 games, eclipsing the mark of the 1927 Yankees"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/CLE/1954.shtml",
+        "supports": "1954 Cleveland 111–43–2, the next AL team above 110"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1927/VNYA01927.htm",
+        "supports": "1927 game log: 21–1 vs. St. Louis Browns; the one tie (vs. Philadelphia, 9–9 in 10 innings)"
+      },
+      {
+        "url": "https://sabr.org/gamesproj/game/september-11-1927-the-brownies-avoid-the-skunk/",
+        "supports": "Sept. 11, 1927 at Yankee Stadium: Browns 6, Yankees 2; the Browns had lost all 21 earlier meetings"
+      },
+      {
+        "url": "https://www.baseball-reference.com/leagues/AL/1927-batting-leaders.shtml",
+        "supports": "1927 AL home run leaders: Ruth 60, Gehrig 47 (second), Lazzeri 18"
+      }
+    ],
+    "notes": "Hint 2 lets him work it out: 154-game schedule minus 44 losses (the one tie was replayed, so they played 155). Wrong choices: 104, 107 and 109 are all definitely wrong; none is another March answer. Story keeps out 1998 and 114 (Mar 29) on purpose, and doesn’t name the Athletics (Philadelphia Athletics is Jun 9’s answer). Gehrig’s RBI total is left out because sources differ (173 on B-Ref and SABR, 175 in older books). The famous story that the Pirates were scared watching Yankees batting practice is left out: only SABR had it, as a report. ‘Never spent a day out of first place’ is worded that way because B-Ref shows them tied for first on four April dates. Image: a 1927 spring-training panorama, tagged PD-US-expired on Commons (a 1927 photo; the photographer’s studio stamp at lower right is hard to read); it’s an old team portrait, not a modern team-owned photo, but flagging it under the ‘no team photos’ rule in case you read that rule strictly."
+  },
+  {
+    "date": "2027-03-29",
+    "level": "Easy",
+    "category": "By the numbers",
+    "question": "In what year did the Yankees set a franchise record by winning 114 regular-season games?",
+    "answer": "1998",
+    "accept": [
+      "1998",
+      "98",
+      "’98",
+      "'98",
+      "nineteen ninety-eight",
+      "nineteen ninety eight"
+    ],
+    "hints": [
+      "That May, David Wells pitched a perfect game against the Twins at Yankee Stadium.",
+      "It was Joe Torre’s third season as manager, and they swept the San Diego Padres in the World Series."
+    ],
+    "choices": [
+      "1998",
+      "1961",
+      "1999",
+      "1977"
+    ],
+    "story": [
+      "The 1998 Yankees went 114–48 and finished 22 games ahead of Boston. Their 114 wins set an American League record, which the 2001 Seattle Mariners broke with 116.",
+      "In October they swept Texas, beat Cleveland in six games and swept San Diego, going 11–2. Counting the postseason, they won 125 games in all."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "Q3aBkDt7YYo",
+        "title": "Yankees sweep Padres, win 1998 World Series"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1998.shtml",
+        "supports": "114–48, 1st in AL East; manager Joe Torre; ALDS 3–0 over Texas, ALCS 4–2 over Cleveland, WS 4–0 over San Diego"
+      },
+      {
+        "url": "https://www.baseball-reference.com/leagues/AL/1998.shtml",
+        "supports": "1998 AL East: Yankees 114–48, Red Sox 92–70, 22 games back"
+      },
+      {
+        "url": "https://www.history.com/this-day-in-history/october-5/record-setting-mlb-teams-seattle-mariners-wins",
+        "supports": "the 2001 Mariners’ 115th win broke a tie with the 1998 Yankees, who finished 114–48; Seattle finished 116–46, the most in AL history"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/CLE/1954.shtml",
+        "supports": "previous AL high: 1954 Cleveland 111–43"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/1927.shtml",
+        "supports": "previous franchise high: 1927 Yankees, 110 wins (not printed)"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1998_WS.shtml",
+        "supports": "Yankees swept San Diego 4–0"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1998_ALCS.shtml",
+        "supports": "Yankees beat Cleveland 4–2"
+      },
+      {
+        "url": "https://www.baseball-reference.com/postseason/1998_ALDS2.shtml",
+        "supports": "Yankees swept Texas 3–0"
+      },
+      {
+        "url": "https://bleacherreport.com/articles/201305-were-the-1998-yankees-the-best-team-ever",
+        "supports": "11–2 in the postseason, 125 total wins"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1998/B05170NYA1998.htm",
+        "supports": "hint 1: May 17, 1998, Wells perfect game, Yankees 4, Twins 0 at Yankee Stadium"
+      },
+      {
+        "url": "https://www.baltimoresun.com/1998/05/18/wells-perfect-day-left-hander-baffles-twins-joins-larsen-in-yankees-lore/",
+        "supports": "hint 1: Wells’ perfect game against the Twins"
+      },
+      {
+        "url": "https://www.baseball-reference.com/managers/torrejo01.shtml",
+        "supports": "hint 2: Torre managed the Yankees 1996–2007, so 1998 was his third season; 114 wins in 1998"
+      },
+      {
+        "url": "https://www.baseball-reference.com/teams/NYY/",
+        "supports": "franchise seasons: 1998 (114–48) is the most wins; wrong choices 1961 (109–53), 1999 (98–64), 1977 (100–62); 2026 went 93–68"
+      }
+    ],
+    "notes": "Kept 110 and the 1927 team (Mar 28) out of the story on purpose. Left out David Cone’s 20 wins (Cone is May 4’s answer), Scott Brosius as World Series MVP (Jun 22) and El Duque’s arrival (May 17). The story states 125 as arithmetic (114 + 3 + 4 + 4) rather than calling it a record, since record claims about combined totals vary by source. Hint 1 repeats a Dec 29 answer (Wells), which is fine since that day is long past. Video is the official MLB channel (oEmbed 200); its title prints 1998, but media only shows after the answer. I swapped a ‘2009’ wrong choice for 1977 because 2009 is Apr 5’s answer."
+  },
+  {
+    "date": "2027-03-30",
+    "level": "Easy",
+    "category": "By the numbers",
+    "question": "In 2022, Aaron Judge set an American League record for home runs in a season. How many did he hit?",
+    "answer": "62",
+    "accept": [
+      "62",
+      "sixty-two"
+    ],
+    "hints": [
+      "He hit the record-breaker on October 4 in Texas, leading off the second game of a doubleheader.",
+      "His total was one more than the old American League record, set in 1961."
+    ],
+    "choices": [
+      "62",
+      "60",
+      "61",
+      "63"
+    ],
+    "story": [
+      "The record-breaker was a first-inning drive to left field at Globe Life Field in Arlington. It broke an American League record that had stood for 61 years. The Rangers still won the game, 3–2.",
+      "Judge finished at .311 with 131 RBIs and was named AL MVP. He nearly won the Triple Crown, too: he led the league in homers and RBIs, but Minnesota’s Luis Arráez won the batting title at .316."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "jblL-wh4YmY",
+        "title": "62!!! AARON JUDGE BREAKS American League single-season HOME RUN RECORD! HISTORY!"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.retrosheet.org/boxesetc/2022/B10042TEX2022.htm",
+        "supports": "Oct. 4, 2022, game 2 of a doubleheader at Globe Life Field, Arlington: Judge batting leadoff ‘homered to left’ in the 1st with nobody out, ‘sets new AL record’; Rangers 3, Yankees 2"
+      },
+      {
+        "url": "https://www.baseball-reference.com/players/j/judgeaa01.shtml",
+        "supports": "2022: .311, 62 HR, 131 RBI, AL MVP; led the AL in HR and RBI, not in batting average"
+      },
+      {
+        "url": "https://www.cbssports.com/mlb/news/yankees-aaron-judge-misses-out-on-triple-crown-as-twins-luis-arraez-wins-al-batting-title/",
+        "supports": "62nd homer broke a 61-year-old single-season AL record; Judge led the AL in HR and RBI (131) but hit .311, five points behind Arráez’s .316"
+      },
+      {
+        "url": "https://www.espn.com/mlb/story/_/id/34735116/",
+        "supports": ".311 with an AL-record 62 homers and a league-leading 131 RBIs; Arráez finished at .316 to win the batting title"
+      },
+      {
+        "url": "https://www.baseball-reference.com/awards/awards_2022.shtml",
+        "supports": "2022 AL MVP: Judge, 28 first-place votes"
+      },
+      {
+        "url": "https://www.cbssports.com/mlb/news/yankees-aaron-judge-tops-angels-shohei-ohtani-for-2022-american-league-mvp-award/",
+        "supports": "Judge won the 2022 AL MVP over Ohtani"
+      },
+      {
+        "url": "https://www.baseball-reference.com/leaders/HR_season.shtml",
+        "supports": "single-season list: Judge 62 (2022), then Maris 61 (1961), Raleigh 60 (2025), Ruth 60 (1927); every higher total is a National League season (Bonds, McGwire, Sosa), so 62 is the AL high; wrong choices 60, 61, 63 are not Judge’s 2022 total"
+      },
+      {
+        "url": "https://www.mlb.com/news/2026-mlb-regular-season-stat-leaders",
+        "supports": "2026 AL home run leader had 43 (via search summary; MLB.com blocks the fetcher), so 62 still stood as the AL record after 2026"
+      }
+    ],
+    "notes": "Kept out on purpose: Roger Maris’s name (Jun 1), Jesús Tinoco, who threw the pitch (Jun 4), the fan who caught the ball (Jun 6), No. 99 (Mar 22) and his 52 rookie homers (Jun 14). Hint 2 implies the old mark of 61 without naming Maris. Hint 1 gives the date and place of the 62nd but not the pitcher, so Jun 4 still works. ‘An AL record’ checked through 2026: Cal Raleigh hit 60 in 2025, and the 2026 AL leader (Pete Alonso, per MLB.com’s season-leaders story as summarized in search; I couldn’t open MLB.com directly) had 43. Video is the official MLB channel (oEmbed 200); its title prints 62, but media only shows after the answer. No image: the only free 2022 Judge photos on Commons are wide stadium shots where he’s a speck."
+  },
+  {
+    "date": "2027-03-31",
+    "level": "Medium",
+    "category": "By the numbers",
+    "question": "Reggie Jackson played his final season in 1987, back with the Athletics, the franchise he broke in with. How many home runs did he hit in his 21-year career?",
+    "answer": "563",
+    "accept": [
+      "563",
+      "five hundred sixty-three",
+      "five hundred and sixty-three",
+      "five sixty-three"
+    ],
+    "hints": [
+      "He hit 144 of them as a Yankee.",
+      "He hit No. 500 in September 1984, and when he retired, only five players had hit more."
+    ],
+    "choices": [
+      "563",
+      "548",
+      "573",
+      "586"
+    ],
+    "story": [
+      "Reggie hit 269 for the A’s, 27 for the Orioles, 144 for the Yankees and 123 for the Angels, so he topped 100 for three different teams. When he retired, only Hank Aaron, Babe Ruth, Willie Mays, Frank Robinson and Harmon Killebrew had more.",
+      "His 500th came for the Angels on September 17, 1984, off Kansas City’s Bud Black at Anaheim Stadium. It was 17 years to the day after his first, which he hit in the same ballpark."
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "wjbyYgWdYDk",
+        "title": "Reggie collects his 500th career homer"
+      },
+      {
+        "type": "image",
+        "src": "media/2027-03-31-reggie-jackson.jpg",
+        "alt": "Reggie Jackson follows through on a swing at Yankee Stadium in 1979",
+        "credit": "Photo: Jim Accordino, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Reggie_Jackson_bats_at_Yankee_Stadium.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.baseball-reference.com/players/j/jacksre01.shtml",
+        "supports": "563 career HR; by season: KC/Oakland 1967–75 = 254, Baltimore 1976 = 27, Yankees 1977–81 = 144, California 1982–86 = 123, Oakland 1987 = 15; 21 seasons"
+      },
+      {
+        "url": "https://www.baseball-almanac.com/players/player.php?p=jacksre01",
+        "supports": "563 career HR; team totals Athletics 269, Orioles 27, Yankees 144, Angels 123"
+      },
+      {
+        "url": "https://sabr.org/bioproj/person/reggie-jackson/",
+        "supports": "retired after the 1987 season with 563 home runs, sixth on the career list at the time; closed out his career in Oakland"
+      },
+      {
+        "url": "https://www.baseball-reference.com/leaders/HR_career.shtml",
+        "supports": "career leaders ahead of 563 who were done by 1987: Aaron 755, Ruth 714, Mays 660, F. Robinson 586, Killebrew 573; wrong choices 573 and 586 are those two players’ totals, 548 is Mike Schmidt’s"
+      },
+      {
+        "url": "https://baseballhall.org/hall-of-famers/jackson-reggie",
+        "supports": "563 home runs in 21 seasons; teams: Kansas City A’s 1967, Oakland 1968–75, Baltimore 1976, Yankees 1977–81, Angels 1982–86, Oakland 1987"
+      },
+      {
+        "url": "https://baseballhall.org/discover/inside-pitch/jackson-becomes-13th-member-of-500-home-run-club",
+        "supports": "500th HR Sept. 17, 1984, vs. Kansas City, 7th inning, Angels lost 10–1; came exactly 17 years after his first homer (Sept. 17, 1967, for the Kansas City A’s against the Angels); retired with 563"
+      },
+      {
+        "url": "https://www.upi.com/Archives/1984/09/18/Like-his-famous-home-run-trot-Reggie-Jackson-has/1852464328000/",
+        "supports": "500th off left-hander Bud Black, first pitch of the 7th, at Anaheim Stadium; first homer 17 years earlier at Anaheim Stadium off Jim Weaver"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1984/B09170CAL1984.htm",
+        "supports": "box score: Jackson HR off Black, 7th inning, his 500th; Royals 10, Angels 1 at Anaheim Stadium"
+      },
+      {
+        "url": "https://www.retrosheet.org/boxesetc/1967/B09170CAL1967.htm",
+        "supports": "box score: Sept. 17, 1967 at Anaheim Stadium, Jackson (KC A’s) homered off Weaver in the 2nd"
+      }
+    ],
+    "notes": "Kept out on purpose: No. 44 and its 1993 retirement (Mar 15), ‘Mr. October’ (Jun 15) and Mantle’s 536 (Mar 6; Reggie passed Mantle in 1986, which would print it). Babe Ruth is named only as one of the five ahead of him, without a total. Hint 2’s ‘only five players had hit more’ is as of his retirement after 1987 (SABR: sixth on the list at the time; B-Ref’s list confirms the five). I left out the claim that he was the first to hit 100 homers for three teams: I found it only in Wikipedia, a blog and a YouTube title; the story just says he topped 100 for three teams, which the season totals show. Left out his home-run titles because the count differs between my fetches; also left out the strikeout record. The photo shows his No. 44 on his back; Mar 15 comes two weeks earlier, so it gives nothing away, but the alt text doesn’t mention it. Video is the official MLB channel (oEmbed 200)."
+  }
+]
