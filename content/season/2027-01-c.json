@@ -662,7 +662,7 @@
     "date": "2027-01-31",
     "level": "Stumper",
     "category": "Name the number",
-    "question": "Mickey Mantle broke in with the Yankees in 1951 wearing a different uniform number, then switched to his famous No. 7 later that season. What number did he wear first?",
+    "question": "Mickey Mantle broke in with the Yankees in 1951 wearing a different uniform number, then switched to the number he made famous later that season. What number did he wear first?",
     "answer": "6",
     "accept": [
       "6",
@@ -675,7 +675,7 @@
     ],
     "hints": [
       "It was a single-digit number that the Yankees later retired for a manager.",
-      "Many saw the number as putting him next in line after Babe Ruth (3), Lou Gehrig (4) and Joe DiMaggio (5)."
+      "Many saw the number as putting him next in line after Babe Ruth, Lou Gehrig and Joe DiMaggio."
     ],
     "choices": [
       "6",
@@ -685,8 +685,8 @@
     ],
     "story": [
       "The Yankees gave the 19-year-old his number in spring training of 1951, and many took it as a sign he was expected to be the next great Yankee. Mantle debuted on April 17 against the Red Sox at Yankee Stadium.",
-      "After a slump, he was sent down to the Kansas City Blues. By Mickey’s own account, when he told his father he wanted to quit, Mutt started packing his son’s clothes. Mickey stayed, started hitting, and came back to New York in late August wearing No. 7.",
-      "The Yankees retired No. 7 in 1969. His first number was retired too, in 2014, for Joe Torre."
+      "After a slump, he was sent down to the Kansas City Blues. By Mickey’s own account, when he told his father he wanted to quit, Mutt started packing his son’s clothes. Mickey stayed, started hitting, and came back to New York in late August wearing a new number.",
+      "The Yankees retired the number he made famous in 1969. His first number was retired too, in 2014, for Joe Torre."
     ],
     "media": [
       {

@@ -235,7 +235,7 @@
     ],
     "hints": [
       "He was a switch-hitter from Oklahoma.",
-      "He wore No. 7."
+      "That year he hit 52 home runs, the most in the majors."
     ],
     "choices": [
       "Mickey Mantle",
@@ -309,8 +309,8 @@
       "lou"
     ],
     "hints": [
-      "That May, he had taken himself out of the lineup, ending his streak of 2,130 consecutive games.",
-      "He was the Yankees’ first baseman, and he wore No. 4."
+      "He was the Yankees’ first baseman.",
+      "That May, he had taken himself out of the lineup, ending his long streak of consecutive games."
     ],
     "choices": [
       "Lou Gehrig",
@@ -320,7 +320,7 @@
     ],
     "story": [
       "Gehrig had recently been diagnosed with ALS. On Lou Gehrig Appreciation Day, 61,808 fans heard him call himself the luckiest man on the face of the earth. Written accounts of the speech differ by one word: some have him saying “this earth.”",
-      "Babe Ruth was there too, and he spoke to the crowd. The Yankees retired Gehrig’s No. 4 in 1939, the first number they ever retired. He died on June 2, 1941, at 37."
+      "Babe Ruth was there too, and he spoke to the crowd. That year the Yankees retired his uniform number, the first number they ever retired. He died on June 2, 1941, at 37."
     ],
     "media": [
       {
@@ -369,7 +369,7 @@
     "date": "2027-01-06",
     "level": "Medium",
     "category": "Name the team",
-    "question": "On July 17, 1941, in front of 67,468 fans at a night game, Joe DiMaggio went hitless and his 56-game hitting streak ended. Which team’s pitchers stopped him?",
+    "question": "On July 17, 1941, in front of 67,468 fans at a night game, Joe DiMaggio went hitless and his famous hitting streak ended. Which team’s pitchers stopped him?",
     "answer": "Cleveland Indians",
     "accept": [
       "cleveland",
@@ -507,7 +507,7 @@
     ],
     "hints": [
       "He was born in New York City, and he missed the 1951 and 1952 seasons while serving in the Army.",
-      "He was a left-hander who wore No. 16 and won the 1961 Cy Young Award."
+      "He was a left-hander who won the 1961 Cy Young Award."
     ],
     "choices": [
       "Whitey Ford",

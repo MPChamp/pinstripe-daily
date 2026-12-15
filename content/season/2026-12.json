@@ -15,7 +15,7 @@
     ],
     "hints": [
       "He had joined the Yankees as a free agent the winter before, after one season with the Baltimore Orioles.",
-      "He wore No. 44 and was named World Series MVP."
+      "He hit five home runs in that Series and was named its MVP."
     ],
     "choices": [
       "Reggie Jackson",
@@ -320,7 +320,7 @@
       {
         "type": "image",
         "src": "media/2026-12-30-reggie-jackson.jpg",
-        "alt": "Reggie Jackson, wearing No. 44, swings at Yankee Stadium in 1979",
+        "alt": "Reggie Jackson swings at Yankee Stadium in 1979",
         "credit": "Photo: Jim Accordino, CC BY 2.0, via Wikimedia Commons",
         "page": "https://commons.wikimedia.org/wiki/File:Reggie_Jackson_bats_at_Yankee_Stadium.jpg"
       }

@@ -15,7 +15,7 @@
     ],
     "hints": [
       "He was elected in his first year on the ballot, along with Larry Walker.",
-      "He played 20 seasons, all with the Yankees, and wore No. 2."
+      "He played 20 seasons at shortstop, all with the Yankees."
     ],
     "choices": [
       "Derek Jeter",
@@ -24,7 +24,7 @@
       "Mike Mussina"
     ],
     "story": [
-      "The results came out on January 21, 2020. Jeter had retired in 2014 with five World Series rings and 3,465 hits, sixth on the all-time list.",
+      "The results came out on January 21, 2020. Jeter had retired in 2014 with five World Series rings.",
       "The pandemic pushed his induction back to September 8, 2021. In his speech in Cooperstown, he got a big laugh by thanking the baseball writers, “all but one” of them."
     ],
     "media": [
@@ -87,7 +87,7 @@
     ],
     "hints": [
       "He spent all 19 of his big-league seasons with the Yankees, retiring after 2013.",
-      "He retired with a record 652 saves."
+      "He retired as baseball’s all-time saves leader."
     ],
     "choices": [
       "Mariano Rivera",
@@ -96,8 +96,7 @@
       "Andy Pettitte"
     ],
     "story": [
-      "In 83 years of the writers’ regular elections, nobody had been unanimous before. Ken Griffey Jr. had come closest, with 437 of 440 ballots in 2016. Rivera got in on his first try, along with Mike Mussina, Roy Halladay and Edgar Martinez.",
-      "One more Mo distinction: he was the last big-leaguer to wear No. 42 as his own number. When MLB retired Jackie Robinson’s 42 in 1997, players already wearing it could keep it, and Rivera wore it until he retired after the 2013 season."
+      "In 83 years of the writers’ regular elections, nobody had been unanimous before. Ken Griffey Jr. had come closest, with 437 of 440 ballots in 2016. Rivera got in on his first try, along with Mike Mussina, Roy Halladay and Edgar Martinez."
     ],
     "media": [
       {
@@ -157,7 +156,7 @@
     ],
     "hints": [
       "He had been the American League Rookie of the Year in 1970.",
-      "He was the Yankees’ catcher and wore No. 15."
+      "He was the Yankees’ catcher, and that season he won the AL MVP."
     ],
     "choices": [
       "Thurman Munson",
@@ -221,7 +220,7 @@
     ],
     "hints": [
       "Two of his brothers also played in the major leagues.",
-      "In 1941 he hit safely in 56 straight games."
+      "In 1941 he set the major-league record for the longest hitting streak."
     ],
     "choices": [
       "Joe DiMaggio",
@@ -429,7 +428,7 @@
     "date": "2027-01-17",
     "level": "Stumper",
     "category": "Name the player",
-    "question": "On May 2, 1939, in Detroit, Lou Gehrig took himself out of the lineup, ending his streak of 2,130 consecutive games. Who started at first base for the Yankees in his place?",
+    "question": "On May 2, 1939, in Detroit, Lou Gehrig took himself out of the lineup, ending his famous streak of consecutive games. Who started at first base for the Yankees in his place?",
     "answer": "Babe Dahlgren",
     "accept": [
       "babe dahlgren",
@@ -592,7 +591,7 @@
     ],
     "hints": [
       "The year before, he won the AL batting title with a .343 average.",
-      "He wore No. 23 and was named Yankees captain in 1991."
+      "He was named Yankees captain in 1991."
     ],
     "choices": [
       "Don Mattingly",
