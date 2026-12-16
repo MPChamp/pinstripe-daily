@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pinstripe Daily: gift card</title>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Libre+Franklin:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Prints on US Letter at actual size: a 5 x 7 inch card with light trim marks. */
+@page{size:letter;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{width:8.5in;height:11in;display:grid;place-items:center;font-family:"Libre Franklin",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.trim{padding:.25in;background:
+  linear-gradient(#bbb,#bbb) 0 .25in/.18in 1px no-repeat, linear-gradient(#bbb,#bbb) .25in 0/1px .18in no-repeat,
+  linear-gradient(#bbb,#bbb) 100% .25in/.18in 1px no-repeat, linear-gradient(#bbb,#bbb) calc(100% - .25in) 0/1px .18in no-repeat,
+  linear-gradient(#bbb,#bbb) 0 calc(100% - .25in)/.18in 1px no-repeat, linear-gradient(#bbb,#bbb) .25in 100%/1px .18in no-repeat,
+  linear-gradient(#bbb,#bbb) 100% calc(100% - .25in)/.18in 1px no-repeat, linear-gradient(#bbb,#bbb) calc(100% - .25in) 100%/1px .18in no-repeat}
+.card{width:5in;height:7in;background:#0c2340 repeating-linear-gradient(90deg,transparent 0 .3in,rgba(255,255,255,.08) .3in calc(.3in + 1.5px));color:#fff;padding:.42in .4in .36in;display:flex;flex-direction:column;align-items:center;text-align:center}
+h1{font:400 40px/1 "Alfa Slab One",Georgia,serif;margin:0}
+.sub{font-size:15.5px;line-height:1.4;margin:.1in 0 0;color:#dfe6f0}
+.od{display:inline-block;margin-top:.16in;padding:5px 14px;border:1.5px solid #ff9aa8;border-radius:999px;color:#ff9aa8;font-weight:800;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+.qr{margin-top:.22in;background:#fff;border-radius:16px;padding:.16in}
+.qr svg{display:block;width:1.75in;height:1.75in}
+.url{margin-top:.1in;font-weight:700;font-size:15px;letter-spacing:.01em}
+.how{margin-top:auto;width:100%;background:#fff;color:#0c2340;border-radius:14px;padding:.16in .2in;text-align:left;font-size:13px;line-height:1.42}
+.how b{display:block;font-size:13.5px;margin-bottom:2px}
+.how p{margin:0}
+.how p+p{margin-top:.08in}
+</style>
+</head>
+<body>
+<div class="trim"><div class="card">
+  <h1>Pinstripe Daily</h1>
+  <p class="sub">One Yankees question every day,<br>all the way through 2027.</p>
+  <span class="od">Opening Day: Christmas morning</span>
+  <div class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" shape-rendering="crispEdges"><path stroke="#0c2340" d="M0 0.5h7m2 0h1m1 0h2m1 0h2m1 0h4m1 0h7M0 1.5h1m5 0h1m1 0h2m3 0h4m1 0h2m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m4 0h2m1 0h1m3 0h3m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m2 0h4m1 0h1m3 0h2m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h1m1 0h1m3 0h6m2 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h1m2 0h1m1 0h3m1 0h2m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h1m1 0h10M0 8.5h1m1 0h1m1 0h1m1 0h1m6 0h1m2 0h2m6 0h1m2 0h1M0 9.5h1m1 0h1m5 0h4m4 0h1m3 0h3m2 0h1m2 0h1M0 10.5h1m2 0h4m1 0h1m5 0h1m1 0h2m2 0h1m1 0h1m1 0h1m1 0h3M0 11.5h1m3 0h2m1 0h2m3 0h4m1 0h3m3 0h2m2 0h1M2 12.5h2m1 0h3m2 0h4m3 0h6m2 0h1m1 0h2M0 13.5h2m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m3 0h1m3 0h3m2 0h1m2 0h1M0 14.5h5m1 0h1m2 0h1m1 0h1m5 0h1m2 0h2m1 0h1m1 0h1m1 0h2M5 15.5h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h4m2 0h1m1 0h1m1 0h1M1 16.5h1m2 0h1m1 0h1m1 0h1m3 0h2m1 0h3m3 0h2m2 0h1m1 0h2M1 17.5h2m4 0h3m2 0h1m1 0h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1M0 18.5h1m2 0h1m2 0h1m3 0h1m3 0h1m1 0h1m1 0h1m3 0h1m1 0h1m2 0h2M1 19.5h2m2 0h1m1 0h2m1 0h5m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1M0 20.5h1m1 0h2m1 0h3m2 0h5m2 0h1m1 0h6M8 21.5h2m6 0h1m2 0h2m3 0h1m1 0h3M0 22.5h7m3 0h2m1 0h1m2 0h1m1 0h3m1 0h1m1 0h2m1 0h2M0 23.5h1m5 0h1m2 0h1m3 0h6m1 0h1m3 0h2m1 0h2M0 24.5h1m1 0h3m1 0h1m1 0h1m1 0h3m1 0h1m2 0h1m2 0h5M0 25.5h1m1 0h3m1 0h1m3 0h1m5 0h1m3 0h2m2 0h1m1 0h3M0 26.5h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h1m2 0h1m1 0h2m2 0h3m2 0h1M0 27.5h1m5 0h1m4 0h1m2 0h1m2 0h1m1 0h2m1 0h1m4 0h1M0 28.5h7m1 0h1m1 0h5m2 0h1m1 0h2m2 0h1m3 0h2"/></svg></div>
+  <div class="url">mpchamp.github.io/pinstripe-daily</div>
+  <div class="how">
+    <p><b>Put it on your home screen</b>Open the link in Safari, tap the Share button, then tap “Add to Home Screen.” From then on, play from the icon.</p>
+    <p><b>How to play</b>Type your answer. Get it with no hints and it’s a home run. Every hint costs a base. Missed a day? Tap it on the calendar.</p>
+  </div>
+</div></div>
+</body>
+</html>
