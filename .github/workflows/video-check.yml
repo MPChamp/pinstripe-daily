@@ -1,0 +1,19 @@
+# Every Monday morning, checks that the YouTube videos for the coming days can still be embedded.
+# If one was removed or had embedding turned off, this run fails and GitHub emails the repo owner,
+# so the video can be swapped before Dad reaches that day. It changes nothing on the site.
+name: Check videos
+on:
+  schedule:
+    - cron: "0 12 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node tools/check-videos.mjs
