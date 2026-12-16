@@ -32,9 +32,14 @@ try { const v = JSON.parse(localStorage.getItem(KEY)); if (v && v.days) S = v; }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 const rec = date => S.days[date] || (S.days[date] = { h: 0, tries: [], done: false, b: 0 });
 const played = date => !!(S.days[date] && S.days[date].done);
+// A whole year of scores lives on this device: ask the browser not to clear it to free up space.
+try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) {}
 
+const SEASON_END = "2027-12-31";
 const open = DAYS.filter(d => d.date <= today);
 let sel = BY[today] ? today : open.length ? open[open.length - 1].date : null;
+// A day inside the season whose question isn't published yet: say so, rather than "that's the whole season".
+const waiting = !BY[today] && !!open.length && today <= SEASON_END;
 const want = qs.get("day"); // test links from the review page jump straight to a day
 if (TEST && want && BY[want] && want <= today) sel = want;
 let fb = "", refocus = false;
@@ -107,8 +112,8 @@ function nextAction() {
   const t = BY[today] && sel !== today && !played(today) ? today : null;
   const missed = t || (open.find(x => x.date !== sel && !played(x.date)) || {}).date;
   if (missed) return `<button class="btn" type="button" data-go="${missed}">${missed === today ? "Play today’s question" : `Play ${esc(shortDate(missed))}, which you missed`}</button>`;
-  const last = DAYS.length ? DAYS[DAYS.length - 1].date : today;
-  return `<p>${today >= last ? "That’s the whole season. What a year!" : "You’re all caught up. See you tomorrow!"}</p>`;
+  if (waiting) return `<p>Today’s question is still warming up in the bullpen. Check back later today.</p>`;
+  return `<p>${today >= SEASON_END ? "That’s the whole season. What a year!" : "You’re all caught up. See you tomorrow!"}</p>`;
 }
 
 // ---------- views ----------
@@ -122,13 +127,14 @@ function card() {
     return;
   }
   const p = BY[sel], d = rec(sel);
-  const head = `<div class="meta"><div><h2 class="date">${esc(longDate(p.date))}</h2><div class="tag">${esc(p.level)}</div></div><div class="cat">${esc(p.category)}</div></div>`
+  const head = (waiting && sel === open[open.length - 1].date ? `<p class="intro wait">Today’s question is still warming up in the bullpen. Check back later today. Here’s your most recent one.</p>` : "")
+    + `<div class="meta"><div><h2 class="date">${esc(longDate(p.date))}</h2><div class="tag">${esc(p.level)}</div></div><div class="cat">${esc(p.category)}</div></div>`
     + (p.intro ? `<p class="intro">${esc(p.intro)}</p>` : "")
     + `<p class="q">${esc(p.question)}</p>`;
 
   if (d.done) {
     const sub = d.b === 0
-      ? (d.pick != null ? `You picked ${esc(p.choices[d.pick])}.` : "Better luck tomorrow.")
+      ? (d.pick != null ? `You picked ${esc(p.choices[d.pick])}.` : "Better luck next time.")
       : d.h === 0 ? "No hints needed." : d.h === 3 ? "Got it from the choices." : `Got it after ${d.h} hint${d.h > 1 ? "s" : ""}.`;
     el.innerHTML = head
       + `<div class="res" id="res" tabindex="-1">${diamond(d.b, "won")}<div><div class="big">${WORD[d.b]}</div><div class="sub">${sub}</div></div></div>`
