@@ -39,13 +39,29 @@ A daily Yankees trivia game for Dad, built as a website he adds to his iPhone an
 - Scores are saved on the device he plays on. If he plays on both his iPhone and his iPad, each keeps its own score. Suggest he use one, probably the iPad.
 
 ## Schedule
-| When | What |
-|---|---|
-| Dec 12 | Plan, website, Christmas week and January drafted and fact-checked |
-| Dec 13–17 | February to June |
-| Dec 18–21 | July to December |
-| Dec 22–23 | Publish to the host, test on a real iPhone and iPad, final read-through |
-| Dec 25 | Opening Day |
+| When | What | Status |
+|---|---|---|
+| Dec 12–15 | Plan, website, Christmas week through March drafted, fact-checked and live | Done (97 days) |
+| Dec 16 | Christmas readiness: tested on iPhone and iPad sizes, older-iOS fixes, a friendly message if a day isn't published yet, a weekly video check, a printable gift card | Done |
+| Dec 16– | April (with the new Mar 25 Opening Day question) | In progress |
+| Next | May and June (topics planned), then plan and write July–December | To do |
+| Dec 22–23 | Test on a real iPhone and iPad, print the card | To do |
+| Dec 25 | Opening Day | |
+
+Content only has to stay ahead of the calendar: he can't see a day before it arrives. If a day ever isn't published in time, the game says "Today’s question is still warming up in the bullpen" and shows his most recent one, and the missed day appears on his calendar once it's published.
+
+## Christmas morning
+1. **Before Christmas:** open https://mpchamp.github.io/pinstripe-daily/?date=2026-12-25 on your own phone to see exactly what he'll see. Answers there are kept apart from his real scores.
+2. **Print the card:** `gift/Pinstripe Daily card.pdf`, at "Actual size" on Letter paper. Trim at the corner marks to get a 5 × 7 card that fits inside a Christmas card. Its QR code opens the game.
+3. **On his iPad (or iPhone):** scan the QR code with the Camera app, which opens the game in Safari. Tap Share, then "Add to Home Screen." Open the new Pinstripe icon and play the first question from there.
+   - Start from the icon, not from Safari: the icon and Safari keep separate scores.
+   - Each device keeps its own season, so he should pick one, probably the iPad.
+   - Before Christmas the game just shows a countdown, so setting it up on Christmas Eve is fine.
+
+## Safety nets
+- **Missing day:** shows the "warming up in the bullpen" message instead of breaking or saying the season is over.
+- **Broken video:** every Monday a GitHub check (`.github/workflows/video-check.yml`) re-tests the videos for the coming days. If one was removed or had embedding turned off, GitHub emails you, so it can be swapped first. Run it any time with `node tools/check-videos.mjs`.
+- **Older devices:** the colors and video layout no longer rely on features that need iOS 17.5.
 
 ## Still needed from you
 - [x] Christmas morning welcome note (keep the current one).
