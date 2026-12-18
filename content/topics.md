@@ -1,6 +1,6 @@
 # Season map
 
-This file is the master list of topics: one answer per day, December 25, 2026 to December 31, 2027. Before drafting a month, check it so no answer repeats.
+This file is the master list of topics: one answer per day. **The season ends March 31, 2027** (decided Dec 17, 2026). The April–June plans below were never written; they're kept in case the season is ever extended. Before drafting a month, check it so no answer repeats.
 
 **Monthly themes.** Each month has a theme that covers about half its days. The rest are any good Yankees question, from any era.
 
@@ -152,7 +152,7 @@ Number answers repeat across the year (for example "5"); that's fine as long as 
 | 2027-03-22 | Mon | Easy | 99 | Judge's number |
 | 2027-03-23 | Tue | Easy | 5 | DiMaggio's number |
 | 2027-03-24 | Wed | Medium | 20 | Posada's number |
-| 2027-03-25 | Thu | Medium | Boston Red Sox | Opening Day 2027 is Mar 25 (Yankees host Toronto), so this day gets an Opening Day question: the opponent on Yankee Stadium's Opening Day, Apr 18, 1923. Don't mention Ruth's homer that day (Apr 12), and don't say the 2027 opener is "today" in case the date moves |
+| 2027-03-25 | Thu | Medium | 15 | Munson's number (stays here: the plan to move it to Apr 2 for an Opening Day question was dropped when the season was set to end Mar 31) |
 | 2027-03-26 | Fri | Medium | 16 | Whitey Ford's number |
 | 2027-03-27 | Sat | Hard | 3,465 | Jeter's career hits |
 | 2027-03-28 | Sun | Stumper | 110 | Wins by the 1927 Yankees (verify) |
@@ -165,7 +165,7 @@ Number answers repeat across the year (for example "5"); that's fine as long as 
 | Date | Day | Level | Answer | Angle |
 |---|---|---|---|---|
 | 2027-04-01 | Thu | Medium | Polo Grounds | Home before Yankee Stadium (shared with the Giants) |
-| 2027-04-02 | Fri | Medium | 15 | Munson's number (already written and checked as Mar 25; moves here when April is approved) |
+| 2027-04-02 | Fri | Medium | Boston Red Sox | Opponent on Yankee Stadium's Opening Day, Apr 18, 1923 |
 | 2027-04-03 | Sat | Hard | Hilltop Park | The Highlanders' home, 1903–1912 |
 | 2027-04-04 | Sun | Stumper | Yogi Berra | Threw the ceremonial first pitch at the new Stadium's opener, 2009 (verify) |
 | 2027-04-05 | Mon | Easy | 2009 | The year the new Yankee Stadium opened |

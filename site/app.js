@@ -35,7 +35,8 @@ const played = date => !!(S.days[date] && S.days[date].done);
 // A whole year of scores lives on this device: ask the browser not to clear it to free up space.
 try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) {}
 
-const SEASON_END = "2027-12-31";
+// The trivia season runs from Christmas to the end of March, "to hold you until baseball season."
+const SEASON_END = "2027-03-31";
 const open = DAYS.filter(d => d.date <= today);
 let sel = BY[today] ? today : open.length ? open[open.length - 1].date : null;
 // A day inside the season whose question isn't published yet: say so, rather than "that's the whole season".
@@ -113,7 +114,7 @@ function nextAction() {
   const missed = t || (open.find(x => x.date !== sel && !played(x.date)) || {}).date;
   if (missed) return `<button class="btn" type="button" data-go="${missed}">${missed === today ? "Play today’s question" : `Play ${esc(shortDate(missed))}, which you missed`}</button>`;
   if (waiting) return `<p>Today’s question is still warming up in the bullpen. Check back later today.</p>`;
-  return `<p>${today >= SEASON_END ? "That’s the whole season. What a year!" : "You’re all caught up. See you tomorrow!"}</p>`;
+  return `<p>${today >= SEASON_END ? "That’s the last question. Baseball’s back, so enjoy the season!" : "You’re all caught up. See you tomorrow!"}</p>`;
 }
 
 // ---------- views ----------
@@ -127,7 +128,11 @@ function card() {
     return;
   }
   const p = BY[sel], d = rec(sel);
-  const head = (waiting && sel === open[open.length - 1].date ? `<p class="intro wait">Today’s question is still warming up in the bullpen. Check back later today. Here’s your most recent one.</p>` : "")
+  const latest = sel === open[open.length - 1].date;
+  const over = today > SEASON_END && latest
+    ? `<p class="intro wait">That’s the end of the trivia season, because baseball’s back. ${open.some(x => !played(x.date)) ? "You can still play any day you missed: tap a day with a dot on the calendar below." : "You played every single day. Enjoy the season!"}</p>`
+    : "";
+  const head = (waiting && latest ? `<p class="intro wait">Today’s question is still warming up in the bullpen. Check back later today. Here’s your most recent one.</p>` : over)
     + `<div class="meta"><div><h2 class="date">${esc(longDate(p.date))}</h2><div class="tag">${esc(p.level)}</div></div><div class="cat">${esc(p.category)}</div></div>`
     + (p.intro ? `<p class="intro">${esc(p.intro)}</p>` : "")
     + `<p class="q">${esc(p.question)}</p>`;

@@ -1,6 +1,6 @@
 # Pinstripe Daily: the plan
 
-A daily Yankees trivia game for Dad, built as a website he adds to his iPhone and iPad home screens. Opening Day is Christmas morning. There's one question a day for a full year, through December 31, 2027.
+A daily Yankees trivia game for Dad, built as a website he adds to his iPhone and iPad home screens. Opening Day is Christmas morning. There's one question a day through March 31, 2027: “Yankees trivia to hold you until baseball season.” (On Dec 17, 2026, the season was cut from a full year to the end of March, to save usage. Every one of its 97 days is written, fact-checked and live.)
 
 ## How a day plays
 1. He reads one clear question and types his answer. Small typos are fine.
@@ -11,11 +11,12 @@ A daily Yankees trivia game for Dad, built as a website he adds to his iPhone an
 3. The reveal shows the answer, the video playing right in the card (or a photo), and a short story.
 4. Season stats: batting average, home runs, a hitting streak ("DiMaggio's was 56") and a calendar where he can make up missed days.
 
-## The season (372 questions)
+## The season (97 questions)
 - **Dec 25–31, 2026:** opening week, the 7 prototype questions.
-- **Jan–Dec 2027:** a loose theme each month (see `content/topics.md`), mixed with general Yankees questions from every era.
+- **Jan–Mar 2027:** a loose theme each month (see `content/topics.md`), mixed with general Yankees questions from every era.
 - **Difficulty follows the weekday:** Mon–Tue easy, Wed–Fri medium, Sat hard, Sun "Stumper."
-- **About 2 Reggie questions a month,** plus a Reggie week in October (Oct 18, 2027 is a Monday).
+- **About 2 Reggie questions a month.** It opens with Reggie's three homers (Dec 25) and closes with his 563 career home runs (Mar 31).
+- **After March 31** the game says the trivia season is over because baseball's back, and he can still make up any day he missed.
 
 ## How each question is made
 1. **Topic.** Every day gets a unique answer in `content/topics.md`, so nothing repeats.
@@ -43,12 +44,11 @@ A daily Yankees trivia game for Dad, built as a website he adds to his iPhone an
 |---|---|---|
 | Dec 12–15 | Plan, website, Christmas week through March drafted, fact-checked and live | Done (97 days) |
 | Dec 16 | Christmas readiness: tested on iPhone and iPad sizes, older-iOS fixes, a friendly message if a day isn't published yet, a weekly video check, a printable gift card | Done |
-| Dec 16– | April (with the new Mar 25 Opening Day question) | In progress |
-| Next | May and June (topics planned), then plan and write July–December | To do |
+| Dec 17 | Season ends March 31 instead of December 31: new Christmas note, card and end-of-season message | Done |
 | Dec 22–23 | Test on a real iPhone and iPad, print the card | To do |
 | Dec 25 | Opening Day | |
 
-Content only has to stay ahead of the calendar: he can't see a day before it arrives. If a day ever isn't published in time, the game says "Today’s question is still warming up in the bullpen" and shows his most recent one, and the missed day appears on his calendar once it's published.
+Nothing more has to be written. To extend the season later, `content/topics.md` already plans April through June (unwritten), and `SEASON_END` in `site/app.js` and `tools/build.mjs` would move to the new last day.
 
 ## Christmas morning
 1. **Before Christmas:** open https://mpchamp.github.io/pinstripe-daily/?date=2026-12-25 on your own phone to see exactly what he'll see. Answers there are kept apart from his real scores.
@@ -59,16 +59,16 @@ Content only has to stay ahead of the calendar: he can't see a day before it arr
    - Before Christmas the game just shows a countdown, so setting it up on Christmas Eve is fine.
 
 ## Safety nets
-- **Missing day:** shows the "warming up in the bullpen" message instead of breaking or saying the season is over.
+- **End of the season:** after March 31 the game shows a season-over note, and any days he missed stay playable on the calendar.
+- **Missing day:** if a day inside the season ever had no question, it would say "Today’s question is still warming up in the bullpen" rather than break.
 - **Broken video:** every Monday a GitHub check (`.github/workflows/video-check.yml`) re-tests the videos for the coming days. If one was removed or had embedding turned off, GitHub emails you, so it can be swapped first. Run it any time with `node tools/check-videos.mjs`.
 - **Older devices:** the colors and video layout no longer rely on features that need iOS 17.5.
 
 ## Still needed from you
 - [x] Christmas morning welcome note (keep the current one).
 - [x] Hosting account (GitHub: MPChamp).
-- [ ] Dad's birthday, plus any games he went to or family Yankees memories to turn into questions. These can be added any time, even after launch.
-- [ ] A short Father's Day note (June 20, 2027), shown above that day's question. The question is about Yogi managing his son.
-- [ ] An idea for the Dec 31, 2027 finale question.
+- [x] Christmas note: “Yankees trivia to hold you until baseball season,” through the end of March.
+- [ ] Optional: if Dad's birthday falls between Dec 25 and Mar 31, a short note can go above that day's question.
 - [ ] Name: keep "Pinstripe Daily" or personalize it.
 
 ## Checking the questions before Christmas

@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const withDrafts = process.argv.includes("--drafts");
-const SEASON_START = "2026-12-25", SEASON_END = "2027-12-31";
+const SEASON_START = "2026-12-25", SEASON_END = "2027-03-31"; // the season ends as baseball starts
 const LEVEL_BY_DAY = ["Stumper", "Easy", "Easy", "Medium", "Medium", "Medium", "Hard"]; // Sun..Sat
 const LEVEL_OVERRIDES = new Set(["2026-12-25"]);
 
